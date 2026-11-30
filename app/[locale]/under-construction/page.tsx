@@ -17,23 +17,23 @@ export default function UnderConstructionPage() {
         >
           <span className="text-4xl">🚧</span>
         </div>
-        <h1 className="text-[#414042] font-bold text-3xl lg:text-4xl font-montserrat mb-4 leading-tight">
+        <h1 className="text-[#0F172A] font-bold text-3xl lg:text-4xl font-montserrat mb-4 leading-tight">
           Coming Soon
         </h1>
-        <p className="text-[#58595B] text-lg font-medium mb-8 leading-relaxed">
+        <p className="text-[#334155] text-lg font-medium mb-8 leading-relaxed">
           We&apos;re working hard to bring you this page. In the meantime, explore our
           specialities or contact us for any medical queries.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
             href="/"
-            className="px-8 py-3 bg-[var(--color-brand-primary)] text-white font-bold rounded-full hover:bg-[var(--color-brand-primary-dark)] transition-all"
+            className="px-8 py-3 bg-[var(--color-brand-accent)] text-white font-bold rounded-full hover:bg-teal-700 transition-all"
           >
             Back to Home
           </Link>
           <Link
             href="/speciality"
-            className="px-8 py-3 border-2 border-[var(--color-brand-primary)] text-[var(--color-brand-primary)] font-bold rounded-full hover:bg-[var(--color-brand-primary)] hover:text-white transition-all"
+            className="px-8 py-3 border-2 border-[var(--color-brand-accent)] text-[var(--color-brand-accent)] font-bold rounded-full hover:bg-[var(--color-brand-accent)] hover:text-white transition-all"
           >
             View Specialities
           </Link>

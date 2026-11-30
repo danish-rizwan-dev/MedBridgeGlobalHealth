@@ -43,7 +43,7 @@ export default function WhyChooseUs() {
   ]);
 
   return (
-    <section className="relative z-10 w-full lg:mt-0 overflow-hidden py-12 lg:py-6">
+    <section className="relative z-10 w-full overflow-hidden pt-12 pb-20 lg:mt-0 lg:py-6">
       <div
         className="relative flex flex-col items-center justify-center mx-auto lg:pt-[80px] lg:pb-20 px-0 lg:px-0"
         style={{ maxWidth: "1319px", fontFamily: "Montserrat, sans-serif" }}
@@ -55,39 +55,39 @@ export default function WhyChooseUs() {
 
           {/* ORIGINAL MOBILE HEADER (Hidden on MD/Tablet and Desktop LG) */}
           <header className="flex flex-col items-center md:hidden mb-12 px-6">
-            <div className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-6 px-10 py-4 w-fit mx-auto">
-              <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en' ? "text-2xl" : "text-[20px]"}`}>
+            <div className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-6 px-10 py-4 w-fit mx-auto">
+              <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en' ? "text-2xl" : "text-[20px]"}`}>
                 {t('title')}
               </h2>
             </div>
-            <p className="text-[#58595B] text-base font-medium leading-relaxed max-w-[500px]">
+            <p className="text-[#334155] text-base font-medium leading-relaxed max-w-[500px]">
               {t('header_desc')}
             </p>
           </header>
 
           {/* TARGETED TABLET/IPAD HEADER (Renders directly on top ONLY on md layout views) */}
           <header className="hidden md:max-lg:flex flex-col items-center text-center mb-12 px-6 w-full">
-            <div className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-6 px-10 py-4 w-fit mx-auto bg-white">
-              <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en' ? "text-3xl" : "text-[28px]"}`}>
+            <div className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-6 px-10 py-4 w-fit mx-auto bg-white">
+              <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en' ? "text-3xl" : "text-[28px]"}`}>
                 {t('title')}
               </h2>
             </div>
-            <p className="text-[#58595B] text-lg font-medium leading-relaxed max-w-[600px]">
+            <p className="text-[#334155] text-lg font-medium leading-relaxed max-w-[600px]">
               {t('header_desc')}
             </p>
           </header>
 
           {/* ORIGINAL DESKTOP RIGHT SECTION (Unchanged layout structural positioning on lg) */}
           <div className="hidden lg:flex flex-col items-start text-left max-w-[340px] xl:max-w-[440px] order-2 lg:pt-[50px] xl:pt-[70px] px-6 lg:px-0">
-            <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-6 px-10 lg:px-12 py-4 lg:py-4 w-fit">
-              <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en' ? "text-2xl md:text-4xl lg:text-[38px]" : "text-[20px] md:text-[28px] lg:text-[34px]"}`}>
+            <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-6 px-10 lg:px-12 py-4 lg:py-4 w-fit">
+              <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en' ? "text-2xl md:text-4xl lg:text-[38px]" : "text-[20px] md:text-[28px] lg:text-[34px]"}`}>
                 {t('title')}
               </h2>
             </header>
-            <p className="text-[#58595B] text-lg xl:text-[18px] font-medium leading-relaxed mb-8">
+            <p className="text-[#334155] text-lg xl:text-[18px] font-medium leading-relaxed mb-8">
               {t('header_desc')}
             </p>
-            <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-lg hover:bg-[var(--color-brand-primary-dark)] transition-all active:scale-95">
+            <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-accent)] text-white font-bold text-lg hover:bg-teal-700 transition-all active:scale-95">
               {t('contact_button')} <span className="text-xl" aria-hidden="true">›</span>
             </Link>
           </div>
@@ -98,7 +98,7 @@ export default function WhyChooseUs() {
             <div className="flex">
               {reasons.map((item, index) => (
                 <article key={index} className="flex-[0_0_75%] min-w-0 px-2">
-                  <div className="relative flex flex-col items-start bg-white/60 backdrop-blur-md p-6 h-[200px] border border-sky-100/50 rounded-[25px]">
+                  <div className="relative flex h-[200px] flex-col items-start rounded-[25px] border border-slate-200 border-l-4 border-l-[var(--color-brand-primary)] bg-white p-6 shadow-sm">
                     <div className="w-10 h-10 mb-4">
                       <Image
                         src={item.icon}
@@ -109,10 +109,10 @@ export default function WhyChooseUs() {
                         className="object-contain"
                       />
                     </div>
-                    <h3 className="text-[#58595B] font-bold text-base leading-tight text-left mb-2">
+                    <h3 className="text-[#334155] font-bold text-base leading-tight text-left mb-2">
                       {item.title}
                     </h3>
-                    <p className="text-[#58595B] text-xs font-medium leading-relaxed text-left line-clamp-4">
+                    <p className="text-[#334155] text-xs font-medium leading-relaxed text-left line-clamp-4">
                       {item.description}
                     </p>
                   </div>
@@ -128,7 +128,7 @@ export default function WhyChooseUs() {
             {reasons.map((item, index) => (
               <article
                 key={index}
-                className={`relative flex flex-col items-start text-left bg-white/40 backdrop-blur-md ${index % 2 !== 0 ? "mt-6" : ""}`}
+                className={`relative flex flex-col items-start text-left rounded-2xl border border-slate-200 border-l-4 border-l-[var(--color-brand-primary)] bg-white shadow-sm ${index % 2 !== 0 ? "mt-6" : ""}`}
                 style={{
                   maxWidth: "290px",
                   minHeight: "220px",
@@ -141,7 +141,7 @@ export default function WhyChooseUs() {
                   aria-hidden="true"
                   style={{
                     padding: '3px',
-                    background: 'linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)',
+                    background: 'linear-gradient(135deg, rgba(2,132,199,0.18) 0%, rgba(255,255,255,0.05) 50%, rgba(148,163,184,0.18) 100%)',
                     WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
                     WebkitMaskComposite: 'xor',
                     maskComposite: 'exclude',
@@ -157,8 +157,8 @@ export default function WhyChooseUs() {
                     className="w-full h-full object-contain"
                   />
                 </div>
-                <h3 className="text-[#58595B] font-bold text-base mb-3 leading-tight">{item.title}</h3>
-                <p className="text-[#58595B] text-xs font-medium leading-relaxed opacity-90">{item.description}</p>
+                <h3 className="text-[#334155] font-bold text-base mb-3 leading-tight">{item.title}</h3>
+                <p className="text-[#334155] text-xs font-medium leading-relaxed opacity-90">{item.description}</p>
               </article>
             ))}
           </div>
@@ -168,7 +168,7 @@ export default function WhyChooseUs() {
             {reasons.map((item, index) => (
               <article
                 key={index}
-                className={`relative flex flex-col items-start text-left transition-all duration-500 hover:-translate-y-2 w-full mx-auto bg-white/40 backdrop-blur-md ${index % 2 !== 0 ? "lg:mt-8" : ""}`}
+                className={`relative flex w-full flex-col items-start text-left mx-auto rounded-2xl border border-slate-200 border-l-4 border-l-[var(--color-brand-primary)] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md ${index % 2 !== 0 ? "lg:mt-8" : ""}`}
                 style={{
                   maxWidth: "280px",
                   minHeight: "240px",
@@ -189,7 +189,7 @@ export default function WhyChooseUs() {
                   aria-hidden="true"
                   style={{
                     padding: '3px',
-                    background: 'linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)',
+                    background: 'linear-gradient(135deg, rgba(2,132,199,0.18) 0%, rgba(255,255,255,0.05) 50%, rgba(148,163,184,0.18) 100%)',
                     WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
                     WebkitMaskComposite: 'xor',
                     maskComposite: 'exclude',
@@ -205,8 +205,8 @@ export default function WhyChooseUs() {
                     className="w-full h-full object-contain"
                   />
                 </div>
-                <h3 className="text-[#58595B] font-bold text-lg xl:text-[20px] mb-3 leading-tight">{item.title}</h3>
-                <p className="text-[#58595B] text-sm xl:text-[14px] font-medium leading-relaxed opacity-90">{item.description}</p>
+                <h3 className="text-[#334155] font-bold text-lg xl:text-[20px] mb-3 leading-tight">{item.title}</h3>
+                <p className="text-[#334155] text-sm xl:text-[14px] font-medium leading-relaxed opacity-90">{item.description}</p>
               </article>
             ))}
           </div>
@@ -215,7 +215,7 @@ export default function WhyChooseUs() {
 
         {/* ORIGINAL MOBILE CTA BUTTON (Hidden on Desktop, Visible on Mobile & iPad View) */}
         <div className="lg:hidden w-full flex justify-center mt-8 px-6">
-          <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-lg active:scale-95 transition-all">
+          <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-accent)] text-white font-bold text-lg active:scale-95 transition-all hover:bg-teal-700">
             {t('contact_button')} <span className="text-xl" aria-hidden="true">›</span>
           </Link>
         </div>

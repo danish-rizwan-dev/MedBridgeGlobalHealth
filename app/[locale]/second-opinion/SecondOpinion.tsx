@@ -90,14 +90,14 @@ export default function SecondOpinion({ locale }: { locale: string }) {
         <section className="bg-white rounded-2xl p-6 lg:p-10 shadow-sm border border-gray-50 mb-6 lg:mb-8">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div>
-              <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat leading-tight mb-6">
+              <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat leading-tight mb-6">
                 {tr(l, { en: "When to Seek a Second Opinion", ru: "Когда стоит получить второе мнение", uz: "Qachon ikkinchi fikr olish kerak", kk: "Қашан екінші пікір алу керек" })}
               </h2>
               <ul className="space-y-3">
                 {whenToSeek.map((item, i) => (
                   <li key={i} className="flex items-start gap-3">
                     <CheckCircle className="w-5 h-5 text-[var(--color-brand-primary)] shrink-0 mt-0.5" />
-                    <span className="text-[#58595B] font-medium text-[15px]">{tr(l, item)}</span>
+                    <span className="text-[#334155] font-medium text-[15px]">{tr(l, item)}</span>
                   </li>
                 ))}
               </ul>
@@ -107,7 +107,7 @@ export default function SecondOpinion({ locale }: { locale: string }) {
               <div className="absolute inset-0 flex items-center justify-center p-8">
                 <div className="text-center">
                   <Stethoscope className="w-16 h-16 text-[var(--color-brand-primary)]/30 mx-auto mb-4" />
-                  <p className="text-[#414042] font-bold text-lg">{tr(l, { en: "Clarity leads to confidence", ru: "Ясность ведёт к уверенности", uz: "Aniqlik ishonchga olib keladi", kk: "Нақтылық сенімділікке әкеледі" })}</p>
+                  <p className="text-[#0F172A] font-bold text-lg">{tr(l, { en: "Clarity leads to confidence", ru: "Ясность ведёт к уверенности", uz: "Aniqlik ishonchga olib keladi", kk: "Нақтылық сенімділікке әкеледі" })}</p>
                 </div>
               </div>
             </div>
@@ -117,10 +117,10 @@ export default function SecondOpinion({ locale }: { locale: string }) {
         {/* How it works */}
         <section className="mb-6 lg:mb-8">
           <div className="text-center mb-8">
-            <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat">
+            <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat">
               {tr(l, { en: "How It Works", ru: "Как это работает", uz: "Qanday ishlaydi", kk: "Қалай жұмыс істейді" })}
             </h2>
-            <p className="text-[#58595B] font-medium mt-2 max-w-2xl mx-auto">
+            <p className="text-[#334155] font-medium mt-2 max-w-2xl mx-auto">
               {tr(l, { en: "A simple four-step process to get an expert medical opinion.", ru: "Простой процесс из четырёх шагов.", uz: "Ekspert tibbiy fikr olish uchun to'rt qadam.", kk: "Сараптамалық медициналық пікір алудың қарапайым төрт қадамы." })}
             </p>
           </div>
@@ -133,8 +133,8 @@ export default function SecondOpinion({ locale }: { locale: string }) {
                 <div className="flex items-center gap-2 mb-2">
                   <span className="text-[var(--color-brand-primary)] font-bold text-sm">{tr(l, { en: "Step", ru: "Шаг", uz: "Qadam", kk: "Қадам" })} {i + 1}</span>
                 </div>
-                <h3 className="text-[#414042] font-bold text-lg font-montserrat mb-1">{tr(l, step.title)}</h3>
-                <p className="text-[#58595B] text-sm font-medium">{tr(l, step.desc)}</p>
+                <h3 className="text-[#0F172A] font-bold text-lg font-montserrat mb-1">{tr(l, step.title)}</h3>
+                <p className="text-[#334155] text-sm font-medium">{tr(l, step.desc)}</p>
               </div>
             ))}
           </div>
@@ -142,7 +142,7 @@ export default function SecondOpinion({ locale }: { locale: string }) {
 
         {/* Benefits */}
         <section className="bg-white rounded-2xl p-6 lg:p-10 shadow-sm border border-gray-50 mb-6 lg:mb-8">
-          <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
+          <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
             {tr(l, { en: "Key Benefits", ru: "Основные преимущества", uz: "Asosiy afzalliklar", kk: "Негізгі артықшылықтар" })}
           </h2>
           <div className="grid sm:grid-cols-3 gap-6">
@@ -151,8 +151,8 @@ export default function SecondOpinion({ locale }: { locale: string }) {
                 <div className="w-14 h-14 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center mx-auto mb-4">
                   <ben.icon className="w-7 h-7 text-[var(--color-brand-primary)]" />
                 </div>
-                <h3 className="text-[#414042] font-bold text-lg font-montserrat mb-2">{tr(l, ben.title)}</h3>
-                <p className="text-[#58595B] text-sm font-medium">{tr(l, ben.desc)}</p>
+                <h3 className="text-[#0F172A] font-bold text-lg font-montserrat mb-2">{tr(l, ben.title)}</h3>
+                <p className="text-[#334155] text-sm font-medium">{tr(l, ben.desc)}</p>
               </div>
             ))}
           </div>
@@ -160,17 +160,17 @@ export default function SecondOpinion({ locale }: { locale: string }) {
 
         {/* FAQ */}
         <section className="bg-white rounded-2xl p-6 lg:p-10 shadow-sm border border-gray-50 mb-6 lg:mb-8">
-          <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
+          <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
             {tr(l, { en: "Frequently Asked Questions", ru: "Часто задаваемые вопросы", uz: "Tez-tez so'raladigan savollar", kk: "Жиі қойылатын сұрақтар" })}
           </h2>
           <div className="max-w-3xl mx-auto space-y-4">
             {faqs.map((faq, i) => (
               <details key={i} className="group rounded-xl border border-gray-100 bg-[#F9FAFB] open:bg-white transition-all">
-                <summary className="flex items-center justify-between px-5 py-4 cursor-pointer text-[#414042] font-bold text-[15px]">
+                <summary className="flex items-center justify-between px-5 py-4 cursor-pointer text-[#0F172A] font-bold text-[15px]">
                   {tr(l, faq.q)}
                   <ArrowRight className="w-4 h-4 text-[var(--color-brand-primary)] shrink-0 group-open:rotate-90 transition-transform ml-4" />
                 </summary>
-                <div className="px-5 pb-4 text-[#58595B] text-sm font-medium leading-relaxed">
+                <div className="px-5 pb-4 text-[#334155] text-sm font-medium leading-relaxed">
                   {tr(l, faq.a)}
                 </div>
               </details>
@@ -186,7 +186,7 @@ export default function SecondOpinion({ locale }: { locale: string }) {
           <p className="text-white/80 font-medium mb-6 max-w-2xl mx-auto">
             {tr(l, { en: "Share your case details and our team will connect you with the right specialist.", ru: "Расскажите о вашем случае, и мы подберём подходящего специалиста.", uz: "Holatingiz haqida ma'lumot bering, biz sizga mos mutaxassisni topamiz.", kk: "Жағдайыңыз туралы айтыңыз, біз сізге сәйкес маманды табамыз." })}
           </p>
-          <Link href="/treatment-cost-estimate" className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-[var(--color-brand-primary)] font-bold rounded-full hover:bg-white/90 transition-all">
+          <Link href="/treatment-cost-estimate" className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-[var(--color-brand-accent)] font-bold rounded-full hover:bg-white/90 transition-all">
             <FileSearch className="w-4 h-4" />
             {tr(l, { en: "Start Your Review", ru: "Начать проверку", uz: "Ko'rib chiqishni boshlash", kk: "Қарауды бастау" })}
           </Link>

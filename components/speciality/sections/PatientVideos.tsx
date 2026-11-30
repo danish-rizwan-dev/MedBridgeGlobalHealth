@@ -52,9 +52,9 @@ export default function PatientVideos({ videos }: { videos?: VideoItem[] }) {
 
   return (
     <section className="relative flex w-full flex-col items-center bg-white py-16 lg:py-24 overflow-hidden font-sans">
-      <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
+      <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
         <h2
-          className={`text-[#58595B] font-bold font-montserrat leading-none text-center ${
+          className={`text-[#334155] font-bold font-montserrat leading-none text-center ${
             locale === "en"
               ? "text-2xl md:text-4xl lg:text-[48px]"
               : "text-[20px] md:text-[28px] lg:text-[38px]"
@@ -118,14 +118,14 @@ export default function PatientVideos({ videos }: { videos?: VideoItem[] }) {
         <button
           onClick={scrollPrev}
           disabled={prevBtnDisabled}
-          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${prevBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-primary)] hover:bg-gray-50"}`}
+          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${prevBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-accent)] hover:bg-gray-50"}`}
         >
           <ChevronLeft size={28} strokeWidth={2.5} />
         </button>
         <button
           onClick={scrollNext}
           disabled={nextBtnDisabled}
-          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${nextBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-primary)] hover:bg-gray-50"}`}
+          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${nextBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-accent)] hover:bg-gray-50"}`}
         >
           <ChevronRight size={28} strokeWidth={2.5} />
         </button>

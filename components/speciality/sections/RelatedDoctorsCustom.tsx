@@ -41,8 +41,8 @@ export default function RelatedDoctorsCustom({ doctors }: RelatedDoctorsCustomPr
       <div className="max-w-[1440px] mx-auto flex flex-col items-center gap-8 md:gap-12 px-4 w-full">
         
         {/* Heading Box */}
-        <div className="border border-[#58595B] rounded-full w-full max-w-[90%] sm:max-w-[425px] min-h-[56px] sm:h-[73px] flex items-center justify-center bg-white px-6 py-2 sm:p-0">
-          <h2 className="font-bold text-xl sm:text-[32px] text-[#58595B] font-montserrat text-center leading-tight">
+        <div className="border border-[#334155] rounded-full w-full max-w-[90%] sm:max-w-[425px] min-h-[56px] sm:h-[73px] flex items-center justify-center bg-white px-6 py-2 sm:p-0">
+          <h2 className="font-bold text-xl sm:text-[32px] text-[#334155] font-montserrat text-center leading-tight">
             {tShared('related_doctors')}
           </h2>
         </div>
@@ -74,10 +74,10 @@ export default function RelatedDoctorsCustom({ doctors }: RelatedDoctorsCustomPr
 
                   {/* Info Container */}
                   <div className="flex flex-col items-center justify-between flex-1 py-4 w-full px-4 text-center">
-                    <h3 className="font-bold text-lg sm:text-[20px] text-[#58595B] font-montserrat leading-tight line-clamp-1 w-full px-1">
+                    <h3 className="font-bold text-lg sm:text-[20px] text-[#334155] font-montserrat leading-tight line-clamp-1 w-full px-1">
                       {doc.name}
                     </h3>
-                    <p className="font-semibold text-sm sm:text-[15px] text-[#58595B] font-montserrat leading-normal opacity-90">
+                    <p className="font-semibold text-sm sm:text-[15px] text-[#334155] font-montserrat leading-normal opacity-90">
                       {doc.exp.replace(/[^0-9+]/g, '')} {tShared('years_experience')}
                     </p>
                     <button
@@ -121,10 +121,10 @@ export default function RelatedDoctorsCustom({ doctors }: RelatedDoctorsCustomPr
 
               {/* Info Container */}
               <div className="flex flex-col items-center justify-between flex-1 py-5 w-full px-4">
-                <h3 className="font-bold text-[23px] text-[#58595B] font-montserrat text-center leading-tight">
+                <h3 className="font-bold text-[23px] text-[#334155] font-montserrat text-center leading-tight">
                   {doc.name}
                 </h3>
-                <p className="font-semibold text-[16px] text-[#58595B] font-montserrat text-center leading-none">
+                <p className="font-semibold text-[16px] text-[#334155] font-montserrat text-center leading-none">
                   {doc.exp.replace(/[^0-9+]/g, '')} {tShared('years_experience')}
                 </p>
                 <button

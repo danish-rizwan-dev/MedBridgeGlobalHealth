@@ -39,8 +39,8 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
       <div className="max-w-[1440px] mx-auto flex flex-col items-center gap-8 md:gap-12 px-4 w-full">
         
         {/* Heading Box */}
-        <div className="border border-[#58595B] rounded-full w-fit px-6 sm:px-10 py-3 sm:py-4 min-h-fit sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center">
-          <h2 className="font-bold text-xl sm:text-[32px] text-[#58595B] font-montserrat leading-tight">
+        <div className="border border-[#334155] rounded-full w-fit px-6 sm:px-10 py-3 sm:py-4 min-h-fit sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center">
+          <h2 className="font-bold text-xl sm:text-[32px] text-[#334155] font-montserrat leading-tight">
             {tShared('related_hospitals')}
           </h2>
         </div>
@@ -67,12 +67,12 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
 
                   {/* Info Container */}
                   <div className="flex flex-col items-center justify-between flex-1 py-4 w-full px-4 text-center">
-                    <h3 className="font-bold text-[15px] sm:text-[16px] text-[#58595B] font-montserrat leading-tight line-clamp-2 max-w-[95%]">
+                    <h3 className="font-bold text-[15px] sm:text-[16px] text-[#334155] font-montserrat leading-tight line-clamp-2 max-w-[95%]">
                       {hospital.name}
                     </h3>
                     
                     {/* Location and Bed Metric Row */}
-                    <div className="flex items-center gap-4 text-[#58595B] text-[13px] font-semibold my-1">
+                    <div className="flex items-center gap-4 text-[#334155] text-[13px] font-semibold my-1">
                       <div className="flex items-center gap-1">
                         <svg width="11" height="14" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                           <path d="M6 0C2.68629 0 0 2.68629 0 6C0 10.5 6 15 6 15C6 15 12 10.5 12 6C12 2.68629 9.31371 0 6 0ZM6 8.25C4.75736 8.25 3.75 7.24264 3.75 6C3.75 4.75736 4.75736 3.75 6 3.75C7.24264 3.75 8.25 4.75736 8.25 6C8.25 7.24264 7.24264 8.25 6 8.25Z" fill="var(--color-brand-primary)"/>
@@ -127,12 +127,12 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
 
               {/* Info Container */}
               <div className="flex flex-col items-center justify-between flex-1 py-4 w-full px-4">
-                <h3 className="font-bold text-[18px] text-[#58595B] font-montserrat text-center leading-tight">
+                <h3 className="font-bold text-[18px] text-[#334155] font-montserrat text-center leading-tight">
                   {hospital.name}
                 </h3>
                 
                 {/* Location and Bed Metric Row */}
-                <div className="flex items-center gap-6 text-[#58595B] text-[14px] font-semibold">
+                <div className="flex items-center gap-6 text-[#334155] text-[14px] font-semibold">
                   <div className="flex items-center gap-1">
                     <svg width="12" height="15" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M6 0C2.68629 0 0 2.68629 0 6C0 10.5 6 15 6 15C6 15 12 10.5 12 6C12 2.68629 9.31371 0 6 0ZM6 8.25C4.75736 8.25 3.75 7.24264 3.75 6C3.75 4.75736 4.75736 3.75 6 3.75C7.24264 3.75 8.25 4.75736 8.25 6C8.25 7.24264 7.24264 8.25 6 8.25Z" fill="var(--color-brand-primary)"/>

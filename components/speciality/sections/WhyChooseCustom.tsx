@@ -53,33 +53,33 @@ export default function WhyChooseUsCustom() {
 
           {/* ================= MOBILE/TABLET HEADER ================= */}
           <header className="flex flex-col items-center lg:hidden mb-12 px-6">
-            <div className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-6 px-10 py-4 w-fit mx-auto">
-              <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+            <div className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-6 px-10 py-4 w-fit mx-auto">
+              <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
                   ? "text-2xl md:text-3xl"
                   : "text-[20px] md:text-[28px]"
                 }`}>
                 {t('title')}
               </h2>
             </div>
-            <p className="text-[#58595B] text-base md:text-lg font-medium leading-relaxed max-w-[500px]">
+            <p className="text-[#334155] text-base md:text-lg font-medium leading-relaxed max-w-[500px]">
               {t('header_desc')}
             </p>
           </header>
 
           {/* ================= DESKTOP RIGHT SECTION ================= */}
           <div className="hidden lg:flex flex-col items-start text-left max-w-[420px] xl:max-w-[530px] order-2 lg:pt-[100px] xl:pt-[150px] px-6 lg:px-0">
-            <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-8 px-10 lg:px-14 py-4 lg:py-5 w-fit">
-              <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+            <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-8 px-10 lg:px-14 py-4 lg:py-5 w-fit">
+              <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
                   ? "text-2xl md:text-4xl lg:text-[42px]"
                   : "text-[20px] md:text-[28px] lg:text-[38px]"
                 }`}>
                 {t('title')}
               </h2>
             </header>
-            <p className="text-[#58595B] text-lg xl:text-[19px] font-medium leading-relaxed mb-10">
+            <p className="text-[#334155] text-lg xl:text-[19px] font-medium leading-relaxed mb-10">
               {t('header_desc')}
             </p>
-            <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-lg hover:bg-[var(--color-brand-primary-dark)] transition-all active:scale-95">
+            <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-accent)] text-white font-bold text-lg hover:bg-teal-700 transition-all active:scale-95">
               {t('contact_button')} <span className="text-xl" aria-hidden="true">›</span>
             </Link>
           </div>
@@ -102,10 +102,10 @@ export default function WhyChooseUsCustom() {
                         className="object-contain"
                       />
                     </div>
-                    <h3 className="text-[#58595B] font-bold text-base leading-tight text-left mb-2">
+                    <h3 className="text-[#334155] font-bold text-base leading-tight text-left mb-2">
                       {item.title}
                     </h3>
-                    <p className="text-[#58595B] text-xs font-medium leading-relaxed text-left line-clamp-4">
+                    <p className="text-[#334155] text-xs font-medium leading-relaxed text-left line-clamp-4">
                       {item.description}
                     </p>
                   </div>
@@ -143,7 +143,7 @@ export default function WhyChooseUsCustom() {
                   aria-hidden="true"
                   style={{
                     padding: '3px',
-                    background: 'linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)',
+                    background: 'linear-gradient(135deg, rgba(2,132,199,0.18) 0%, rgba(255,255,255,0.05) 50%, rgba(148,163,184,0.18) 100%)',
                     WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
                     WebkitMaskComposite: 'xor',
                     maskComposite: 'exclude',
@@ -159,8 +159,8 @@ export default function WhyChooseUsCustom() {
                     className="w-full h-full object-contain"
                   />
                 </div>
-                <h3 className="text-[#58595B] font-bold text-xl xl:text-[22px] mb-3 leading-tight">{item.title}</h3>
-                <p className="text-[#58595B] text-sm xl:text-[15px] font-medium leading-relaxed opacity-90">{item.description}</p>
+                <h3 className="text-[#334155] font-bold text-xl xl:text-[22px] mb-3 leading-tight">{item.title}</h3>
+                <p className="text-[#334155] text-sm xl:text-[15px] font-medium leading-relaxed opacity-90">{item.description}</p>
               </article>
             ))}
           </div>
@@ -168,7 +168,7 @@ export default function WhyChooseUsCustom() {
 
         {/* Mobile-only CTA */}
         <div className="lg:hidden w-full flex justify-center mt-8 px-6">
-          <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-lg active:scale-95 transition-all">
+          <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-accent)] text-white font-bold text-lg active:scale-95 transition-all">
             {t('contact_button')} <span className="text-xl" aria-hidden="true">›</span>
           </Link>
         </div>

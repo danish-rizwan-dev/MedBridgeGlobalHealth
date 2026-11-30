@@ -77,8 +77,8 @@ export default function FeaturedDestination() {
 
         {/* Header Block */}
         <header className="flex flex-col items-center mb-10 lg:mb-[60px] gap-6 lg:gap-[30px] text-center w-full mt-[-20px] lg:mt-[-140px] px-6">
-          <div className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-6 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white/50 backdrop-blur-sm shadow-sm">
-            <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+          <div className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-6 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white/50 backdrop-blur-sm shadow-sm">
+            <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
               ? "text-2xl md:text-4xl lg:text-[42px]"
               : "text-[20px] md:text-[28px] lg:text-[38px]"
               }`}>
@@ -86,7 +86,7 @@ export default function FeaturedDestination() {
             </h2>
           </div>
 
-          <p className="text-[#58595B] font-montserrat font-medium max-w-[340px] lg:max-w-[700px] text-[14px] lg:text-[18px] leading-[1.2] text-center opacity-90">
+          <p className="text-[#334155] font-montserrat font-medium max-w-[340px] lg:max-w-[700px] text-[14px] lg:text-[18px] leading-[1.2] text-center opacity-90">
             {t('desc')}
           </p>
         </header>
@@ -114,7 +114,7 @@ export default function FeaturedDestination() {
                         className="object-contain p-1"
                       />
                     </div>
-                    <span className="text-[#58595B] font-montserrat font-bold text-center text-[12px] px-1 leading-tight">
+                    <span className="text-[#334155] font-montserrat font-bold text-center text-[12px] px-1 leading-tight">
                       {dest.name}
                     </span>
                   </div>
@@ -137,7 +137,7 @@ export default function FeaturedDestination() {
                     className="object-contain"
                   />
                 </div>
-                <span className="text-[#58595B] font-montserrat font-bold text-center text-[16px] px-2 leading-tight transition-colors duration-500 group-hover:text-[var(--color-brand-primary)]">
+                <span className="text-[#334155] font-montserrat font-bold text-center text-[16px] px-2 leading-tight transition-colors duration-500 group-hover:text-[var(--color-brand-primary)]">
                   {dest.name}
                 </span>
 

@@ -78,13 +78,13 @@ export default async function PrivacyPolicyPage({
             <h1 className="text-4xl md:text-5xl font-bold text-[#202124] mb-6">
               {t('title')}
             </h1>
-            <div className="flex items-center gap-3 text-[#58595B] font-medium text-sm">
+            <div className="flex items-center gap-3 text-[#334155] font-medium text-sm">
               {t('last_updated')}
             </div>
           </header>
 
           <div className="prose prose-lg max-w-none">
-            <p className="text-[#58595B] text-xl leading-relaxed mb-12 whitespace-pre-line font-medium">
+            <p className="text-[#334155] text-xl leading-relaxed mb-12 whitespace-pre-line font-medium">
               {t('intro')}
             </p>
 
@@ -106,7 +106,7 @@ export default async function PrivacyPolicyPage({
                     </h2>
                     
                     {data.content && (
-                      <p className="text-[#58595B] text-lg leading-relaxed mb-6 whitespace-pre-line">
+                      <p className="text-[#334155] text-lg leading-relaxed mb-6 whitespace-pre-line">
                         {data.content}
                       </p>
                     )}
@@ -115,11 +115,11 @@ export default async function PrivacyPolicyPage({
                     {data.subsections && data.subsections.map((sub, idx) => (
                       <div key={idx} className="mt-8 first:mt-0 pl-4 border-l-2 border-gray-100">
                         <h3 className="text-xl font-bold text-[#202124] mb-4">{sub.title}</h3>
-                        {sub.content && <p className="text-[#58595B] text-lg mb-4">{sub.content}</p>}
+                        {sub.content && <p className="text-[#334155] text-lg mb-4">{sub.content}</p>}
                         {sub.items && (
                           <ul className="space-y-3 mb-6">
                             {sub.items.map((item, i) => (
-                              <li key={i} className="flex gap-3 text-[#58595B] text-lg">
+                              <li key={i} className="flex gap-3 text-[#334155] text-lg">
                                 <span className="text-[var(--color-brand-primary)] font-bold">•</span>
                                 <span>{item}</span>
                               </li>
@@ -133,8 +133,8 @@ export default async function PrivacyPolicyPage({
                     {data.items && (
                       <ul className="space-y-4 mb-6">
                         {data.items.map((item, i) => (
-                          <li key={i} className="flex gap-4 items-start text-[#58595B] text-lg">
-                            <div className="flex-shrink-0 w-6 h-6 rounded-md bg-gray-100 text-[#58595B] flex items-center justify-center text-xs font-bold mt-1">
+                          <li key={i} className="flex gap-4 items-start text-[#334155] text-lg">
+                            <div className="flex-shrink-0 w-6 h-6 rounded-md bg-gray-100 text-[#334155] flex items-center justify-center text-xs font-bold mt-1">
                               {i + 1}
                             </div>
                             <span className="leading-relaxed">{item}</span>
@@ -144,7 +144,7 @@ export default async function PrivacyPolicyPage({
                     )}
 
                     {data.footer && (
-                      <div className="text-[#58595B] text-lg leading-relaxed mt-6 italic bg-gray-50/50 p-6 rounded-xl border border-gray-100 whitespace-pre-line">
+                      <div className="text-[#334155] text-lg leading-relaxed mt-6 italic bg-gray-50/50 p-6 rounded-xl border border-gray-100 whitespace-pre-line">
                         {data.footer}
                       </div>
                     )}

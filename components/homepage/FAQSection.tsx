@@ -68,8 +68,8 @@ export default function FAQSection() {
           {/* Header Title + Subtitle Wrapper */}
           <div className="flex flex-col items-center md:items-start gap-4 md:gap-3 w-full md:max-w-[380px] lg:max-w-none">
             {/* FAQs Badge Heading */}
-            <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full px-8 lg:px-9 py-3 w-fit bg-white/10">
-              <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+            <header className="flex items-center justify-center border-2 border-[#334155] rounded-full px-8 lg:px-9 py-3 w-fit bg-white/10">
+              <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
                   ? "text-2xl md:text-2xl lg:text-[36px]"
                   : "text-[20px] md:text-[24px] lg:text-[32px]"
                 }`}>
@@ -78,7 +78,7 @@ export default function FAQSection() {
             </header>
 
             {/* Main Subtitle */}
-            <h3 className="text-[#58595B] font-montserrat font-bold text-[30px] md:text-[34px] lg:text-[38px] leading-[115%] tracking-[0px]">
+            <h3 className="text-[#334155] font-montserrat font-bold text-[30px] md:text-[34px] lg:text-[38px] leading-[115%] tracking-[0px]">
               {t('subtitle')}
             </h3>
           </div>
@@ -94,7 +94,7 @@ export default function FAQSection() {
               style={{
                 padding: "2px",
                 background:
-                  "linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
+                  "linear-gradient(135deg, rgba(2,132,199,0.18) 0%, rgba(255,255,255,0.05) 50%, rgba(148,163,184,0.18) 100%)",
                 WebkitMask:
                   "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                 WebkitMaskComposite: "xor",
@@ -102,14 +102,14 @@ export default function FAQSection() {
               }}
             />
 
-            <h4 className="text-[20px] font-bold text-[#414042] mb-3">
+            <h4 className="text-[20px] font-bold text-[#0F172A] mb-3">
               {t('book_title')}
             </h4>
-            <p className="text-[#58595B] text-[15px] font-semibold mb-5 max-w-[240px] leading-tight">
+            <p className="text-[#334155] text-[15px] font-semibold mb-5 max-w-[240px] leading-tight">
               {t('book_desc')}
             </p>
 
-            <button className="bg-[var(--color-brand-primary)] text-white px-5 py-3 rounded-full flex items-center gap-3 font-bold shadow-lg transition-all hover:scale-105 active:scale-95">
+            <button className="bg-[var(--color-brand-accent)] text-white px-5 py-3 rounded-full flex items-center gap-3 font-bold shadow-lg transition-all hover:scale-105 active:scale-95">
               <Image
                 src="/images/sections/common/appointment-calendar.svg"
                 width={20}
@@ -139,7 +139,7 @@ export default function FAQSection() {
                   style={{
                     padding: "2px",
                     background:
-                      "linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
+                      "linear-gradient(135deg, rgba(2,132,199,0.18) 0%, rgba(255,255,255,0.05) 50%, rgba(148,163,184,0.18) 100%)",
                     WebkitMask:
                       "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                     WebkitMaskComposite: "xor",
@@ -151,17 +151,17 @@ export default function FAQSection() {
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className="relative w-full flex items-center justify-between px-6 md:px-8 py-5 text-left z-10 select-none"
                 >
-                  <span className="text-[#414042] font-bold text-[17px] md:text-[19px] lg:text-[20px] leading-tight pr-4">
+                  <span className="text-[#0F172A] font-bold text-[17px] md:text-[19px] lg:text-[20px] leading-tight pr-4">
                     {faq.question}
                   </span>
 
                   {/* Plus/Cross Button */}
                   <div className="shrink-0 w-4 h-4 flex items-center justify-center relative scale-90">
                     <div
-                      className={`absolute w-full h-[2.5px] bg-[#58595B] rounded-full transition-transform duration-300 ${isOpen ? "rotate-[135deg]" : "rotate-0"}`}
+                      className={`absolute w-full h-[2.5px] bg-[#334155] rounded-full transition-transform duration-300 ${isOpen ? "rotate-[135deg]" : "rotate-0"}`}
                     />
                     <div
-                      className={`absolute h-full w-[2.5px] bg-[#58595B] rounded-full transition-transform duration-300 ${isOpen ? "rotate-[135deg]" : "rotate-0"}`}
+                      className={`absolute h-full w-[2.5px] bg-[#334155] rounded-full transition-transform duration-300 ${isOpen ? "rotate-[135deg]" : "rotate-0"}`}
                     />
                   </div>
                 </button>
@@ -169,7 +169,7 @@ export default function FAQSection() {
                 <div
                   className={`relative z-10 px-6 md:px-8 overflow-hidden transition-all duration-500 ease-in-out ${isOpen ? "max-h-[220px] pb-5 opacity-100" : "max-h-0 opacity-0"}`}
                 >
-                  <p className="text-[#58595B] text-[14px] md:text-[15px] font-semibold leading-relaxed max-w-[96%]">
+                  <p className="text-[#334155] text-[14px] md:text-[15px] font-semibold leading-relaxed max-w-[96%]">
                     {faq.answer}
                   </p>
                 </div>

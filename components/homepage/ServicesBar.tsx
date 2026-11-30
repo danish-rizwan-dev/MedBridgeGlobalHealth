@@ -23,42 +23,41 @@ export default function ServiceBar() {
     <nav id="services" className="relative w-full flex justify-center px-4 lg:px-0 z-40" aria-label="Quick Services">
 
       {/* --- MOBILE VIEW --- */}
-      <div className="md:hidden absolute top-0 left-1/2 -translate-x-1/2 -translate-y-[55%] w-[300px] h-[300px] bg-[var(--color-brand-primary)]/15 blur-[100px] rounded-full pointer-events-none" style={{ zIndex: -1 }} />
+      <div className="md:hidden absolute top-[50px] left-1/2 -translate-x-1/2 -translate-y-[35%] w-[300px] h-[300px] bg-[var(--color-brand-primary)]/10 blur-[100px] rounded-full pointer-events-none" style={{ zIndex: -1 }} />
 
       {/* FIXED CONTAINER:
         - Added `absolute left-1/2 -translate-x-1/2` alongside `-translate-y-1/2`.
         - Combining both translations into a single string (`-translate-x-1/2 -translate-y-1/2`) guarantees perfect, pixel-accurate geometric centering on high-density displays (Pro Max, Ultra).
       */}
-      <div className="absolute left-1/2 -translate-x-1/2 -translate-y-1/2 flex md:hidden flex-col items-center justify-center w-full max-w-[351.11px] mb-[10px]">
+      <div className="absolute left-1/2 -translate-x-1/2 -translate-y-[28%] flex md:hidden flex-col items-center justify-center w-full max-w-[370px] mb-[10px]">
         <div
           className="relative flex items-center justify-center bg-white/10 backdrop-blur-md"
           style={{ 
-            width: "351.11px", 
-            height: "328px", 
-            borderRadius: "33.76px", 
-            padding: "25px", 
+            width: "min(370px, calc(100vw - 32px))",
+            height: "360px",
+            borderRadius: "30px",
+            padding: "20px",
             boxShadow: "0 10px 40px rgba(0, 0, 0, 0.08)" 
           }}
         >
-          <div className="relative z-10 flex flex-col gap-[4px] w-[301.11px] h-[278px]">
-            <div className="grid grid-cols-2 gap-[2px] w-full bg-[var(--color-brand-primary)]/20 overflow-hidden" style={{ borderRadius: "21.6px 21.6px 0 0" }}>
+          <div className="relative z-10 flex h-[300px] w-full flex-col gap-1">
+            <div className="grid h-[202px] w-full grid-cols-2 gap-[2px] overflow-hidden rounded-t-2xl bg-[var(--color-brand-border)]">
               {mobileTopServices.map((service, idx) => (
                 <Link
                   href={`/${service.slug}`}
                   key={idx}
-                  className="group flex flex-col items-center justify-center bg-white text-center px-2 hover:bg-[var(--color-brand-primary)]"
-                  style={{ width: "149.5px", height: "90px" }}
+                  className="group flex h-[100px] min-w-0 flex-col items-center justify-center bg-white px-2 text-center hover:bg-[var(--color-brand-accent)]"
                 >
-                  <div className="relative w-7 h-7 mb-1 transition-all group-hover:scale-110 group-hover:brightness-0 group-hover:invert">
+                  <div className="relative mb-1 h-10 w-10 transition-all group-hover:scale-110 group-hover:brightness-0 group-hover:invert">
                     <Image
                       src={service.icon}
                       alt={`${service.label} icon`}
                       fill
                       priority
-                      className="object-contain"
+                      className="brand-themed-icon object-contain"
                     />
                   </div>
-                  <span className="text-[11px] font-bold text-[#58595B] font-montserrat leading-tight group-hover:text-white">
+                  <span className="text-[11px] font-bold text-[#334155] font-montserrat leading-tight group-hover:text-white">
                     {service.label}
                   </span>
                 </Link>
@@ -67,10 +66,9 @@ export default function ServiceBar() {
 
             <button
               onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-              className="flex items-center justify-center gap-2 bg-[var(--color-brand-primary)] w-full h-[90px] active:scale-[0.98] px-4 cursor-pointer"
-              style={{ borderBottomLeftRadius: "21.6px", borderBottomRightRadius: "21.6px" }}
+              className="flex h-[94px] w-full cursor-pointer items-center justify-center gap-2 rounded-b-2xl bg-[var(--color-brand-accent)] px-4 active:scale-[0.98]"
             >
-              <div className="relative w-8 h-8 shrink-0">
+              <div className="relative h-10 w-10 shrink-0">
                 <Image
                   src={mobileCTA.icon}
                   alt={`${mobileCTA.label} icon`}
@@ -88,7 +86,7 @@ export default function ServiceBar() {
 
       {/* --- SPACER FOR ABSOLUTE POSITIONING BELOW --- */}
       {/* Since the mobile layout container is now absolute to prevent sub-pixel offset distortions on large screens, we use a structural mobile-only placeholder spacer underneath to reserve height context in the layout flow seamlessly. */}
-      <div className="md:hidden w-full h-[164px]" aria-hidden="true" />
+      <div className="md:hidden w-full h-[288px]" aria-hidden="true" />
 
       {/* --- TABLET & DESKTOP VIEW --- */}
       <div
@@ -96,7 +94,7 @@ export default function ServiceBar() {
         style={{ zIndex: -1 }}
       />
 
-      <div className="relative flex items-center justify-center w-full max-w-[1400px] -translate-y-1/2 mt-[-100px] lg:mt-[-160px]">
+      <div className="relative flex items-center justify-center w-full max-w-[1400px] -mt-[80px]">
 
         {/* Glassmorphic Left Arrow */}
         <button
@@ -121,14 +119,14 @@ export default function ServiceBar() {
         </button>
 
         <div
-          className="hidden md:flex relative flex-row items-center justify-center w-full max-w-[95%] lg:max-w-[1000px] xl:max-w-[1317px] h-[160px] lg:h-[226px] rounded-[30px] lg:rounded-[50px] p-[10px] lg:p-[23px]"
+          className="hidden md:flex relative flex-row items-center justify-center w-full max-w-[95%] lg:max-w-[1000px] xl:max-w-[1317px] h-[160px] lg:h-[226px] rounded-[24px] lg:rounded-[32px] p-[10px] lg:p-[18px]"
           style={{
             background: "rgba(255, 255, 255, 0.1)",
             backdropFilter: "blur(50px)",
             boxShadow: "10px 20px 30px 0px rgba(0, 0, 0, 0.1)"
           }}
         >
-          <div className="relative z-10 flex flex-row items-stretch justify-center w-full h-full rounded-[25px] lg:rounded-[40px] overflow-hidden">
+          <div className="relative z-10 flex flex-row items-stretch justify-center w-full h-full rounded-[18px] lg:rounded-[24px] overflow-hidden">
             {services.map((service, index) => {
               const isConsult = service.slug === "free-consultation";
               const content = (
@@ -138,10 +136,10 @@ export default function ServiceBar() {
                       src={service.icon}
                       alt={`${service.label} service icon`}
                       fill
-                      className="object-contain"
+                      className="brand-themed-icon object-contain"
                     />
                   </div>
-                  <span className="text-center lg:text-left group-hover:text-white text-[#58595B] font-montserrat font-bold text-[12px] lg:text-[15px] xl:text-[18px] leading-tight max-w-[120px] lg:max-w-[130px] xl:max-w-[160px]">
+                  <span className="text-center lg:text-left group-hover:text-white text-[#334155] font-montserrat font-bold text-[12px] lg:text-[15px] xl:text-[18px] leading-tight max-w-[120px] lg:max-w-[130px] xl:max-w-[160px]">
                     {service.label}
                   </span>
                 </>
@@ -151,7 +149,7 @@ export default function ServiceBar() {
                 <button
                   key={index}
                   onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[var(--color-brand-primary)] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4 cursor-pointer outline-none border-none"
+                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[var(--color-brand-accent)] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4 cursor-pointer outline-none border-none"
                 >
                   {content}
                 </button>
@@ -159,7 +157,7 @@ export default function ServiceBar() {
                 <Link
                   href={`/${service.slug}`}
                   key={index}
-                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[var(--color-brand-primary)] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4"
+                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[var(--color-brand-accent)] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4"
                 >
                   {content}
                 </Link>

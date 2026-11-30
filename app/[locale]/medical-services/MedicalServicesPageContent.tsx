@@ -78,7 +78,7 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
   ];
 
   return (
-    <main className="min-h-screen bg-[#FAFAFA] text-[#414042]">
+    <main className="min-h-screen bg-[#FAFAFA] text-[#0F172A]">
       <section className="relative overflow-hidden bg-gradient-to-br from-[var(--color-brand-primary)] to-[var(--color-brand-primary-dark)] text-white">
         <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,_rgba(255,255,255,0.45),_transparent_40%)]" />
         <div className="relative max-w-[1200px] mx-auto px-6 py-16 lg:py-24">
@@ -94,7 +94,7 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
               {tr(l, { en: "From complex surgery to rehabilitation, MedBridge Global Health helps international patients navigate medical services, hospital appointments, and complete travel support.", ru: "От сложных операций до реабилитации — MedBridge Global Health помогает международным пациентам ориентироваться в медицинских услугах, записях в больницу и поддержке путешествий.", uz: "Murakkab jarrohlikdan tiklanishga qadar — MedBridge Global Health xalqaro bemorlarga tibbiy xizmatlar, shifoxona tayinlash va sayohat yordamida yo‘l-yo‘riq ko‘rsatadi.", kk: "Күрделі хирургиядан реабилитацияға дейін — MedBridge Global Health халықаралық науқастарға медициналық қызметтерді, аурухана қабылдауларын және толық сапар қолдауын ұйымдастыруға көмектеседі." })}
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4">
-              <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-[var(--color-brand-primary)] font-bold shadow-lg shadow-[#00000020] hover:opacity-95 transition">
+              <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-[var(--color-brand-accent)] font-bold shadow-lg shadow-[#00000020] hover:opacity-95 transition">
                 {tr(l, { en: "Get Started", ru: "Начать", uz: "Boshlash", kk: "Бастау" })}
                 <ArrowRight className="w-4 h-4" />
               </Link>
@@ -114,7 +114,7 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
                 <item.icon className="w-6 h-6" />
               </div>
               <h2 className="font-bold text-xl mb-3 font-montserrat">{tr(l, item.title)}</h2>
-              <p className="text-[#58595B] text-sm leading-relaxed">{tr(l, item.description)}</p>
+              <p className="text-[#334155] text-sm leading-relaxed">{tr(l, item.description)}</p>
             </div>
           ))}
         </div>
@@ -135,7 +135,7 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
             {highlightCards.map((card, index) => (
               <div key={index} className="rounded-[28px] bg-white p-8 shadow-sm border border-gray-100">
                 <h3 className="font-semibold text-xl mb-3 font-montserrat">{tr(l, card.label)}</h3>
-                <p className="text-[#58595B] text-sm leading-relaxed">{tr(l, card.description)}</p>
+                <p className="text-[#334155] text-sm leading-relaxed">{tr(l, card.description)}</p>
               </div>
             ))}
           </div>
@@ -150,7 +150,7 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
                 <h3 className="font-bold text-xl font-montserrat">{tr(l, card.title)}</h3>
                 <ArrowRight className="w-5 h-5 text-[var(--color-brand-primary)] transition group-hover:translate-x-1" />
               </div>
-              <p className="text-[#58595B] text-sm leading-relaxed">{tr(l, card.description)}</p>
+              <p className="text-[#334155] text-sm leading-relaxed">{tr(l, card.description)}</p>
             </Link>
           ))}
         </div>
@@ -170,7 +170,7 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
                 {tr(l, { en: "We arrange hospital appointments, treatment plans, and travel support so you can focus on recovery.", ru: "Мы организуем записи в больницы, планы лечения и поддержку поездки, чтобы вы могли сосредоточиться на восстановлении.", uz: "Biz shifoxona uchrashuvlari, davolash rejasi va sayohat yordamini tashkil qilamiz, siz tiklanishga e'tibor qaratasiz.", kk: "Біз аурухана қабылдауларын, емдеу жоспарларын және сапар қолдауын ұйымдастырамыз, сіз қалпына келуге көңіл бөле аласыз." })}
               </p>
             </div>
-            <div className="rounded-[32px] bg-white p-10 text-[#414042] shadow-xl">
+            <div className="rounded-[32px] bg-white p-10 text-[#0F172A] shadow-xl">
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-12 h-12 rounded-3xl bg-[var(--color-brand-surface-strong)] flex items-center justify-center text-[var(--color-brand-primary)]">
                   <Globe className="w-6 h-6" />
@@ -182,10 +182,10 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
                   </a>
                 </div>
               </div>
-              <p className="text-[#58595B] text-sm leading-relaxed mb-8">
+              <p className="text-[#334155] text-sm leading-relaxed mb-8">
                 {tr(l, { en: "International patients can contact us for a free medical services consultation.", ru: "Международные пациенты могут связаться с нами для бесплатной консультации по медицинским услугам.", uz: "Xalqaro bemorlar bepul tibbiy xizmatlar bo'yicha maslahat olishlari mumkin.", kk: "Халықаралық науқастар бізбен медициналық қызметтер бойынша тегін кеңес алу үшін байланыса алады." })}
               </p>
-              <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-[var(--color-brand-primary)] px-6 py-3 text-white font-bold hover:bg-[var(--color-brand-primary-dark)] transition">
+              <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-[var(--color-brand-accent)] px-6 py-3 text-white font-bold hover:bg-teal-700 transition">
                 <ArrowRight className="w-4 h-4" />
                 {tr(l, { en: "Contact Us", ru: "Свяжитесь с нами", uz: "Biz bilan bog'laning", kk: "Бізбен хабарласыңыз" })}
               </Link>

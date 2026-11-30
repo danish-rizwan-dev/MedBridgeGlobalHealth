@@ -49,10 +49,10 @@ export default function AdvancedTechniques({
       
       {/* ─── TOP SECTION: HEADERS ─── */}
       <div className="bg-white py-12 md:py-16 text-center px-4">
-        <h2 className="text-[#58595B] font-bold text-2xl sm:text-4xl lg:text-[47px] leading-tight mb-4 max-w-[765px] mx-auto">
+        <h2 className="text-[#334155] font-bold text-2xl sm:text-4xl lg:text-[47px] leading-tight mb-4 max-w-[765px] mx-auto">
           {specLang.techniques_title_full || tShared('techniques_used')}
         </h2>
-        <p className="text-[#58595B] font-semibold text-sm sm:text-[18px] leading-relaxed max-w-[573px] mx-auto opacity-90">
+        <p className="text-[#334155] font-semibold text-sm sm:text-[18px] leading-relaxed max-w-[573px] mx-auto opacity-90">
           {specLang.techniques_subtitle_full || tShared('hospitals_equipped')}
         </p>
       </div>

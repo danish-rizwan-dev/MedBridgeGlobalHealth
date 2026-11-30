@@ -106,8 +106,8 @@ export default function MedBridgeGlobalNetwork() {
     <section className="relative w-full bg-transparent flex flex-col items-center mt-12 lg:mt-16 mb-16 ">
 
       {/* HEADING */}
-      <header className="relative z-10 flex items-center justify-center border-2 border-[#58595B] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white">
-        <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+      <header className="relative z-10 flex items-center justify-center border-2 border-[#334155] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white">
+        <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
             ? "text-2xl md:text-3xl lg:text-[42px]"
             : "text-[20px] md:text-[28px] lg:text-[38px]"
           }`}>
@@ -252,9 +252,9 @@ export default function MedBridgeGlobalNetwork() {
 
                         <Link
                           href="/contact"
-                          className="bg-white text-[#58595B] px-3 md:px-3.5 py-2.5 lg:px-6 lg:py-3 rounded-full font-bold text-[11px] md:text-[12px] lg:text-[15px] flex items-center gap-1.5 md:gap-2 shadow-lg transition-transform hover:scale-105"
+                          className="bg-white text-[#334155] px-3 md:px-3.5 py-2.5 lg:px-6 lg:py-3 rounded-full font-bold text-[11px] md:text-[12px] lg:text-[15px] flex items-center gap-1.5 md:gap-2 shadow-lg transition-transform hover:scale-105"
                         >
-                          <Phone size={14} className="md:w-[16px]" fill="#58595B" />
+                          <Phone size={14} className="md:w-[16px]" fill="#334155" />
                           <span className="whitespace-nowrap">{t('contact_now')}</span>
                         </Link>
                       </div>
@@ -275,7 +275,7 @@ export default function MedBridgeGlobalNetwork() {
               onClick={() => emblaApi?.scrollTo(i)}
               aria-label={`Go to slide ${i + 1}`}
               aria-current={selectedIndex === i ? "true" : "false"}
-              className={`h-2 rounded-full transition-all duration-500 ease-out ${selectedIndex === i ? "w-8 bg-[var(--color-brand-primary)]" : "w-2 bg-gray-200"}`}
+              className={`h-2 rounded-full transition-all duration-500 ease-out ${selectedIndex === i ? "w-8 bg-[var(--color-brand-accent)]" : "w-2 bg-gray-200"}`}
             />
           ))}
         </nav>

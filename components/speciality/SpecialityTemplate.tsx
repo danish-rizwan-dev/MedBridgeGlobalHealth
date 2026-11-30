@@ -44,7 +44,7 @@ export default function SpecialityTemplate({
   const hospitalsToUse = specLang.hospitals && specLang.hospitals.length > 0 ? specLang.hospitals : data.hospitals;
 
   return (
-    <div className="bg-white min-h-screen font-sans antialiased text-[#414042]">
+    <div className="bg-white min-h-screen font-sans antialiased text-[#0F172A]">
 
       {/* ─── 1. HERO SECTION ─── */}
       <SpecialityHero data={data} specLang={specLang} locale={locale} specialityKey={specialityKey} />

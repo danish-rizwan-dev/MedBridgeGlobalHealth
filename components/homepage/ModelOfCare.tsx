@@ -38,14 +38,14 @@ export default function ModelOfCare() {
   ];
 
   return (
-    <section className="relative flex flex-col items-center bg-white md:bg-white mx-auto py-10 md:py-16 w-full max-w-[1355px] px-0 md:px-0">
+    <section className="relative mx-auto flex w-full max-w-[1355px] flex-col items-center bg-white px-0 pt-10 pb-16 md:px-0 md:py-16">
 
       {/* ORANGE BACKGROUND: Kept original 450px height for mobile, expanded for tablets */}
-      <div className="absolute inset-x-0 bg-[var(--color-brand-primary)] lg:hidden -top-12 h-[450px] md:h-[520px]" />
+      <div className="absolute inset-x-0 -top-4 h-[450px] bg-[var(--color-brand-primary)] lg:hidden md:h-[520px]" />
 
       {/* DESKTOP HEADER */}
-      <header className="hidden lg:flex items-center justify-center border-2 border-[#58595B] rounded-full mb-20 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
-        <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+      <header className="hidden lg:flex items-center justify-center border-2 border-[#334155] rounded-full mb-20 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
+        <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
           ? "text-2xl md:text-3xl lg:text-[42px]"
           : "text-[20px] md:text-[28px] lg:text-[38px]"
           }`}>
@@ -139,7 +139,7 @@ export default function ModelOfCare() {
               >
                 <div className="flex items-center justify-between">
                   <span
-                    className={`font-montserrat font-bold text-[16px] md:text-[18px] leading-tight flex-1 transition-colors duration-300 ${isHighlighted ? 'text-[var(--color-brand-primary)]' : 'text-[#58595B]'}`}
+                    className={`font-montserrat font-bold text-[16px] md:text-[18px] leading-tight flex-1 transition-colors duration-300 ${isHighlighted ? 'text-[var(--color-brand-primary)]' : 'text-[#334155]'}`}
                   >
                     {step.title}
                   </span>
@@ -155,7 +155,7 @@ export default function ModelOfCare() {
                 </div>
 
                 <div className={`overflow-hidden transition-all duration-500 ${isActive ? 'max-h-[200px] opacity-100 mt-2' : 'max-h-0 opacity-0'}`}>
-                  <p className="text-[#58595B] font-montserrat font-medium text-[14px] md:text-[15px] leading-[1.3] text-center">
+                  <p className="text-[#334155] font-montserrat font-medium text-[14px] md:text-[15px] leading-[1.3] text-center">
                     {step.desc}
                   </p>
                 </div>
@@ -173,12 +173,12 @@ export default function ModelOfCare() {
 function Card({ title, desc, isMobile, knowMoreText }: { title: string; desc: string; isMobile?: boolean; knowMoreText: string }) {
   return (
     <div className={`flex flex-col items-center text-center ${isMobile ? 'w-full' : 'w-[300px]'}`}>
-      <h3 className="text-[#58595B] font-bold mb-3 text-[18px] md:text-[23px] font-montserrat leading-[1.2] tracking-[-0.38px]">
+      <h3 className="text-[#334155] font-bold mb-3 text-[18px] md:text-[23px] font-montserrat leading-[1.2] tracking-[-0.38px]">
         {title}
       </h3>
 
       <p
-        className="text-[#58595B] mb-6 font-montserrat"
+        className="text-[#334155] mb-6 font-montserrat"
         style={{
           fontWeight: 600,
           fontSize: isMobile ? "15px" : "17px",
@@ -192,7 +192,7 @@ function Card({ title, desc, isMobile, knowMoreText }: { title: string; desc: st
 
       <Link
         href="/speciality"
-        className="flex items-center justify-center bg-[var(--color-brand-primary)] text-white rounded-[50px] font-bold transition-all active:scale-95 md:hover:scale-105 shadow-md"
+        className="flex items-center justify-center bg-[var(--color-brand-accent)] text-white rounded-[50px] font-bold transition-all active:scale-95 md:hover:scale-105 shadow-md"
         style={{ width: "159.36px", height: "40px", gap: "10px" }}
       >
         <span className="text-[14px] md:text-[16px]">{knowMoreText}</span>

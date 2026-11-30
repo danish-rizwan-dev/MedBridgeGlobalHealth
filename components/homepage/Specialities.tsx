@@ -38,21 +38,11 @@ export default function Specialities() {
   const showScrolling = !search;
 
   return (
-    <section id="specialities" className="relative w-full overflow-hidden">
-      {/* Background Strokes Layer */}
-      <div className="absolute inset-0 pointer-events-none z-0 opacity-80" aria-hidden="true">
-        <Image
-          src="/images/sections/process-flow/background-strokes.png"
-          alt=""
-          fill
-          className="object-cover object-top"
-          priority
-        />
-      </div>
+    <section id="specialities" className="relative w-full overflow-hidden bg-[#FBFCFA]">
       <div className="relative z-10 flex flex-col items-center px-6 py-16 lg:py-24">
 
-        <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
-          <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+        <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
+          <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
             ? "text-2xl md:text-3xl lg:text-[42px]"
             : "text-[20px] md:text-[28px] lg:text-[38px]"
             }`}>
@@ -61,7 +51,7 @@ export default function Specialities() {
         </header>
 
         {/* --- MOBILE/IPAD VIEW --- */}
-        <div className="flex md:hidden flex-col items-center bg-white/60 backdrop-blur-3xl border-[2.03px] border-white/80 rounded-[33.76px] p-[25px] gap-[20px] w-full max-w-[351px] transition-all duration-500 overflow-hidden">
+        <div className="flex md:hidden flex-col items-center rounded-2xl border border-slate-200 bg-white p-6 gap-5 w-full max-w-[351px] shadow-[0_8px_28px_rgba(15,23,42,0.04)] transition-all duration-300 overflow-hidden">
 
           {showScrolling ? (
             <div className="w-full h-[328px] overflow-hidden relative">
@@ -81,11 +71,11 @@ export default function Specialities() {
                       <div className="relative w-[35px] h-[35px]">
                         <Image src={item.icon} alt={item.title} fill className="object-contain" />
                       </div>
-                      <span className="font-montserrat font-bold text-[#58595B] text-lg">
+                      <span className="font-montserrat font-bold text-[#334155] text-lg">
                         {item.title}
                       </span>
                     </div>
-                    <div className="bg-[#58595B] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
+                    <div className="bg-[#334155] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M9 18l6-6-6-6" />
                       </svg>
@@ -106,11 +96,11 @@ export default function Specialities() {
                     <div className="relative w-[35px] h-[35px]">
                       <Image src={item.icon} alt={item.title} fill className="object-contain" />
                     </div>
-                    <span className="font-montserrat font-bold text-[#58595B] text-lg">
+                    <span className="font-montserrat font-bold text-[#334155] text-lg">
                       {item.title}
                     </span>
                   </div>
-                  <div className="bg-[#58595B] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
+                  <div className="bg-[#334155] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M9 18l6-6-6-6" />
                     </svg>
@@ -138,7 +128,7 @@ export default function Specialities() {
           {!search && (
             <Link
               href="/speciality"
-              className="flex items-center w-full h-[49px] bg-[var(--color-brand-primary)] rounded-full text-white font-bold pl-[40px] pr-[30px] active:scale-95 transition-all hover:bg-[var(--color-brand-primary-dark)] whitespace-nowrap"
+              className="flex items-center w-full h-[49px] bg-[var(--color-brand-accent)] rounded-full text-white font-bold pl-[40px] pr-[30px] active:scale-95 transition-all hover:bg-teal-700 whitespace-nowrap"
             >
               <span className="mr-3">{t('view_all')}</span>
               <span className="text-xl">›</span>
@@ -153,19 +143,7 @@ export default function Specialities() {
               <Link
                 key={index}
                 href={`/speciality/${item.slug}`}
-                className="group relative flex flex-col items-center justify-center p-4 lg:p-5 xl:p-8 overflow-hidden transition-all duration-500 hover:-translate-y-[8px] hover:shadow-2xl hover:![background:linear-gradient(rgba(255,255,255,0.95),rgba(255,255,255,0.95))_padding-box,var(--color-brand-primary)_border-box] cursor-pointer"
-                style={{
-                  borderRadius: "32px",
-                  border: "3px solid transparent",
-                  background: `
-                    linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.72)) padding-box,
-                    linear-gradient(39.31deg, rgba(255, 255, 255, 0.05) 45.41%, rgba(34, 186, 200, 0.6) 93.87%) border-box,
-                    linear-gradient(222.62deg, rgba(255, 255, 255, 0.2) 14.53%, rgba(255, 255, 255, 0.8) 101.14%) border-box
-                  `,
-                  boxShadow: "10px 24px 50px 0px rgba(67, 41, 57, 0.1)",
-                  backdropFilter: "blur(50px)",
-                  WebkitBackdropFilter: "blur(50px)"
-                }}
+                className="group relative flex flex-col items-center justify-center overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_8px_28px_rgba(15,23,42,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-brand-accent)]/35 hover:shadow-[0_14px_36px_rgba(15,23,42,0.08)] lg:p-5 xl:p-8 cursor-pointer"
               >
                 <div className="relative z-20 w-[60px] h-[60px] lg:w-[85px] lg:h-[85px] mb-6 transition-transform duration-500 group-hover:scale-110">
                   <Image
@@ -175,7 +153,7 @@ export default function Specialities() {
                     className="object-contain"
                   />
                 </div>
-                <h3 className="relative z-20 text-[#414042] text-[18px] lg:text-[22px] font-bold font-montserrat mb-4 group-hover:text-[var(--color-brand-primary)] transition-colors leading-tight text-center">
+                <h3 className="relative z-20 text-[#0F172A] text-[18px] lg:text-[22px] font-bold font-montserrat mb-4 group-hover:text-[var(--color-brand-primary)] transition-colors leading-tight text-center">
                   {item.title}
                 </h3>
                 <div className="relative z-20 text-[14px] font-bold text-gray-400 group-hover:text-[var(--color-brand-primary)] transition-all flex items-center gap-1">
@@ -188,7 +166,7 @@ export default function Specialities() {
           <div className="flex justify-center mt-12 lg:mt-16">
             <Link
               href="/speciality"
-              className="group relative z-20 flex items-center gap-3 px-8 lg:px-10 py-3 lg:py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-base lg:text-lg hover:bg-[var(--color-brand-primary-dark)] transition-all"
+              className="group relative z-20 flex items-center gap-3 px-8 lg:px-10 py-3 lg:py-4 rounded-full bg-[var(--color-brand-accent)] text-white font-bold text-base lg:text-lg hover:bg-teal-700 transition-all"
             >
               {t('view_all')}
               <span className="text-xl transition-transform duration-300 group-hover:translate-x-2">

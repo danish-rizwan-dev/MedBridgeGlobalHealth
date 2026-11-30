@@ -200,9 +200,9 @@ export default function Footer() {
 
           {/* Brand & Contact Section */}
           <div className="flex flex-col gap-8 w-full lg:w-[250px] xl:w-[350px] lg:px-0 py-10 lg:py-0 items-start text-left flex-shrink-0">
-            <Link href="/" className="relative w-[212px] h-[76px] block">
+            <Link href="/" className="relative block h-[88px] w-full max-w-[270px] xl:max-w-[290px]">
               <Image
-                src="/images/medbridgeglobalhealth_logo.png"
+                src="/images/medbridgeglobalhealth.png"
                 alt="MedBridge Global Health Logo"
                 fill
                 className="object-contain"
@@ -210,7 +210,7 @@ export default function Footer() {
               />
             </Link>
 
-            <p className="text-[#58595B] font-montserrat font-medium text-[14px] xl:text-[16px] leading-relaxed">
+            <p className="text-[#334155] font-montserrat font-medium text-[14px] xl:text-[16px] leading-relaxed">
               {t('desc')}
             </p>
 
@@ -225,7 +225,7 @@ export default function Footer() {
               </a>
             </div>
 
-            <nav className="flex gap-6 text-[#58595B]" aria-label="Social Media Links">
+            <nav className="flex gap-6 text-[#334155]" aria-label="Social Media Links">
               {[
                 { Icon: FacebookIcon, label: "Facebook", href: "https://facebook.com/medbridgeglobalhealth" },
                 { Icon: TwitterIcon, label: "Twitter", href: "https://twitter.com/medbridgeglobalhealth" },
@@ -258,7 +258,7 @@ export default function Footer() {
                     <li key={i}>
                       <Link
                         href={item.href}
-                        className="text-[#58595B] font-montserrat font-semibold text-[14px] xl:text-[17px] hover:text-[var(--color-brand-primary)] transition-colors opacity-90 hover:opacity-100 block break-words"
+                        className="text-[#334155] font-montserrat font-semibold text-[14px] xl:text-[17px] hover:text-[var(--color-brand-primary)] transition-colors opacity-90 hover:opacity-100 block break-words"
                       >
                         {item.label}
                       </Link>
@@ -280,10 +280,10 @@ export default function Footer() {
                 <ShieldCheckIcon />
               </div>
               <div className="flex flex-col gap-1.5">
-                <h4 className="text-[#58595B] font-montserrat font-bold text-[16px] xl:text-[18px]">
+                <h4 className="text-[#334155] font-montserrat font-bold text-[16px] xl:text-[18px]">
                   {t('secure_payments')}
                 </h4>
-                <p className="text-[#58595B] font-montserrat font-medium text-[13px] xl:text-[14px] opacity-90 leading-relaxed">
+                <p className="text-[#334155] font-montserrat font-medium text-[13px] xl:text-[14px] opacity-90 leading-relaxed">
                   {t('payments_desc')}
                 </p>
               </div>
@@ -327,7 +327,7 @@ export default function Footer() {
               href={item.href}
               className="flex items-center justify-between py-6 border-b border-gray-200"
             >
-              <span className="text-[#58595B] font-bold text-[18px] font-montserrat">{item.title}</span>
+              <span className="text-[#334155] font-bold text-[18px] font-montserrat">{item.title}</span>
               <div className="flex items-center justify-center">
                 <Image 
                   src="/images/sections/patient-stories/playbutton.svg" 
@@ -343,15 +343,15 @@ export default function Footer() {
 
         {/* Logo & Description */}
         <div className="flex flex-col items-center text-center gap-6 mb-10">
-          <Link href="/" className="relative w-[180px] h-[64px] block">
+          <Link href="/" className="relative block h-[72px] w-[230px] max-w-full sm:h-[82px] sm:w-[260px] md:w-[280px]">
             <Image
-              src="/images/medbridgeglobalhealth_logo.png"
+              src="/images/medbridgeglobalhealth.png"
               alt="MedBridge Global Health Logo"
               fill
               className="object-contain"
             />
           </Link>
-          <p className="text-[#58595B] font-montserrat font-medium text-[14px] leading-relaxed max-w-[340px]">
+          <p className="text-[#334155] font-montserrat font-medium text-[14px] leading-relaxed max-w-[340px]">
             {t('desc')}
           </p>
           <div className="flex flex-col items-center gap-3 text-[14px] font-semibold">
@@ -367,7 +367,7 @@ export default function Footer() {
         </div>
 
         {/* Social Links */}
-        <nav className="flex gap-8 text-[#58595B] mb-12 items-center" aria-label="Social Media Links">
+        <nav className="flex gap-8 text-[#334155] mb-12 items-center" aria-label="Social Media Links">
           <FacebookIcon />
           <TwitterIcon />
           <InstagramIcon />
@@ -376,10 +376,10 @@ export default function Footer() {
 
         {/* Legal Links */}
         <div className="flex flex-col items-center gap-4 mb-6">
-          <Link href="/privacy-policy" className="text-[#58595B] text-[15px] font-bold underline decoration-1 underline-offset-4">
+          <Link href="/privacy-policy" className="text-[#334155] text-[15px] font-bold underline decoration-1 underline-offset-4">
             {t('privacy')}
           </Link>
-          <Link href="/terms-and-conditions" className="text-[#58595B] text-[15px] font-bold underline decoration-1 underline-offset-4">
+          <Link href="/terms-and-conditions" className="text-[#334155] text-[15px] font-bold underline decoration-1 underline-offset-4">
             {t('terms')}
           </Link>
         </div>
@@ -388,11 +388,11 @@ export default function Footer() {
         <div className="w-full pt-8 pb-4 border-t border-gray-200 mb-8 flex flex-col items-center gap-6">
           <div className="flex gap-3 items-center text-center justify-center max-w-[340px]">
             <ShieldCheckIcon />
-            <h4 className="text-[#58595B] font-montserrat font-bold text-[16px]">
+            <h4 className="text-[#334155] font-montserrat font-bold text-[16px]">
               {t('secure_payments')}
             </h4>
           </div>
-          <p className="text-[#58595B] font-montserrat font-medium text-[13px] text-center opacity-90 leading-relaxed max-w-[340px] -mt-2">
+          <p className="text-[#334155] font-montserrat font-medium text-[13px] text-center opacity-90 leading-relaxed max-w-[340px] -mt-2">
             {t('payments_desc')}
           </p>
           
@@ -419,22 +419,22 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="flex items-center gap-2 text-[#58595B] font-montserrat text-[14px] font-medium opacity-80 mb-6">
-          <div className="border border-[#58595B] rounded-full w-5 h-5 flex items-center justify-center text-[10px] font-bold">C</div>
+        <div className="flex items-center gap-2 text-[#334155] font-montserrat text-[14px] font-medium opacity-80 mb-6">
+          <div className="border border-[#334155] rounded-full w-5 h-5 flex items-center justify-center text-[10px] font-bold">C</div>
           <span>{t('copyright', { year: currentYear })}</span>
         </div>
       </div>
 
       {/* Desktop Footer Bottom */}
       <div className="hidden lg:flex max-w-[1320px] mx-auto px-6 mt-8 pt-6 border-t border-gray-100 justify-between items-center gap-8">
-        <p className="text-[#58595B] font-montserrat text-[14px] font-medium opacity-80">
+        <p className="text-[#334155] font-montserrat text-[14px] font-medium opacity-80">
           {t('copyright', { year: currentYear })}
         </p>
         <div className="flex gap-10">
-          <Link href="/privacy-policy" className="text-[#58595B] text-[14px] font-bold hover:text-[var(--color-brand-primary)] transition-colors">
+          <Link href="/privacy-policy" className="text-[#334155] text-[14px] font-bold hover:text-[var(--color-brand-primary)] transition-colors">
             {t('privacy')}
           </Link>
-          <Link href="/terms-and-conditions" className="text-[#58595B] text-[14px] font-bold hover:text-[var(--color-brand-primary)] transition-colors">
+          <Link href="/terms-and-conditions" className="text-[#334155] text-[14px] font-bold hover:text-[var(--color-brand-primary)] transition-colors">
             {t('terms')}
           </Link>
         </div>

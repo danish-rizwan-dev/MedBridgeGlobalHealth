@@ -52,13 +52,13 @@ export default function SpecialityFAQ({
         {/* LEFT COLUMN */}
         <div className="flex flex-col items-center lg:items-start gap-5 w-full lg:w-[360px] xl:w-[427px] text-center lg:text-left">
           {/* FAQs Heading Badge */}
-          <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full px-8 py-3.5 w-fit mx-auto lg:mx-0 bg-white shadow-sm">
-            <h2 className="text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize text-lg md:text-xl lg:text-[22px]">
+          <header className="flex items-center justify-center border-2 border-[#334155] rounded-full px-8 py-3.5 w-fit mx-auto lg:mx-0 bg-white shadow-sm">
+            <h2 className="text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize text-lg md:text-xl lg:text-[22px]">
               {faqTitle}
             </h2>
           </header>
 
-          <h3 className="text-[#414042] font-montserrat font-bold text-3xl md:text-[38px] leading-[1.1] tracking-tight mt-4">
+          <h3 className="text-[#0F172A] font-montserrat font-bold text-3xl md:text-[38px] leading-[1.1] tracking-tight mt-4">
             {faqSubtitle}
           </h3>
 
@@ -67,16 +67,16 @@ export default function SpecialityFAQ({
             className="relative mt-8 p-8 md:p-10 flex flex-col items-center text-center bg-white border border-gray-100 rounded-[40px] w-full justify-center shadow-xl"
             style={{ boxShadow: "13px 10px 25px 0px rgba(104, 33, 19, 0.05)" }}
           >
-            <h4 className="text-[20px] font-bold text-[#414042] mb-3">
+            <h4 className="text-[20px] font-bold text-[#0F172A] mb-3">
               {bookTitle}
             </h4>
-            <p className="text-[#58595B] text-[15px] mb-6 max-w-[240px] leading-relaxed">
+            <p className="text-[#334155] text-[15px] mb-6 max-w-[240px] leading-relaxed">
               {bookDesc}
             </p>
 
             <a
               href="#enquire-section"
-              className="bg-[var(--color-brand-primary)] text-white px-8 py-3.5 rounded-full flex items-center justify-center gap-3 font-bold shadow-lg transition-transform hover:scale-[1.03] active:scale-[0.98] w-full text-center"
+              className="bg-[var(--color-brand-accent)] text-white px-8 py-3.5 rounded-full flex items-center justify-center gap-3 font-bold shadow-lg transition-transform hover:scale-[1.03] active:scale-[0.98] w-full text-center"
             >
               <Calendar size={18} strokeWidth={2.5} />
               <span>{bookButton}</span>
@@ -101,7 +101,7 @@ export default function SpecialityFAQ({
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className="relative w-full flex items-center justify-between p-6 lg:p-7 text-left z-10 transition-colors group"
                 >
-                  <span className="text-[#414042] font-bold text-[18px] lg:text-[20px] pr-4 group-hover:text-[var(--color-brand-primary)] transition-colors leading-snug">
+                  <span className="text-[#0F172A] font-bold text-[18px] lg:text-[20px] pr-4 group-hover:text-[var(--color-brand-primary)] transition-colors leading-snug">
                     {faq.question}
                   </span>
 
@@ -109,7 +109,7 @@ export default function SpecialityFAQ({
                     {isOpen ? (
                       <X size={14} className="text-[var(--color-brand-primary)] transition-transform duration-300 rotate-90" strokeWidth={3} />
                     ) : (
-                      <Plus size={14} className="text-[#58595B] group-hover:text-[var(--color-brand-primary)] transition-transform duration-300" strokeWidth={3} />
+                      <Plus size={14} className="text-[#334155] group-hover:text-[var(--color-brand-primary)] transition-transform duration-300" strokeWidth={3} />
                     )}
                   </div>
                 </button>
@@ -119,7 +119,7 @@ export default function SpecialityFAQ({
                     isOpen ? "max-h-[300px] pb-6 lg:pb-7 opacity-100" : "max-h-0 opacity-0 pointer-events-none"
                   }`}
                 >
-                  <p className="text-[#58595B] text-[15px] lg:text-[16px] leading-relaxed border-t border-gray-50 pt-4 whitespace-pre-line">
+                  <p className="text-[#334155] text-[15px] lg:text-[16px] leading-relaxed border-t border-gray-50 pt-4 whitespace-pre-line">
                     {faq.answer}
                   </p>
                 </div>

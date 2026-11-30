@@ -51,7 +51,7 @@ export default function KeyConditions({
           {specLang.conditions_title || tShared('key_conditions')}
         </h2>
         
-        <p className="text-[#58595B] font-semibold text-[15px] sm:text-[18px] leading-relaxed lg:leading-none mb-10 lg:mb-12 text-center max-w-[550px] mx-auto opacity-90">
+        <p className="text-[#334155] font-semibold text-[15px] sm:text-[18px] leading-relaxed lg:leading-none mb-10 lg:mb-12 text-center max-w-[550px] mx-auto opacity-90">
           {specLang.conditions_desc || "Our network specializes in managing complex cardiovascular issues, including:"}
         </p>
 
@@ -66,7 +66,7 @@ export default function KeyConditions({
                 <div className="w-full max-w-[315px] min-h-[310px] bg-white rounded-[40px] p-8 flex flex-col items-start text-left relative shadow-[0px_15px_35px_0px_rgba(67,41,57,0.08)] border border-gray-100">
                   
                   {/* Gradient Border Overlay */}
-                  <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "2px", background: "linear-gradient(135deg, rgba(34,186,200,0.4) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.4) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
+                  <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "2px", background: "linear-gradient(135deg, rgba(2,132,199,0.14) 0%, rgba(255,255,255,0.05) 50%, rgba(148,163,184,0.14) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
                   
                   <div className="w-[50px] h-[50px] flex items-center justify-center mb-5">
                     <Image 
@@ -77,9 +77,9 @@ export default function KeyConditions({
                     />
                   </div>
                   
-                  <h3 className="font-bold text-[18px] text-[#58595B] mb-3 leading-snug">{item.title}</h3>
+                  <h3 className="font-bold text-[18px] text-[#334155] mb-3 leading-snug">{item.title}</h3>
                   
-                  <p className="font-semibold text-[14px] sm:text-[15px] text-[#58595B] leading-normal opacity-85">
+                  <p className="font-semibold text-[14px] sm:text-[15px] text-[#334155] leading-normal opacity-85">
                     {item.desc}
                   </p>
                 </div>
@@ -97,7 +97,7 @@ export default function KeyConditions({
                 className="w-[315px] h-[310px] bg-white/30 backdrop-blur-md rounded-[40px] p-[40px] flex flex-col items-start text-left relative group shadow-[10px_24px_50px_0px_rgba(67,41,57,0.1)] transition-all duration-300 hover:shadow-2xl hover:-translate-y-1"
               >
                 {/* Gradient Border */}
-                <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "3px", background: "linear-gradient(135deg, rgba(34,186,200,0.4) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.4) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
+                <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "3px", background: "linear-gradient(135deg, rgba(2,132,199,0.14) 0%, rgba(255,255,255,0.05) 50%, rgba(148,163,184,0.14) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
                 
                 <div className="w-[60px] h-[60px] flex items-center justify-center mb-6">
                   <Image 
@@ -108,9 +108,9 @@ export default function KeyConditions({
                   />
                 </div>
                 
-                <h3 className="font-bold text-[20px] text-[#58595B] mb-4 leading-tight">{item.title}</h3>
+                <h3 className="font-bold text-[20px] text-[#334155] mb-4 leading-tight">{item.title}</h3>
                 
-                <p className="font-semibold text-[15px] lg:text-[16px] text-[#58595B] leading-normal opacity-90">
+                <p className="font-semibold text-[15px] lg:text-[16px] text-[#334155] leading-normal opacity-90">
                   {item.desc}
                 </p>
               </div>
@@ -118,7 +118,7 @@ export default function KeyConditions({
           })}
         </div>
 
-        <p className="text-[#58595B] font-semibold text-[15px] sm:text-[18px] leading-relaxed lg:leading-none mt-8 lg:mt-12 text-center max-w-[550px] mx-auto opacity-90">
+        <p className="text-[#334155] font-semibold text-[15px] sm:text-[18px] leading-relaxed lg:leading-none mt-8 lg:mt-12 text-center max-w-[550px] mx-auto opacity-90">
           {specLang.conditions_footer || tShared('trust_footer')}
         </p>
 

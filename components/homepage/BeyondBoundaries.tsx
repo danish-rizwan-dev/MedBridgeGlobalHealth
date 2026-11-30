@@ -133,8 +133,8 @@ export default function BeyondBoundaries() {
             <ChevronRight size={18} className="transition-transform group-hover:translate-x-1" />
           </button>
 
-          <Link href="/contact" className="bg-white text-[#58595B] px-[20px] py-[10px] rounded-full font-bold flex items-center gap-2 shadow-xl text-[14px]">
-            <Phone size={16} fill="#58595B" />
+          <Link href="/contact" className="bg-white text-[#334155] px-[20px] py-[10px] rounded-full font-bold flex items-center gap-2 shadow-xl text-[14px]">
+            <Phone size={16} fill="#334155" />
             {t('contact_now')}
           </Link>
         </div>
@@ -170,8 +170,8 @@ export default function BeyondBoundaries() {
 
         <footer className="mt-4 lg:mt-[-20px] flex flex-col lg:flex-row items-center justify-between w-full gap-10 lg:gap-0">
           <div className="w-full lg:w-auto flex justify-center lg:block">
-            <Link href="/contact" className="bg-white text-[#58595B] px-8 py-3.5 rounded-full font-bold flex items-center gap-3 shadow-2xl transition-all hover:scale-105">
-              <Phone size={20} fill="#58595B" />
+            <Link href="/contact" className="bg-white text-[#334155] px-8 py-3.5 rounded-full font-bold flex items-center gap-3 shadow-2xl transition-all hover:scale-105">
+              <Phone size={20} fill="#334155" />
               <span>{t('contact_now')}</span>
             </Link>
           </div>

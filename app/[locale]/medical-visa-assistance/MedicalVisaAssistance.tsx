@@ -85,10 +85,10 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
         <section className="bg-white rounded-2xl p-6 lg:p-10 shadow-sm border border-gray-50 mb-6 lg:mb-8">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
-              <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat leading-tight mb-6">
+              <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat leading-tight mb-6">
                 {tr(l, { en: "Why Medical Visa Assistance Matters", ru: "Почему важна помощь с визой", uz: "Nima uchun viza yordami muhim", kk: "Неліктен визалық көмек маңызды" })}
               </h2>
-              <p className="text-[#58595B] font-medium mb-4">
+              <p className="text-[#334155] font-medium mb-4">
                 {tr(l, { en: "Medical visa procedures vary by country and case type. Incomplete documentation or unclear treatment details can cause unnecessary delays in your treatment journey.", ru: "Процедуры получения медицинской визы различаются в зависимости от страны. Неполные документы могут вызвать задержки.", uz: "Tibbiy viza tartiblari mamlakatga qarab farqlanadi. To'liq bo'lmagan hujjatlar kechikishlarga olib kelishi mumkin.", kk: "Медициналық виза рәсімдері елге байланысты әртүрлі. Толық емес құжаттар кешіктіруге әкелуі мүмкін." })}
               </p>
               <ul className="space-y-3">
@@ -99,7 +99,7 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-3">
                     <CheckCircle className="w-5 h-5 text-[var(--color-brand-primary)] shrink-0 mt-0.5" />
-                    <span className="text-[#58595B] font-medium text-[15px]">{tr(l, item)}</span>
+                    <span className="text-[#334155] font-medium text-[15px]">{tr(l, item)}</span>
                   </li>
                 ))}
               </ul>
@@ -109,7 +109,7 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
               <div className="absolute inset-0 flex items-center justify-center p-8">
                 <div className="text-center">
                   <IdCard className="w-16 h-16 text-[var(--color-brand-primary)]/30 mx-auto mb-4" />
-                  <p className="text-[#414042] font-bold text-lg">{tr(l, { en: "Smooth documentation, smooth journey", ru: "Чёткие документы — спокойная поездка", uz: "Aniq hujjatlar — tinch sayohat", kk: "Нақты құжаттар — тыныш сапар" })}</p>
+                  <p className="text-[#0F172A] font-bold text-lg">{tr(l, { en: "Smooth documentation, smooth journey", ru: "Чёткие документы — спокойная поездка", uz: "Aniq hujjatlar — tinch sayohat", kk: "Нақты құжаттар — тыныш сапар" })}</p>
                 </div>
               </div>
             </div>
@@ -119,10 +119,10 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
         {/* Steps */}
         <section className="mb-6 lg:mb-8">
           <div className="text-center mb-8">
-            <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat">
+            <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat">
               {tr(l, { en: "How We Help", ru: "Как мы помогаем", uz: "Qanday yordam beramiz", kk: "Қалай көмектесеміз" })}
             </h2>
-            <p className="text-[#58595B] font-medium mt-2 max-w-2xl mx-auto">
+            <p className="text-[#334155] font-medium mt-2 max-w-2xl mx-auto">
               {tr(l, { en: "Step-by-step visa documentation support for your medical travel.", ru: "Пошаговая поддержка в оформлении визовых документов.", uz: "Tibbiy sayohatingiz uchun bosqichma-bosqich viza hujjatlarini qo'llab-quvvatlash.", kk: "Медициналық сапарыңызға арналған қадамдық виза құжаттарын қолдау." })}
             </p>
           </div>
@@ -135,8 +135,8 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
                 <div className="flex items-center gap-2 mb-2">
                   <span className="text-[var(--color-brand-primary)] font-bold text-sm">{tr(l, { en: "Step", ru: "Шаг", uz: "Qadam", kk: "Қадам" })} {i + 1}</span>
                 </div>
-                <h3 className="text-[#414042] font-bold text-lg font-montserrat mb-1">{tr(l, step.title)}</h3>
-                <p className="text-[#58595B] text-sm font-medium">{tr(l, step.desc)}</p>
+                <h3 className="text-[#0F172A] font-bold text-lg font-montserrat mb-1">{tr(l, step.title)}</h3>
+                <p className="text-[#334155] text-sm font-medium">{tr(l, step.desc)}</p>
               </div>
             ))}
           </div>
@@ -144,7 +144,7 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
 
         {/* Required documents */}
         <section className="bg-white rounded-2xl p-6 lg:p-10 shadow-sm border border-gray-50 mb-6 lg:mb-8">
-          <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
+          <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
             {tr(l, { en: "Documents That May Be Required", ru: "Документы, которые могут потребоваться", uz: "Kerak bo'lishi mumkin bo'lgan hujjatlar", kk: "Қажет болуы мүмкін құжаттар" })}
           </h2>
           <div className="max-w-3xl mx-auto">
@@ -152,7 +152,7 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
               {docs.map((doc, i) => (
                 <div key={i} className="flex items-start gap-3 bg-[#F9FAFB] rounded-xl p-4">
                   <CheckCircle className="w-5 h-5 text-[var(--color-brand-primary)] shrink-0 mt-0.5" />
-                  <span className="text-[#58595B] text-sm font-medium">{tr(l, doc)}</span>
+                  <span className="text-[#334155] text-sm font-medium">{tr(l, doc)}</span>
                 </div>
               ))}
             </div>
@@ -164,17 +164,17 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
 
         {/* FAQ */}
         <section className="bg-white rounded-2xl p-6 lg:p-10 shadow-sm border border-gray-50 mb-6 lg:mb-8">
-          <h2 className="text-[#414042] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
+          <h2 className="text-[#0F172A] font-bold text-2xl lg:text-[32px] font-montserrat text-center mb-8">
             {tr(l, { en: "Frequently Asked Questions", ru: "Часто задаваемые вопросы", uz: "Tez-tez so'raladigan savollar", kk: "Жиі қойылатын сұрақтар" })}
           </h2>
           <div className="max-w-3xl mx-auto space-y-4">
             {faqs.map((faq, i) => (
               <details key={i} className="group rounded-xl border border-gray-100 bg-[#F9FAFB] open:bg-white transition-all">
-                <summary className="flex items-center justify-between px-5 py-4 cursor-pointer text-[#414042] font-bold text-[15px]">
+                <summary className="flex items-center justify-between px-5 py-4 cursor-pointer text-[#0F172A] font-bold text-[15px]">
                   {tr(l, faq.q)}
                   <ArrowRight className="w-4 h-4 text-[var(--color-brand-primary)] shrink-0 group-open:rotate-90 transition-transform ml-4" />
                 </summary>
-                <div className="px-5 pb-4 text-[#58595B] text-sm font-medium leading-relaxed">
+                <div className="px-5 pb-4 text-[#334155] text-sm font-medium leading-relaxed">
                   {tr(l, faq.a)}
                 </div>
               </details>
@@ -190,7 +190,7 @@ export default function MedicalVisaAssistance({ locale }: { locale: string }) {
           <p className="text-white/80 font-medium mb-6 max-w-2xl mx-auto">
             {tr(l, { en: "Share your details and our team will guide you through the visa documentation process.", ru: "Оставьте свои данные, и мы поможем с оформлением визовых документов.", uz: "Ma'lumotlaringizni qoldiring, biz viza hujjatlarini rasmiylashtirishda yordam beramiz.", kk: "Деректеріңізді қалдырыңыз, біз виза құжаттарын ресімдеуге көмектесеміз." })}
           </p>
-          <Link href="/treatment-cost-estimate" className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-[var(--color-brand-primary)] font-bold rounded-full hover:bg-white/90 transition-all">
+          <Link href="/treatment-cost-estimate" className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-[var(--color-brand-accent)] font-bold rounded-full hover:bg-white/90 transition-all">
             <Globe className="w-4 h-4" />
             {tr(l, { en: "Get Visa Assistance", ru: "Получить помощь", uz: "Yordam olish", kk: "Көмек алу" })}
           </Link>

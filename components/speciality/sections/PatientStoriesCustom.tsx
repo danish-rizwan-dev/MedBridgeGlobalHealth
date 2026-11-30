@@ -57,8 +57,8 @@ export default function PatientStoriesCustom({ stories }: PatientStoriesCustomPr
     <section className="relative flex w-full flex-col items-center bg-white py-12 md:py-20 overflow-hidden font-sans">
 
       {/* Heading Box */}
-      <div className="border border-[#58595B] rounded-full mb-8 md:mb-16 px-6 sm:px-10 py-3 sm:py-4 min-h-[56px] sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center max-w-[90%] sm:max-w-fit">
-        <h2 className="text-[#58595B] font-bold font-montserrat text-xl sm:text-[32px] leading-tight text-center">
+      <div className="border border-[#334155] rounded-full mb-8 md:mb-16 px-6 sm:px-10 py-3 sm:py-4 min-h-[56px] sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center max-w-[90%] sm:max-w-fit">
+        <h2 className="text-[#334155] font-bold font-montserrat text-xl sm:text-[32px] leading-tight text-center">
           {tShared('patient_stories')}
         </h2>
       </div>
@@ -107,8 +107,8 @@ export default function PatientStoriesCustom({ stories }: PatientStoriesCustomPr
                       <Star key={i} size={13} fill={i < (patient.rating ?? 5) ? "#FBBF24" : "none"} className={i < (patient.rating ?? 5) ? "text-[#FBBF24]" : "text-gray-300"} />
                     ))}
                   </div>
-                  <h3 className="text-[#414042] font-bold text-lg font-montserrat leading-tight">{patient.name}</h3>
-                  <p className="text-[#58595B] text-xs sm:text-sm font-semibold mt-0.5 font-montserrat opacity-60">
+                  <h3 className="text-[#0F172A] font-bold text-lg font-montserrat leading-tight">{patient.name}</h3>
+                  <p className="text-[#334155] text-xs sm:text-sm font-semibold mt-0.5 font-montserrat opacity-60">
                     {'locKey' in patient && patient.locKey ? tShared(patient.locKey) : (patient as any).location}
                   </p>
                 </div>
@@ -159,8 +159,8 @@ export default function PatientStoriesCustom({ stories }: PatientStoriesCustomPr
                     <Star key={i} size={14} fill={i < (patient.rating ?? 5) ? "#FBBF24" : "none"} className={i < (patient.rating ?? 5) ? "text-[#FBBF24]" : "text-gray-300"} />
                   ))}
                 </div>
-                <h3 className="text-[#414042] font-bold text-xl font-montserrat">{patient.name}</h3>
-                <p className="text-[#58595B] text-sm font-semibold mt-1 font-montserrat opacity-60">
+                <h3 className="text-[#0F172A] font-bold text-xl font-montserrat">{patient.name}</h3>
+                <p className="text-[#334155] text-sm font-semibold mt-1 font-montserrat opacity-60">
                   {'locKey' in patient && patient.locKey ? tShared(patient.locKey) : (patient as any).location}
                 </p>
               </div>

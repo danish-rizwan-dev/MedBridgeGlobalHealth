@@ -181,8 +181,8 @@ export default async function SpecialityPage({
       <div className="relative z-10 flex flex-col items-center px-6 py-8">
         
         {/* Pill Header */}
-        <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-15 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white/70 backdrop-blur shadow-sm">
-          <h1 className="text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize text-2xl md:text-3xl lg:text-[42px]">
+        <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-15 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white/70 backdrop-blur shadow-sm">
+          <h1 className="text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize text-2xl md:text-3xl lg:text-[42px]">
             {tTitle}
           </h1>
         </header>
@@ -204,7 +204,7 @@ export default async function SpecialityPage({
                   border: "3px solid transparent",
                   background: `
                     linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.72)) padding-box,
-                    linear-gradient(39.31deg, rgba(255, 255, 255, 0.05) 45.41%, rgba(34, 186, 200, 0.6) 93.87%) border-box,
+                    linear-gradient(39.31deg, rgba(255, 255, 255, 0.05) 45.41%, rgba(2, 132, 199, 0.18) 93.87%) border-box,
                     linear-gradient(222.62deg, rgba(255, 255, 255, 0.2) 14.53%, rgba(255, 255, 255, 0.8) 101.14%) border-box
                   `,
                   boxShadow: "10px 24px 50px 0px rgba(67, 41, 57, 0.1)",
@@ -237,7 +237,7 @@ export default async function SpecialityPage({
                   
                   {/* Perfectly centered wrap text */}
                   <h2 
-                    className="relative z-20 text-[#414042] font-montserrat flex items-center justify-center transition-colors duration-300 group-hover:text-[var(--color-brand-primary)]"
+                    className="relative z-20 text-[#0F172A] font-montserrat flex items-center justify-center transition-colors duration-300 group-hover:text-[var(--color-brand-primary)]"
                     style={{
                       width: "222px",
                       height: "48px",
@@ -258,7 +258,7 @@ export default async function SpecialityPage({
                         fontWeight: 600,
                         fontSize: "14px",
                         lineHeight: "100%",
-                        color: "#58595B",
+                        color: "#334155",
                       }}
                       className="group-hover:text-[var(--color-brand-primary)] transition-colors duration-300"
                     >
@@ -269,7 +269,7 @@ export default async function SpecialityPage({
                       height="14" 
                       viewBox="0 0 8 14" 
                       fill="none" 
-                      className="text-[#58595B] group-hover:text-[var(--color-brand-primary)] transition-colors duration-300"
+                      className="text-[#334155] group-hover:text-[var(--color-brand-primary)] transition-colors duration-300"
                       stroke="currentColor" 
                       strokeWidth="2.5" 
                       strokeLinecap="round" 

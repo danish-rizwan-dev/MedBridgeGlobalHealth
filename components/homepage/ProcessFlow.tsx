@@ -36,7 +36,7 @@ export default function ProcessFlow() {
       
       if (scrollRef.current) {
         scrollRef.current.scrollTo({
-          left: nextStep * 280, // Card (200) + Gap (80)
+          left: nextStep * 236, // Card (180) + Gap (56)
           behavior: 'smooth'
         });
       }
@@ -48,7 +48,7 @@ export default function ProcessFlow() {
   const handleScroll = () => {
     if (scrollRef.current) {
       const scrollLeft = scrollRef.current.scrollLeft;
-      const index = Math.round(scrollLeft / 280);
+      const index = Math.round(scrollLeft / 236);
       if (index !== activeStep) {
         setActiveStep(index);
       }
@@ -101,7 +101,7 @@ export default function ProcessFlow() {
               
               {/* Dashed Arrow (Centered in the gap) */}
               {idx < processSteps.length - 1 && (
-                 <div className="w-[80px] flex items-center justify-center px-4">
+                 <div className="w-[56px] flex items-center justify-center px-3">
                    <div className="w-full h-0 border-t-2 border-dashed border-[var(--color-brand-primary)] relative">
                      <div className="absolute right-[-4px] top-[-6px] border-t-[6px] border-l-[8px] border-b-[6px] border-transparent border-l-[var(--color-brand-primary)]" />
                    </div>
@@ -173,13 +173,19 @@ function ProcessCard({ step }: { step: any }) {
     <article className="relative group shrink-0">
       {/* Gradient Border Wrap */}
       <div 
-        className="relative h-[176px] p-[1px] rounded-[40px] shadow-[0px_10px_30px_rgba(0,0,0,0.03)] transition-all"
+        className="relative h-[160px] p-[1px] rounded-[36px] shadow-[0px_10px_30px_rgba(0,0,0,0.03)] transition-all lg:h-[176px] lg:rounded-[40px]"
         style={{
-          width: isWider ? 'var(--wider-card-w, 312px)' : 'var(--standard-card-w, 200px)',
+          width: isWider ? 'var(--wider-card-w, 280px)' : 'var(--standard-card-w, 180px)',
           background: 'linear-gradient(39.31deg, rgba(2, 132, 199, 0) 45.41%, rgba(2, 132, 199, 0.4) 113.52%), linear-gradient(222.62deg, rgba(255, 255, 255, 0) 14.53%, rgba(255, 255, 255, 0.75) 101.14%)'
         }}
       >
         <style jsx>{`
+          @media (min-width: 1280px) {
+            div {
+              --wider-card-w: 312px;
+              --standard-card-w: 200px;
+            }
+          }
           @media (min-width: 1024px) and (max-width: 1279px) {
             div {
               --wider-card-w: 260px;
@@ -188,22 +194,22 @@ function ProcessCard({ step }: { step: any }) {
           }
         `}</style>
         <div 
-          className="w-full h-full bg-white rounded-[39px] flex flex-col items-center justify-start transition-transform group-hover:scale-[1.02] duration-300"
-          style={{ padding: '16px 12px' }}
+          className="w-full h-full bg-white rounded-[35px] flex flex-col items-center justify-start transition-transform group-hover:scale-[1.02] duration-300 lg:rounded-[39px]"
+          style={{ padding: '12px 10px' }}
         >
           {/* Icon Area */}
-          <div className="relative w-[64px] h-[64px] mb-[12px] shrink-0">
+          <div className="relative mb-[8px] h-[52px] w-[52px] shrink-0 lg:mb-[12px] lg:h-[64px] lg:w-[64px]">
             <Image 
               src={step.icon} 
               alt={`${step.title} icon`} 
               fill 
-              className="object-contain" 
+              className="brand-themed-icon object-contain"
             />
           </div>
           
           {/* Title Area */}
           <h3 
-            className={`font-bold text-[#58595B] leading-[1.2] text-center font-montserrat flex items-center justify-center ${isLongLocale ? 'text-[14px]' : 'text-[16px] xl:text-[20px]'}`}
+            className={`font-bold text-[#334155] leading-[1.2] text-center font-montserrat flex items-center justify-center ${isLongLocale ? 'text-[14px]' : 'text-[16px] xl:text-[20px]'}`}
             style={{ width: '100%', maxWidth: isWider ? '240px' : '150px', minHeight: '48px' }}
           >
             {step.title}

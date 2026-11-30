@@ -63,8 +63,8 @@ export default function OurOfficeSection() {
       >
 
         {/* ================= OUR OFFICE HEADING ================= */}
-        <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-4 lg:mb-16 px-10 lg:px-14 py-3 lg:py-5 w-fit mx-auto bg-white shadow-sm">
-          <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+        <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-4 lg:mb-16 px-10 lg:px-14 py-3 lg:py-5 w-fit mx-auto bg-white shadow-sm">
+          <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
             ? "text-2xl md:text-3xl lg:text-[42px]"
             : "text-[20px] md:text-[28px] lg:text-[38px]"
             }`}>
@@ -105,7 +105,7 @@ export default function OurOfficeSection() {
                 >
                   {/* Phones */}
                   <div className="flex items-start">
-                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#58595B] hover:text-[var(--color-brand-primary-dark)] transition-colors">
+                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#334155] hover:text-[var(--color-brand-primary-dark)] transition-colors">
                       <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
                         <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
                       </div>
@@ -118,7 +118,7 @@ export default function OurOfficeSection() {
                     </a>
                   </div>
                   {/* Address */}
-                  <div className="flex items-start gap-2 lg:gap-4 text-[#58595B]">
+                  <div className="flex items-start gap-2 lg:gap-4 text-[#334155]">
                     <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative mt-0.5 lg:mt-0">
                       <Image src="/images/sections/our-offices/location-icon.svg" alt="location" fill className="object-contain brand-icon" />
                     </div>
@@ -159,7 +159,7 @@ export default function OurOfficeSection() {
                 >
                   {/* Phones */}
                   <div className="flex items-start">
-                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#58595B] hover:text-[var(--color-brand-primary-dark)] transition-colors">
+                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#334155] hover:text-[var(--color-brand-primary-dark)] transition-colors">
                       <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
                         <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
                       </div>
@@ -172,7 +172,7 @@ export default function OurOfficeSection() {
                     </a>
                   </div>
                   {/* Address */}
-                  <div className="flex items-start gap-2 lg:gap-4 text-[#58595B]">
+                  <div className="flex items-start gap-2 lg:gap-4 text-[#334155]">
                     <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative mt-0.5 lg:mt-0">
                       <Image src="/images/sections/our-offices/location-icon.svg" alt="location" fill className="object-contain brand-icon" />
                     </div>

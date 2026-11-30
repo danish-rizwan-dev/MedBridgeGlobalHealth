@@ -196,7 +196,7 @@ export default function EnquirySection() {
             <h2 className="font-montserrat font-bold text-[32px] lg:text-[46px] text-[#444444] leading-[1.1] mb-6">
               {t.sectionTitle}
             </h2>
-            <p className="font-montserrat font-medium text-[15px] lg:text-[18px] text-[#58595B] leading-relaxed mb-10 max-w-[550px]">
+            <p className="font-montserrat font-medium text-[15px] lg:text-[18px] text-[#334155] leading-relaxed mb-10 max-w-[550px]">
               {t.sectionSubtitle}
             </p>
 
@@ -207,7 +207,7 @@ export default function EnquirySection() {
                   <div className="w-8 h-8 rounded-full bg-[var(--color-brand-primary)]/10 text-[var(--color-brand-primary)] flex items-center justify-center flex-shrink-0">
                     <Check size={18} strokeWidth={3} />
                   </div>
-                  <span className="font-montserrat font-bold text-[14px] lg:text-[16px] text-[#58595B]">
+                  <span className="font-montserrat font-bold text-[14px] lg:text-[16px] text-[#334155]">
                     {benefit}
                   </span>
                 </div>
@@ -227,12 +227,12 @@ export default function EnquirySection() {
                   <h4 className="font-montserrat font-bold text-[22px] text-[#444444] mb-3">
                     {t.successTitle}
                   </h4>
-                  <p className="font-montserrat text-[#58595B] leading-relaxed text-[15px] max-w-[360px] mx-auto mb-6">
+                  <p className="font-montserrat text-[#334155] leading-relaxed text-[15px] max-w-[360px] mx-auto mb-6">
                     {t.successMsg}
                   </p>
                   <button
                     onClick={() => setIsSuccess(false)}
-                    className="bg-[var(--color-brand-primary)] text-white px-8 py-3 rounded-full font-montserrat font-bold text-[14px] transition-transform active:scale-95 shadow-[0px_8px_16px_rgba(2,132,199,0.2)] hover:bg-[var(--color-brand-primary-dark)]"
+                    className="bg-[var(--color-brand-accent)] text-white px-8 py-3 rounded-full font-montserrat font-bold text-[14px] transition-transform active:scale-95 shadow-[0px_8px_16px_rgba(13,148,136,0.2)] hover:bg-teal-700"
                   >
                     {locale === "en"
                       ? "Submit Another Enquiry"
@@ -299,7 +299,7 @@ export default function EnquirySection() {
                             setIsCountryDropdownOpen(!isCountryDropdownOpen);
                             setIsAgeDropdownOpen(false);
                           }}
-                          className={`flex items-center justify-center gap-1.5 h-[50px] min-w-[70px] px-3 rounded-[16px] bg-[#F9FAFB] border ${errors.phone ? "border-[var(--color-brand-primary)]" : "border-gray-200"} hover:border-[var(--color-brand-primary)] transition-all`}
+                          className={`flex items-center justify-center gap-1.5 h-[50px] min-w-[70px] px-3 rounded-[16px] bg-[#F9FAFB] border ${errors.phone ? "border-[var(--color-brand-accent)]" : "border-gray-200"} hover:border-[var(--color-brand-accent)] transition-all`}
                         >
                           <span className="font-montserrat text-[13px] font-bold leading-none text-[#444444] tracking-normal">
                             {selectedCountry.flag}
@@ -366,7 +366,7 @@ export default function EnquirySection() {
                         setIsAgeDropdownOpen(!isAgeDropdownOpen);
                         setIsCountryDropdownOpen(false);
                       }}
-                      className={`flex items-center justify-between w-full h-[50px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.age ? "border-[var(--color-brand-primary)]" : "border-gray-200"} focus:border-[var(--color-brand-primary)] hover:border-[var(--color-brand-primary)] transition-all text-left font-montserrat text-[14px] font-medium text-[#444444]`}
+                      className={`flex items-center justify-between w-full h-[50px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.age ? "border-[var(--color-brand-accent)]" : "border-gray-200"} focus:border-[var(--color-brand-accent)] hover:border-[var(--color-brand-accent)] transition-all text-left font-montserrat text-[14px] font-medium text-[#444444]`}
                     >
                       <span
                         className={
@@ -428,7 +428,7 @@ export default function EnquirySection() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full h-[52px] bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-dark)] text-white font-montserrat font-bold text-[16px] rounded-[18px] transition-all flex items-center justify-center gap-2 active:scale-[0.98] disabled:opacity-75 disabled:pointer-events-none shadow-[0px_8px_20px_rgba(2,132,199,0.2)] mt-2"
+                    className="w-full h-[52px] bg-[var(--color-brand-accent)] hover:bg-teal-700 text-white font-montserrat font-bold text-[16px] rounded-[18px] transition-all flex items-center justify-center gap-2 active:scale-[0.98] disabled:opacity-75 disabled:pointer-events-none shadow-[0px_8px_20px_rgba(13,148,136,0.2)] mt-2"
                   >
                     {isSubmitting ? (
                       <>

@@ -7,13 +7,10 @@ import {setRequestLocale} from 'next-intl/server';
 const MedBridgeGlobalNetwork = dynamic(() => import("@/components/homepage/MedBridgeGlobalNetwork"));
 const Specialities = dynamic(() => import("@/components/homepage/Specialities"));
 const WhyChooseUs = dynamic(() => import("@/components/homepage/WhyChooseUs"));
-const FeaturedDestination = dynamic(() => import("@/components/homepage/FeaturedDestination"));
 const ModelOfCare = dynamic(() => import("@/components/homepage/ModelOfCare"));
-const PatientStories = dynamic(() => import("@/components/homepage/PatientStories"));
 const BeyondBoundaries = dynamic(() => import("@/components/homepage/BeyondBoundaries"));
 const BlogSection = dynamic(() => import("@/components/homepage/BlogSection"));
 const FAQSection = dynamic(() => import("@/components/homepage/FAQSection"));
-const OurOfficeSection = dynamic(() => import("@/components/homepage/OurOfficeSection"));
 const FounderSection = dynamic(() => import("@/components/homepage/FounderSection"));
 const ProcessFlow = dynamic(() => import("@/components/homepage/ProcessFlow"));
 const EnquirySection = dynamic(() => import("@/components/homepage/EnquirySection"));
@@ -35,13 +32,10 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
       <MedBridgeGlobalNetwork />
       <WhyChooseUs />
 
-      <FeaturedDestination />
       <ModelOfCare />
-      <PatientStories />
       <BeyondBoundaries />
       <BlogSection />
       <FAQSection />
-      <OurOfficeSection />
       <FounderSection />
       <EnquirySection />
       <Footer />

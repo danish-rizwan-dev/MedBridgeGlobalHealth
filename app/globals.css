@@ -13,15 +13,17 @@
 @theme {
   --font-montserrat: "Montserrat", sans-serif;
 
-  /* Logo-derived MedBridge palette: #0284C7, #0D9488 and #22BAC8. */
+  /* MedBridgeGlobal palette: blue and teal accents with warm, quiet neutrals. */
   --color-brand-primary: #0284c7;
   --color-brand-primary-dark: #0369a1;
   --color-brand-accent: #0d9488;
-  --color-brand-cyan: #22bac8;
-  --color-brand-surface: #f0f9ff;
-  --color-brand-surface-strong: #e0f2fe;
-  --color-brand-border: #bae6fd;
-  --color-brand-page: #f8fcfe;
+  --color-brand-cyan: #0d9488;
+  --color-brand-tertiary: #f59e0b;
+  --color-brand-neutral: #0f172a;
+  --color-brand-surface: #f4f8fb;
+  --color-brand-surface-strong: #e8f1f7;
+  --color-brand-border: #d7e5ef;
+  --color-brand-page: #fbfdff;
 }
 
 @layer components {
@@ -58,8 +60,8 @@
     background: rgba(255, 255, 255, 0.65);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(186, 230, 253, 0.65);
-    box-shadow: 0 8px 32px 0 rgba(3, 105, 161, 0.08);
+    border: 1px solid rgba(215, 229, 239, 0.8);
+    box-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.06);
   }
 
   .specialty-card-glass {
@@ -69,7 +71,7 @@
       linear-gradient(
           39.31deg,
           rgba(2, 132, 199, 0) 45.41%,
-          rgba(2, 132, 199, 0.35) 113.52%
+          rgba(2, 132, 199, 0.18) 113.52%
         )
         border-box,
       linear-gradient(
@@ -93,7 +95,7 @@
       linear-gradient(
         39.31deg,
         rgba(2, 132, 199, 0) 45.41%,
-        rgba(2, 132, 199, 0.35) 113.52%
+        rgba(2, 132, 199, 0.18) 113.52%
       ),
       linear-gradient(
         222.62deg,
@@ -102,5 +104,10 @@
       );
     border-image-slice: 1;
     box-shadow: 0 8px 32px 0 rgba(3, 105, 161, 0.08);
+  }
+
+  .brand-themed-icon {
+    filter: brightness(0) saturate(100%) invert(35%) sepia(94%) saturate(1720%)
+      hue-rotate(165deg) brightness(91%) contrast(102%);
   }
 }

@@ -29,8 +29,8 @@ export default function WhyChooseMedBridgeGlobalSection({ specLang }: WhyChooseM
 
       <div className="mx-auto grid w-full max-w-[1320px] grid-cols-1 gap-10 px-6 py-12 md:px-10 lg:grid-cols-[590px_1fr] lg:gap-[130px] lg:px-0 lg:py-14">
         <div className="flex flex-col items-start">
-          <header className="w-full max-w-[590px] rounded-tl-[34px] rounded-br-[34px] border border-[#58595B] px-8 py-5">
-            <h2 className="font-montserrat text-[30px] font-bold leading-[1.08] tracking-[0px] text-[#58595B] md:text-[38px]">
+          <header className="w-full max-w-[590px] rounded-tl-[34px] rounded-br-[34px] border border-[#334155] px-8 py-5">
+            <h2 className="font-montserrat text-[30px] font-bold leading-[1.08] tracking-[0px] text-[#334155] md:text-[38px]">
               {t("title_line_1")}
               <br />
               {t("title_line_2")}
@@ -39,13 +39,13 @@ export default function WhyChooseMedBridgeGlobalSection({ specLang }: WhyChooseM
             </h2>
           </header>
 
-          <p className="mt-6 max-w-[560px] text-[15px] font-semibold leading-tight text-[#58595B]">
+          <p className="mt-6 max-w-[560px] text-[15px] font-semibold leading-tight text-[#334155]">
             {t("intro", { care: careName.toLowerCase() })}
           </p>
 
           <Link
             href="/contact"
-            className="mt-4 inline-flex items-center gap-3 rounded-full bg-[var(--color-brand-primary)] px-8 py-3 text-sm font-bold text-white transition-all hover:bg-[var(--color-brand-primary-dark)]"
+            className="mt-4 inline-flex items-center gap-3 rounded-full bg-[var(--color-brand-accent)] px-8 py-3 text-sm font-bold text-white transition-all hover:bg-teal-700"
           >
             {t("contact_now")}
             <span aria-hidden="true">›</span>
@@ -67,10 +67,10 @@ export default function WhyChooseMedBridgeGlobalSection({ specLang }: WhyChooseM
             <article key={pointKey} className="flex gap-4">
               <span className="mt-[7px] h-[10px] w-[10px] shrink-0 rounded-full bg-[var(--color-brand-primary)]" />
               <div>
-                <h3 className="text-[17px] font-bold leading-tight text-[#58595B]">
+                <h3 className="text-[17px] font-bold leading-tight text-[#334155]">
                   {t(`${pointKey}.title`)}
                 </h3>
-                <p className="mt-1 max-w-[470px] whitespace-pre-line text-[14px] font-medium leading-tight text-[#58595B]">
+                <p className="mt-1 max-w-[470px] whitespace-pre-line text-[14px] font-medium leading-tight text-[#334155]">
                   {t(`${pointKey}.desc`)}
                 </p>
               </div>

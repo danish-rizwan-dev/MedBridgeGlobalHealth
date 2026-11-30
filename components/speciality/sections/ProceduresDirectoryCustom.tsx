@@ -66,7 +66,7 @@ export default function ProceduresDirectoryCustom({ procedures: propProcedures }
               placeholder={tShared('search_procedures')}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full h-full pl-5 pr-[60px] rounded-full focus:outline-none font-montserrat text-[14px] font-semibold text-[#58595B] placeholder:text-gray-400"
+              className="w-full h-full pl-5 pr-[60px] rounded-full focus:outline-none font-montserrat text-[14px] font-semibold text-[#334155] placeholder:text-gray-400"
             />
           </div>
         </div>
@@ -100,7 +100,7 @@ export default function ProceduresDirectoryCustom({ procedures: propProcedures }
                   key={index}
                   className="bg-white border border-[#FFE4E0] rounded-full px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-center text-center shadow-[0px_4px_10px_0px_rgba(104,33,19,0.04)] h-[60px] whitespace-pre-wrap hover:-translate-y-0.5 hover:shadow-[0px_6px_15px_0px_rgba(104,33,19,0.09)] active:scale-98 transition-all duration-200 cursor-pointer"
                 >
-                  <span className="text-[#58595B] font-semibold text-[15px] sm:text-[17px] lg:text-[20px] font-montserrat line-clamp-2 leading-tight">
+                  <span className="text-[#334155] font-semibold text-[15px] sm:text-[17px] lg:text-[20px] font-montserrat line-clamp-2 leading-tight">
                     {proc}
                   </span>
                 </div>

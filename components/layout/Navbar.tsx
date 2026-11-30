@@ -194,19 +194,19 @@ export default function Navbar() {
 
   return (
     <header
-      className="w-full sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[var(--color-brand-border)]"
-      style={{ boxShadow: "0px 12px 24px 0px #0369A112" }}
+      className="sticky top-0 z-50 w-full border-b border-slate-200 bg-white"
+      style={{ boxShadow: "0px 4px 18px 0px rgba(15, 23, 42, 0.04)" }}
     >
       <nav
-        className="mx-auto flex items-center justify-between w-full h-[74px] lg:h-[88px] xl:h-[96px] px-4 sm:px-6 md:px-8 xl:px-12 gap-4"
+        className="mx-auto flex w-full items-center justify-between gap-4 px-4 sm:px-6 md:px-8 xl:px-12 h-[70px] lg:h-[78px] xl:h-[84px]"
         style={{ maxWidth: "1512px" }}
         aria-label="Main Medical Navigation"
       >
         {/* LOGO */}
         <div className="flex-shrink-0">
-          <Link href="/" aria-label="MedBridge Global Health Home" className="relative block w-[150px] sm:w-[170px] lg:w-[185px] xl:w-[210px] h-[42px] lg:h-[50px] xl:h-[56px]">
+          <Link href="/" aria-label="MedBridge Global Health Home" className="relative block w-[219px] sm:w-[244px] lg:w-[275px] xl:w-[300px] h-[63px] lg:h-[73px] xl:h-[80px]">
             <Image
-              src="/images/medbridgeglobalhealth_logo.png"
+              src="/images/medbridgeglobalhealth.png"
               alt="MedBridge Global Health"
               fill
               className="object-contain"
@@ -216,11 +216,11 @@ export default function Navbar() {
         </div>
 
         {/* DESKTOP CONTAINER (Hidden on Mobile/Tablet screens dynamically) */}
-        <div className={`hidden xl:flex items-center flex-grow justify-between ${isShiftRight ? 'ml-6 2xl:ml-16' : 'ml-4 xl:ml-8'}`}>
+        <div className="hidden 2xl:flex min-w-0 flex-grow items-center justify-between">
           
           {/* NAVIGATION LINKS -  Fluid and non-wrapping */}
           <ul
-            className={`flex items-center font-medium text-[#555555] ${isShiftRight ? 'gap-3 xl:gap-4 2xl:gap-6 text-[14px] 2xl:text-[16px]' : 'gap-2 xl:gap-4 2xl:gap-5 text-[13px] 2xl:text-[15px]'}`}
+            className={`flex items-center font-medium text-slate-600 ${isShiftRight ? 'gap-3 xl:gap-4 2xl:gap-6 text-[14px] 2xl:text-[16px]' : 'gap-2 xl:gap-3 2xl:gap-3 text-[13px] 2xl:text-[13px]'}`}
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
             {navLinks.map((link) => (
@@ -286,7 +286,7 @@ export default function Navbar() {
             <div ref={searchRef} className="relative">
               <div
                 role="search"
-                className={`relative flex items-center bg-white shadow-[0px_4px_20px_rgba(0,0,0,0.08)] border border-[var(--color-brand-border)] rounded-full focus-within:border-[var(--color-brand-primary)] ${isShiftRight ? 'h-[45px] xl:h-[49px]' : 'h-[40px] xl:h-[45px]'} ${isCompactSearch ? 'w-[100px] xl:w-[150px]' : 'w-[120px] xl:w-[180px]'} ${isSearchOpen && searchQuery ? 'ring-2 ring-[var(--color-brand-primary)]/30' : ''}`}
+                className={`relative flex items-center rounded-full border border-slate-200 bg-slate-50 focus-within:border-[var(--color-brand-primary)] ${isShiftRight ? 'h-[45px] xl:h-[49px]' : 'h-[40px] xl:h-[45px]'} ${isCompactSearch ? 'w-[100px] xl:w-[130px]' : 'w-[120px] xl:w-[180px]'} ${isSearchOpen && searchQuery ? 'ring-2 ring-[var(--color-brand-primary)]/20' : ''}`}
               >
                 <div className={`absolute left-0 top-0 bg-[var(--color-brand-primary)] rounded-full flex items-center justify-center text-white h-full transition-all duration-300 ${isCompactSearch ? 'w-[36px] xl:w-[40px]' : isShiftRight ? 'w-[45px] xl:w-[49px]' : 'w-[40px] xl:w-[44px]'}`}>
                   <Search size={isCompactSearch ? 14 : isShiftRight ? 18 : 16} strokeWidth={2.5} />
@@ -328,7 +328,7 @@ export default function Navbar() {
                                 <Icon size={14} className="text-[var(--color-brand-primary)]" />
                               </div>
                               <div className="min-w-0">
-                                <p className="text-[14px] font-semibold text-[#414042] truncate">{item.label}</p>
+                                <p className="text-[14px] font-semibold text-[#0F172A] truncate">{item.label}</p>
                                 <p className="text-[12px] text-[#A0A0A0] truncate">{item.description}</p>
                               </div>
                             </Link>
@@ -338,7 +338,7 @@ export default function Navbar() {
                     })
                   ) : (
                     <div className="px-4 py-8 text-center">
-                      <p className="text-[#58595B] font-medium">
+                      <p className="text-[#334155] font-medium">
                         {locale === 'ru' ? "Ничего не найдено" : locale === 'uz' ? "Hech narsa topilmadi" : locale === 'kk' ? "Ештеңе табылмады" : "No results found"}
                       </p>
                       <p className="text-[#A0A0A0] text-[13px] mt-1">
@@ -353,11 +353,11 @@ export default function Navbar() {
             {/* REQUEST CALL BACK BUTTON - Flexible widths based on active languages */}
             <button
               onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-              className={`flex items-center justify-center transition-transform hover:scale-[1.02] active:scale-[0.98] text-white rounded-full bg-gradient-to-r from-[var(--color-brand-primary-dark)] to-[#0F766E] shadow-md shadow-[#0284C726] hover:shadow-lg flex-shrink-0 cursor-pointer border-none outline-none ${isShiftRight ? 'px-4 xl:px-6 h-[45px] xl:h-[49px] gap-2' : 'px-3 xl:px-5 h-[40px] xl:h-[45px] gap-1.5'}`}
+              className={`flex items-center justify-center transition-colors hover:bg-teal-700 active:scale-[0.98] text-white rounded-full bg-[var(--color-brand-accent)] shadow-sm flex-shrink-0 cursor-pointer border-none outline-none ${isShiftRight ? 'px-4 xl:px-6 h-[45px] xl:h-[49px] gap-2' : isCompactSearch ? 'px-3 xl:px-3 h-[40px] xl:h-[45px] gap-1.5' : 'px-3 xl:px-5 h-[40px] xl:h-[45px] gap-1.5'}`}
               style={{
                 fontFamily: "'Montserrat', sans-serif",
                 fontWeight: "600",
-                fontSize: isShiftRight ? "14px" : "13px",
+                fontSize: isShiftRight ? "14px" : isCompactSearch ? "12px" : "13px",
               }}
             >
               <Phone className={`${isShiftRight ? 'w-5 h-5 xl:w-[22px] xl:h-[22px]' : 'w-4 h-4 xl:w-5 xl:h-5'}`} fill="currentColor" stroke="none" />
@@ -372,7 +372,7 @@ export default function Navbar() {
         </div>
 
         {/* MOBILE & TABLET INTERFACE ACTIONS */}
-        <div className="xl:hidden flex items-center gap-2 sm:gap-3">
+        <div className="2xl:hidden flex items-center gap-2 sm:gap-3">
           <LanguageSwitcher />
           <button
             className="flex items-center justify-center text-[var(--color-brand-primary)] p-1"
@@ -390,10 +390,10 @@ export default function Navbar() {
       {isMenuOpen && (
         <>
           <div
-            className="fixed inset-0 top-[74px] bg-black/20 z-[55] xl:hidden"
+            className="fixed inset-x-0 bottom-0 top-[70px] bg-black/20 z-[55] 2xl:hidden"
             onClick={() => setIsMenuOpen(false)}
           />
-          <div id="mobile-menu" className="fixed inset-y-0 right-0 top-[74px] w-full max-w-[360px] bg-white z-[60] xl:hidden flex flex-col p-6 shadow-xl animate-in slide-in-from-right duration-300 overflow-y-auto">
+          <div id="mobile-menu" className="fixed right-0 bottom-0 top-[70px] z-[60] flex w-[88vw] max-w-[360px] flex-col overflow-y-auto overscroll-contain bg-white p-6 shadow-xl animate-in slide-in-from-right duration-300 2xl:hidden">
             <ul
               className="flex flex-col gap-5 text-[16px] font-semibold text-[#555555] mb-6"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
@@ -474,7 +474,7 @@ export default function Navbar() {
                 {c('whatsapp')}
               </a>
               <button
-                className="w-full flex items-center justify-center py-3.5 rounded-full bg-gradient-to-r from-[var(--color-brand-primary-dark)] to-[#0F766E] text-white font-bold gap-3 cursor-pointer border-none"
+                className="w-full flex items-center justify-center py-3.5 rounded-xl bg-[var(--color-brand-accent)] text-white font-bold gap-3 cursor-pointer border-none"
                 onClick={() => {
                   setIsMenuOpen(false);
                   window.dispatchEvent(new CustomEvent("open-consultation-modal"));

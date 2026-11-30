@@ -245,12 +245,12 @@ export default function ConsultationModal() {
             <h4 className="font-montserrat font-bold text-[22px] text-[#444444] mb-3">
               {t.successTitle}
             </h4>
-            <p className="font-montserrat text-[#58595B] leading-relaxed text-[15px] max-w-[400px] mb-8">
+            <p className="font-montserrat text-[#334155] leading-relaxed text-[15px] max-w-[400px] mb-8">
               {t.successMsg}
             </p>
             <button
               onClick={() => setIsOpen(false)}
-              className="bg-[var(--color-brand-primary)] text-white px-10 py-3.5 rounded-full font-montserrat font-bold text-[16px] transition-transform active:scale-95 shadow-[0px_10px_20px_rgba(2,132,199,0.2)] hover:bg-[var(--color-brand-primary-dark)]"
+              className="bg-[var(--color-brand-accent)] text-white px-10 py-3.5 rounded-full font-montserrat font-bold text-[16px] transition-transform active:scale-95 shadow-[0px_10px_20px_rgba(13,148,136,0.2)] hover:bg-teal-700"
             >
               {t.successClose}
             </button>
@@ -258,7 +258,7 @@ export default function ConsultationModal() {
         ) : (
           /* Form Content */
           <form onSubmit={handleSubmit} className="px-6 pt-4 pb-5 flex-grow flex flex-col gap-3.5">
-            <p className="font-montserrat font-medium text-[14px] text-[#58595B] leading-relaxed">
+            <p className="font-montserrat font-medium text-[14px] text-[#334155] leading-relaxed">
               {t.subtitle}
             </p>
 
@@ -308,7 +308,7 @@ export default function ConsultationModal() {
                       setCountrySearch("");
                       setIsAgeDropdownOpen(false);
                     }}
-                    className={`flex items-center justify-center gap-1.5 h-[48px] min-w-[70px] px-3 rounded-[16px] bg-[#F9FAFB] border ${errors.phone ? 'border-[var(--color-brand-primary)]' : 'border-gray-200'} hover:border-[var(--color-brand-primary)] transition-all`}
+                    className={`flex items-center justify-center gap-1.5 h-[48px] min-w-[70px] px-3 rounded-[16px] bg-[#F9FAFB] border ${errors.phone ? 'border-[var(--color-brand-accent)]' : 'border-gray-200'} hover:border-[var(--color-brand-accent)] transition-all`}
                   >
                     <span className="font-montserrat text-[13px] font-bold leading-none text-[#444444] tracking-normal">
                       {selectedCountry.flag}
@@ -385,7 +385,7 @@ export default function ConsultationModal() {
                   setIsAgeDropdownOpen(!isAgeDropdownOpen);
                   setIsCountryDropdownOpen(false);
                 }}
-                    className={`flex items-center justify-between w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.age ? 'border-[var(--color-brand-primary)]' : 'border-gray-200'} focus:border-[var(--color-brand-primary)] hover:border-[var(--color-brand-primary)] transition-all text-left font-montserrat text-[14px] font-medium text-[#444444]`}
+                    className={`flex items-center justify-between w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.age ? 'border-[var(--color-brand-accent)]' : 'border-gray-200'} focus:border-[var(--color-brand-accent)] hover:border-[var(--color-brand-accent)] transition-all text-left font-montserrat text-[14px] font-medium text-[#444444]`}
               >
                 <span className={ageRange ? "text-[#444444]" : "text-gray-400"}>
                   {ageRange || t.ageRangeLabel}
@@ -433,7 +433,7 @@ export default function ConsultationModal() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full h-[52px] bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-dark)] text-white font-montserrat font-bold text-[16px] rounded-[18px] transition-all flex items-center justify-center gap-2 active:scale-[0.98] disabled:opacity-75 disabled:pointer-events-none shadow-[0px_10px_25px_rgba(2,132,199,0.25)] flex-shrink-0 mt-1"
+              className="w-full h-[52px] bg-[var(--color-brand-accent)] hover:bg-teal-700 text-white font-montserrat font-bold text-[16px] rounded-[18px] transition-all flex items-center justify-center gap-2 active:scale-[0.98] disabled:opacity-75 disabled:pointer-events-none shadow-[0px_10px_25px_rgba(13,148,136,0.2)] flex-shrink-0 mt-1"
             >
               {isSubmitting ? (
                 <>

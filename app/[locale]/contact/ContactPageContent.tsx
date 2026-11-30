@@ -96,7 +96,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
             <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
               <MessageCircle className="w-6 h-6 text-[var(--color-brand-accent)]" />
             </div>
-            <h2 className="text-[#414042] font-bold text-lg mb-2">{c("whatsapp")}</h2>
+            <h2 className="text-[#0F172A] font-bold text-lg mb-2">{c("whatsapp")}</h2>
             <span className="text-[var(--color-brand-primary-dark)] font-medium hover:underline">
               {p("whatsapp_description")}
             </span>
@@ -106,7 +106,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
             <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
               <Phone className="w-6 h-6 text-[var(--color-brand-primary)]" />
             </div>
-            <h2 className="text-[#414042] font-bold text-lg mb-2">{c("phone")}</h2>
+            <h2 className="text-[#0F172A] font-bold text-lg mb-2">{c("phone")}</h2>
             <a href={SITE_CONFIG.contact.phoneHref} className="text-[var(--color-brand-primary-dark)] font-medium hover:underline">
               {SITE_CONFIG.contact.displayPhone}
             </a>
@@ -116,8 +116,8 @@ export default function ContactPageContent({ locale }: { locale: string }) {
             <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
               <MapPin className="w-6 h-6 text-[var(--color-brand-primary)]" />
             </div>
-            <h2 className="text-[#414042] font-bold text-lg mb-2">{p("head_office")}</h2>
-            <p className="text-[#58595B] font-medium">{p("head_office_address")}</p>
+            <h2 className="text-[#0F172A] font-bold text-lg mb-2">{p("head_office")}</h2>
+            <p className="text-[#334155] font-medium">{p("head_office_address")}</p>
           </div>
         </div>
       </section>
@@ -127,7 +127,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
           {/* Left - Office Locations */}
           <div>
-            <h2 className="text-[#58595B] font-bold text-2xl lg:text-3xl font-montserrat mb-8">
+            <h2 className="text-[#334155] font-bold text-2xl lg:text-3xl font-montserrat mb-8">
               {o("title")}
             </h2>
 
@@ -156,14 +156,14 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                         <Phone className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
                         <a
                           href={SITE_CONFIG.contact.phoneHref}
-                          className="text-[#58595B] font-medium hover:text-[var(--color-brand-primary-dark)] transition-colors break-words"
+                          className="text-[#334155] font-medium hover:text-[var(--color-brand-primary-dark)] transition-colors break-words"
                         >
                           {SITE_CONFIG.contact.displayPhone}
                         </a>
                       </div>
                       <div className="flex items-start gap-2">
                         <MapPin className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
-                        <p className="text-[#58595B] font-medium">{office.address}</p>
+                        <p className="text-[#334155] font-medium">{office.address}</p>
                       </div>
                     </div>
                   </div>
@@ -172,31 +172,31 @@ export default function ContactPageContent({ locale }: { locale: string }) {
             </div>
 
             <div className="mt-8 bg-[var(--color-brand-page)] rounded-[24px] p-6 lg:p-8 border border-[var(--color-brand-border)]">
-              <h3 className="text-[#414042] font-bold text-lg mb-3">{p("working_hours")}</h3>
+              <h3 className="text-[#0F172A] font-bold text-lg mb-3">{p("working_hours")}</h3>
               <div className="flex items-start gap-2">
                 <Clock className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
-                <p className="text-[#58595B] font-medium">{p("working_hours_value")}</p>
+                <p className="text-[#334155] font-medium">{p("working_hours_value")}</p>
               </div>
             </div>
           </div>
 
           {/* Right - Contact Form */}
           <div>
-            <h2 className="text-[#58595B] font-bold text-2xl lg:text-3xl font-montserrat mb-4">
+            <h2 className="text-[#334155] font-bold text-2xl lg:text-3xl font-montserrat mb-4">
               {p("form_title")}
             </h2>
-            <p className="text-[#58595B] font-medium mb-8">{p("form_subtitle")}</p>
+            <p className="text-[#334155] font-medium mb-8">{p("form_subtitle")}</p>
 
             {submitted ? (
               <div className="bg-green-50 rounded-[24px] p-10 text-center border border-green-100" role="status">
                 <CheckCircle className="w-16 h-16 text-green-500 mx-auto mb-4" />
-                <h3 className="text-[#414042] font-bold text-xl mb-2">{p("success_title")}</h3>
-                <p className="text-[#58595B] font-medium">{p("success_text")}</p>
+                <h3 className="text-[#0F172A] font-bold text-xl mb-2">{p("success_title")}</h3>
+                <p className="text-[#334155] font-medium">{p("success_text")}</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div>
-                  <label htmlFor="contact-name" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                  <label htmlFor="contact-name" className="block text-[#334155] font-semibold text-sm mb-1.5">
                     {p("full_name")}
                   </label>
                   <input
@@ -205,13 +205,13 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                     required
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
+                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#334155] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
                     placeholder={p("full_name_placeholder")}
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="contact-email" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                  <label htmlFor="contact-email" className="block text-[#334155] font-semibold text-sm mb-1.5">
                     {p("email_address")}
                   </label>
                   <input
@@ -220,13 +220,13 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                     required
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
+                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#334155] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
                     placeholder={p("email_placeholder")}
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="contact-phone" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                  <label htmlFor="contact-phone" className="block text-[#334155] font-semibold text-sm mb-1.5">
                     {c("phone")}
                   </label>
                   <input
@@ -235,13 +235,13 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                     required
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
+                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#334155] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
                     placeholder={p("phone_placeholder")}
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="contact-message" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                  <label htmlFor="contact-message" className="block text-[#334155] font-semibold text-sm mb-1.5">
                     {p("message")}
                   </label>
                   <textarea
@@ -250,7 +250,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                     rows={4}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-[20px] border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all resize-none"
+                    className="w-full px-4 py-3.5 rounded-[20px] border border-gray-200 bg-[#F9FAFB] text-[#334155] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all resize-none"
                     placeholder={p("message_placeholder")}
                   />
                 </div>
@@ -259,7 +259,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                   type="submit"
                   disabled={loading}
                   aria-busy={loading}
-                  className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-[var(--color-brand-primary-dark)] text-white font-bold rounded-full hover:bg-[#075985] transition-all active:scale-[0.98] disabled:opacity-70 cursor-pointer border-none"
+                  className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-teal-700 text-white font-bold rounded-full hover:bg-teal-700 transition-all active:scale-[0.98] disabled:opacity-70 cursor-pointer border-none"
                 >
                   {loading ? (
                     <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" aria-label={p("sending")} />
@@ -277,7 +277,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
       </section>
 
       {/* CTA */}
-      <section className="bg-gradient-to-r from-[var(--color-brand-primary-dark)] to-[#0F766E] text-white py-16 px-6 text-center">
+      <section className="bg-gradient-to-r from-[var(--color-brand-primary-dark)] to-[#0D9488] text-white py-16 px-6 text-center">
         <h2 className="text-2xl lg:text-3xl font-bold font-montserrat mb-4">
           {p("immediate_title")}
         </h2>
@@ -287,7 +287,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
         <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
           <a
             href={SITE_CONFIG.contact.phoneHref}
-            className="inline-flex items-center gap-2 px-8 py-4 bg-white text-[var(--color-brand-primary-dark)] font-bold rounded-full hover:bg-gray-100 transition-all"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-white text-[var(--color-brand-accent)] font-bold rounded-full hover:bg-gray-100 transition-all"
           >
             <Phone className="w-5 h-5" />
             {SITE_CONFIG.contact.displayPhone}

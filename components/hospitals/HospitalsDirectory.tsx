@@ -70,10 +70,10 @@ export default function HospitalsDirectory({ hospitals }: Props) {
           <p className="mb-4 w-fit rounded-full border border-[var(--color-brand-primary)]/20 bg-white px-4 py-2 text-[13px] font-bold uppercase tracking-[0px] text-[var(--color-brand-primary)] shadow-sm">
             {t("eyebrow")}
           </p>
-          <h1 className="text-[34px] font-bold leading-tight text-[#414042] md:text-[48px] lg:text-[56px]">
+          <h1 className="text-[34px] font-bold leading-tight text-[#0F172A] md:text-[48px] lg:text-[56px]">
             {t("title")}
           </h1>
-          <p className="mt-5 max-w-2xl text-[16px] font-medium leading-7 text-[#58595B] md:text-[18px]">
+          <p className="mt-5 max-w-2xl text-[16px] font-medium leading-7 text-[#334155] md:text-[18px]">
             {t("subtitle")}
           </p>
         </header>
@@ -81,7 +81,7 @@ export default function HospitalsDirectory({ hospitals }: Props) {
         <div className="grid gap-6 lg:grid-cols-[320px_1fr] lg:items-start">
           <aside className="sticky top-[92px] z-20 rounded-[28px] border border-white bg-white/90 p-5 shadow-[10px_24px_50px_rgba(67,41,57,0.08)] backdrop-blur lg:p-6">
             <div className="mb-6 flex items-center justify-between">
-              <div className="flex items-center gap-3 text-[#414042]">
+              <div className="flex items-center gap-3 text-[#0F172A]">
                 <Filter className="h-5 w-5 text-[var(--color-brand-primary)]" />
                 <h2 className="text-[20px] font-bold">{t("filters")}</h2>
               </div>
@@ -94,24 +94,24 @@ export default function HospitalsDirectory({ hospitals }: Props) {
             </div>
 
             <label className="mb-5 block">
-              <span className="mb-2 block text-[13px] font-bold text-[#58595B]">{t("search_label")}</span>
+              <span className="mb-2 block text-[13px] font-bold text-[#334155]">{t("search_label")}</span>
               <span className="relative block">
                 <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--color-brand-primary)]" />
                 <input
                   value={query}
                   onChange={(e) => { setQuery(e.target.value); setCurrentPage(1); }}
                   placeholder={t("search_placeholder")}
-                  className="h-12 w-full rounded-full border border-[var(--color-brand-border)] bg-white pl-11 pr-4 text-[14px] font-semibold text-[#414042] outline-none transition focus:border-[var(--color-brand-primary)]"
+                  className="h-12 w-full rounded-full border border-[var(--color-brand-border)] bg-white pl-11 pr-4 text-[14px] font-semibold text-[#0F172A] outline-none transition focus:border-[var(--color-brand-primary)]"
                 />
               </span>
             </label>
 
             <label className="block">
-              <span className="mb-2 block text-[13px] font-bold text-[#58595B]">{t("city")}</span>
+              <span className="mb-2 block text-[13px] font-bold text-[#334155]">{t("city")}</span>
               <select
                 value={city}
                 onChange={(e) => { setCity(e.target.value); setCurrentPage(1); }}
-                className="h-12 w-full rounded-full border border-[var(--color-brand-border)] bg-white px-4 text-[14px] font-semibold text-[#414042] outline-none transition focus:border-[var(--color-brand-primary)]"
+                className="h-12 w-full rounded-full border border-[var(--color-brand-border)] bg-white px-4 text-[14px] font-semibold text-[#0F172A] outline-none transition focus:border-[var(--color-brand-primary)]"
               >
                 <option value="">{t("all_cities")}</option>
                 {cities.map((c) => (
@@ -136,8 +136,8 @@ export default function HospitalsDirectory({ hospitals }: Props) {
               </>
             ) : (
               <div className="rounded-[28px] border border-white bg-white/80 p-10 text-center shadow-sm">
-                <h3 className="text-[24px] font-bold text-[#414042]">{t("empty_title")}</h3>
-                <p className="mt-3 text-[15px] font-medium text-[#58595B]">{t("empty_text")}</p>
+                <h3 className="text-[24px] font-bold text-[#0F172A]">{t("empty_title")}</h3>
+                <p className="mt-3 text-[15px] font-medium text-[#334155]">{t("empty_text")}</p>
               </div>
             )}
           </div>
@@ -183,7 +183,7 @@ function Pagination({
                 className={`h-11 min-w-11 rounded-lg px-4 transition ${
                   page === currentPage
                     ? "border border-[#E7E7E7] bg-white text-[#111827] shadow-sm"
-                    : "text-[#111827] hover:bg-[var(--color-brand-surface)] hover:text-[var(--color-brand-primary)]"
+                    : "text-[#111827] hover:bg-[var(--color-brand-surface)] hover:text-[var(--color-brand-accent)]"
                 }`}
               >
                 {page}
@@ -240,14 +240,14 @@ function HospitalCard({ hospital }: { hospital: Hospital }) {
           <p className="mb-2 w-fit rounded-full bg-[var(--color-brand-primary)]/10 px-3 py-1 text-[12px] font-bold text-[var(--color-brand-primary)]">
             {city}
           </p>
-          <h2 className="text-[24px] font-bold leading-tight text-[#414042] md:text-[28px]">{name}</h2>
+          <h2 className="text-[24px] font-bold leading-tight text-[#0F172A] md:text-[28px]">{name}</h2>
         </div>
 
-        <p className="mt-4 text-[15px] font-medium leading-7 text-[#58595B] line-clamp-3">
+        <p className="mt-4 text-[15px] font-medium leading-7 text-[#334155] line-clamp-3">
           {summary}
         </p>
 
-        <div className="mt-5 grid gap-3 text-[14px] font-bold text-[#414042] md:grid-cols-3">
+        <div className="mt-5 grid gap-3 text-[14px] font-bold text-[#0F172A] md:grid-cols-3">
           <Info icon={<MapPin className="h-4 w-4" />} text={location} />
           <Info icon={<Building2 className="h-4 w-4" />} text={t("established", { year: hospital.established })} />
           <Info icon={<Bed className="h-4 w-4" />} text={t("beds_count", { count: hospital.beds })} />
@@ -256,14 +256,14 @@ function HospitalCard({ hospital }: { hospital: Hospital }) {
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-end">
           <Link
             href={`/hospitals/${hospital.slug}`}
-            className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[var(--color-brand-primary)] px-6 text-[15px] font-bold text-[var(--color-brand-primary)] transition hover:bg-[var(--color-brand-primary)] hover:text-white"
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[var(--color-brand-accent)] px-6 text-[15px] font-bold text-[var(--color-brand-accent)] transition hover:bg-[var(--color-brand-accent)] hover:text-white"
           >
             <Stethoscope className="h-4 w-4" />
             {t("view_profile")}
           </Link>
           <Link
             href="/treatment-cost-estimate"
-            className="h-12 rounded-full bg-[var(--color-brand-primary)] px-7 text-[15px] font-bold text-white shadow-[0px_10px_25px_rgba(2,132,199,0.25)] transition hover:bg-[var(--color-brand-primary-dark)] inline-flex items-center justify-center"
+            className="h-12 rounded-full bg-[var(--color-brand-accent)] px-7 text-[15px] font-bold text-white shadow-[0px_10px_25px_rgba(13,148,136,0.2)] transition hover:bg-teal-700 inline-flex items-center justify-center"
           >
             {t("get_estimate")}
           </Link>

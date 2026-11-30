@@ -49,8 +49,8 @@ export default function BlogSection() {
     <section id="blogs" className="relative w-full flex flex-col items-center py-12 lg:py-24 bg-[#F5F5F5] font-montserrat">
       
       {/* HEADER */}
-      <header className="flex items-center justify-center border-2 border-[#58595B] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
-        <h2 className={`text-[#58595B] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
+      <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
+        <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
             ? "text-2xl md:text-3xl lg:text-[42px]"
             : "text-[20px] md:text-[28px] lg:text-[38px]"
           }`}>
@@ -89,7 +89,7 @@ export default function BlogSection() {
 
               <div className="p-[25px] flex flex-col justify-between flex-grow">
                 <Link href={blog.slug}>
-                  <h3 className="text-[#58595B] font-bold text-[24px] leading-[100%] w-[265px] h-[87px] line-clamp-3">
+                  <h3 className="text-[#334155] font-bold text-[24px] leading-[100%] w-[265px] h-[87px] line-clamp-3">
                     {blog.title}
                   </h3>
                 </Link>
@@ -108,7 +108,7 @@ export default function BlogSection() {
         {/* VIEW ALL BUTTON */}
         <Link 
           href="/under-construction"
-          className="mt-4 bg-[var(--color-brand-primary)] text-white font-bold text-[18px] px-8 py-3 rounded-[40px] flex items-center gap-2 shadow-lg active:scale-95 transition-all"
+          className="mt-4 bg-[var(--color-brand-accent)] text-white font-bold text-[18px] px-8 py-3 rounded-[40px] flex items-center gap-2 shadow-lg active:scale-95 transition-all"
         >
           {t('view_all')} <ChevronRight size={20} strokeWidth={3} />
         </Link>
@@ -128,7 +128,7 @@ export default function BlogSection() {
                   className="object-cover transition-transform group-hover:scale-105" 
                 />
               </div>
-              <h3 className="mt-8 text-[#414042] font-bold text-[36px] leading-[1.2] group-hover:text-[var(--color-brand-primary)] transition-colors line-clamp-3">
+              <h3 className="mt-8 text-[#0F172A] font-bold text-[36px] leading-[1.2] group-hover:text-[var(--color-brand-primary)] transition-colors line-clamp-3">
                 {blogs[0].title}
               </h3>
             </Link>
@@ -148,7 +148,7 @@ export default function BlogSection() {
                   <Image src={blog.image} alt={blog.title} fill className="object-cover transition-transform group-hover:scale-105" />
                 </Link>
                 <div className="flex flex-col justify-between flex-grow py-1">
-                  <h4 className="text-[#414042] font-bold text-[20px] leading-tight group-hover:text-[var(--color-brand-primary)] transition-colors line-clamp-3">
+                  <h4 className="text-[#0F172A] font-bold text-[20px] leading-tight group-hover:text-[var(--color-brand-primary)] transition-colors line-clamp-3">
                     {blog.title}
                   </h4>
                   <div className="flex items-center justify-between w-full mt-auto">
@@ -167,7 +167,7 @@ export default function BlogSection() {
         <div className="w-full flex justify-end mt-8">
           <Link 
             href="/under-construction"
-            className="bg-[var(--color-brand-primary)] text-white font-bold text-[16px] px-10 py-3 rounded-full flex items-center gap-2 shadow-lg hover:scale-105 transition-all"
+            className="bg-[var(--color-brand-accent)] text-white font-bold text-[16px] px-10 py-3 rounded-full flex items-center gap-2 shadow-lg hover:scale-105 transition-all"
           >
             {t('view_all')} <ChevronRight size={18} strokeWidth={3} />
           </Link>
