@@ -53,7 +53,7 @@ export default function WhyChooseUsCustom() {
 
           {/* ================= MOBILE/TABLET HEADER ================= */}
           <header className="flex flex-col items-center lg:hidden mb-12 px-6">
-            <div className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-6 px-10 py-4 w-fit mx-auto">
+            <div className="flex items-center justify-center border border-slate-300 lg:border-2 rounded-full mb-6 px-10 py-4 w-fit mx-auto">
               <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
                   ? "text-2xl md:text-3xl"
                   : "text-[20px] md:text-[28px]"
@@ -68,7 +68,7 @@ export default function WhyChooseUsCustom() {
 
           {/* ================= DESKTOP RIGHT SECTION ================= */}
           <div className="hidden lg:flex flex-col items-start text-left max-w-[420px] xl:max-w-[530px] order-2 lg:pt-[100px] xl:pt-[150px] px-6 lg:px-0">
-            <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-8 px-10 lg:px-14 py-4 lg:py-5 w-fit">
+            <header className="flex items-center justify-center border border-slate-300 lg:border-2 rounded-full mb-8 px-10 lg:px-14 py-4 lg:py-5 w-fit">
               <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
                   ? "text-2xl md:text-4xl lg:text-[42px]"
                   : "text-[20px] md:text-[28px] lg:text-[38px]"

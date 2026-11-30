@@ -44,7 +44,7 @@ export default function ModelOfCare() {
       <div className="absolute inset-x-0 -top-4 h-[450px] bg-[var(--color-brand-primary)] lg:hidden md:h-[520px]" />
 
       {/* DESKTOP HEADER */}
-      <header className="hidden lg:flex items-center justify-center border-2 border-[#334155] rounded-full mb-20 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
+      <header className="hidden lg:flex items-center justify-center border border-slate-300 lg:border-2 rounded-full mb-20 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
         <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
           ? "text-2xl md:text-3xl lg:text-[42px]"
           : "text-[20px] md:text-[28px] lg:text-[38px]"

@@ -68,7 +68,7 @@ export default function FAQSection() {
           {/* Header Title + Subtitle Wrapper */}
           <div className="flex flex-col items-center md:items-start gap-4 md:gap-3 w-full md:max-w-[380px] lg:max-w-none">
             {/* FAQs Badge Heading */}
-            <header className="flex items-center justify-center border-2 border-[#334155] rounded-full px-8 lg:px-9 py-3 w-fit bg-white/10">
+            <header className="flex items-center justify-center border border-slate-300 lg:border-2 rounded-full px-8 lg:px-9 py-3 w-fit bg-white/10">
               <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
                   ? "text-2xl md:text-2xl lg:text-[36px]"
                   : "text-[20px] md:text-[24px] lg:text-[32px]"

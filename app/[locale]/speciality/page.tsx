@@ -181,7 +181,7 @@ export default async function SpecialityPage({
       <div className="relative z-10 flex flex-col items-center px-6 py-8">
         
         {/* Pill Header */}
-        <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-15 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white/70 backdrop-blur shadow-sm">
+        <header className="flex items-center justify-center border border-slate-300 lg:border-2 rounded-full mb-15 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white/70 backdrop-blur shadow-sm">
           <h1 className="text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize text-2xl md:text-3xl lg:text-[42px]">
             {tTitle}
           </h1>

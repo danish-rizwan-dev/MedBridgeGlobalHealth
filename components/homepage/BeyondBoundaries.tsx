@@ -85,7 +85,7 @@ export default function BeyondBoundaries() {
 
       {/* --- MOBILE VIEW ONLY --- */}
       <div
-        className="relative z-10 flex h-[682px] w-full max-w-[376px] flex-col items-center overflow-hidden rounded-[40px] px-6 py-[35px] md:hidden"
+        className="relative z-10 flex h-[572px] w-full max-w-[314px] flex-col items-start overflow-hidden rounded-[34px] px-6 pt-7 pb-9 md:hidden"
         style={{ background: 'linear-gradient(180deg, var(--color-brand-primary) 0%, var(--color-brand-primary-dark) 100%)' }}
       >
         {/* Background Lines for Mobile Card */}
@@ -94,16 +94,16 @@ export default function BeyondBoundaries() {
         </div>
 
         {/* Category Header */}
-        <p className="mb-4 flex h-[42px] w-full items-center justify-center whitespace-pre-line text-center font-montserrat text-[17px] font-semibold leading-[100%] text-white">
+        <p className="mb-3 flex h-9 w-[153px] items-center whitespace-pre-line font-montserrat text-[16px] font-semibold leading-[100%] text-white">
           {t('title').split(' ').join('\n')}
         </p>
         {/* Main Title */}
-        <h2 className="mb-[30px] w-full text-center font-montserrat text-[21px] font-bold leading-[1.15] text-white">
+        <h2 className="mb-4 w-full font-montserrat text-[21px] font-bold leading-[1.05] text-white">
           {t('heading')}
         </h2>
 
         {/* The Globe Asset */}
-        <div className="relative mb-[30px] h-[290px] w-full max-w-[343px] shrink-0">
+        <div className="relative mb-4 ml-[-10px] h-[208px] w-[276px] shrink-0">
           <Image
             src="/images/sections/common/globe.svg"
             alt="World Medical Network Globe"
@@ -113,7 +113,7 @@ export default function BeyondBoundaries() {
         </div>
 
         {/* Number Line (Stats) */}
-        <div className="flex items-start justify-between w-full mb-[40px]">
+        <div className="mb-6 flex w-full items-start justify-between">
           {stats.map((stat, idx) => (
             <div key={idx} className="flex flex-col items-start text-white">
               <p className="text-[24px] font-bold leading-tight font-montserrat">
@@ -127,13 +127,13 @@ export default function BeyondBoundaries() {
         </div>
 
         {/* Know More and Contact Button Row */}
-        <div className="mt-auto flex w-full items-center justify-center gap-4">
-          <button className="group flex items-center gap-1 text-white font-bold text-[16px]">
+        <div className="mt-auto flex w-full items-center gap-2">
+          <button className="group flex shrink-0 items-center gap-1 whitespace-nowrap text-white font-bold text-[14px]">
             {t('know_more')}
             <ChevronRight size={18} className="transition-transform group-hover:translate-x-1" />
           </button>
 
-          <Link href="/contact" className="bg-white text-[#334155] px-[20px] py-[10px] rounded-full font-bold flex items-center gap-2 shadow-xl text-[14px]">
+          <Link href="/contact" className="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-white px-3.5 py-[10px] text-[13px] font-bold text-[#334155] shadow-xl">
             <Phone size={16} fill="#334155" />
             {t('contact_now')}
           </Link>

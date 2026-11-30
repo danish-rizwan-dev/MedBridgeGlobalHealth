@@ -63,7 +63,7 @@ export default function PatientStories() {
       id="patient-stories"
       className="relative flex w-full flex-col items-center bg-white py-16 lg:py-24 overflow-hidden font-sans"
     >
-      <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
+      <header className="flex items-center justify-center border border-slate-300 lg:border-2 rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
         <h2
           className={`text-[#334155] font-bold font-montserrat leading-none text-center ${
             locale === "en"

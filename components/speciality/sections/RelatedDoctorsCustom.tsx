@@ -41,7 +41,7 @@ export default function RelatedDoctorsCustom({ doctors }: RelatedDoctorsCustomPr
       <div className="max-w-[1440px] mx-auto flex flex-col items-center gap-8 md:gap-12 px-4 w-full">
         
         {/* Heading Box */}
-        <div className="border border-[#334155] rounded-full w-full max-w-[90%] sm:max-w-[425px] min-h-[56px] sm:h-[73px] flex items-center justify-center bg-white px-6 py-2 sm:p-0">
+        <div className="border border-slate-300 rounded-full w-full max-w-[90%] sm:max-w-[425px] min-h-[56px] sm:h-[73px] flex items-center justify-center bg-white px-6 py-2 sm:p-0">
           <h2 className="font-bold text-xl sm:text-[32px] text-[#334155] font-montserrat text-center leading-tight">
             {tShared('related_doctors')}
           </h2>

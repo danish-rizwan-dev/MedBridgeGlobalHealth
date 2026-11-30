@@ -57,7 +57,7 @@ export default function PatientStoriesCustom({ stories }: PatientStoriesCustomPr
     <section className="relative flex w-full flex-col items-center bg-white py-12 md:py-20 overflow-hidden font-sans">
 
       {/* Heading Box */}
-      <div className="border border-[#334155] rounded-full mb-8 md:mb-16 px-6 sm:px-10 py-3 sm:py-4 min-h-[56px] sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center max-w-[90%] sm:max-w-fit">
+      <div className="border border-slate-300 rounded-full mb-8 md:mb-16 px-6 sm:px-10 py-3 sm:py-4 min-h-[56px] sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center max-w-[90%] sm:max-w-fit">
         <h2 className="text-[#334155] font-bold font-montserrat text-xl sm:text-[32px] leading-tight text-center">
           {tShared('patient_stories')}
         </h2>

@@ -43,7 +43,7 @@ export default function SpecialityFAQCustom({ faqItems }: SpecialityFAQCustomPro
       <div className="relative z-10 max-w-[1440px] mx-auto flex flex-col items-center gap-12 px-4">
         
         {/* Heading Box */}
-        <div className="border border-[#334155] rounded-full w-fit px-10 py-4 min-h-[73px] flex items-center justify-center bg-white mx-auto">
+        <div className="border border-slate-300 rounded-full w-fit px-10 py-4 min-h-[73px] flex items-center justify-center bg-white mx-auto">
           <h2 className="font-bold text-[32px] text-[#334155] font-montserrat text-center leading-tight">
             {tShared('faqs')}
           </h2>

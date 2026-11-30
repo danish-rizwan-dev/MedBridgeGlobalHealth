@@ -198,13 +198,13 @@ export default function Navbar() {
       style={{ boxShadow: "0px 4px 18px 0px rgba(15, 23, 42, 0.04)" }}
     >
       <nav
-        className="mx-auto flex w-full items-center justify-between gap-4 px-4 sm:px-6 md:px-8 xl:px-12 h-[70px] lg:h-[78px] xl:h-[84px]"
+        className="mx-auto flex w-full items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6 md:px-8 xl:px-12 h-[70px] lg:h-[78px] xl:h-[84px]"
         style={{ maxWidth: "1512px" }}
         aria-label="Main Medical Navigation"
       >
         {/* LOGO */}
         <div className="flex-shrink-0">
-          <Link href="/" aria-label="MedBridge Global Health Home" className="relative block w-[219px] sm:w-[244px] lg:w-[275px] xl:w-[300px] h-[63px] lg:h-[73px] xl:h-[80px]">
+          <Link href="/" aria-label="MedBridge Global Health Home" className="relative block w-[170px] min-[400px]:w-[190px] sm:w-[244px] lg:w-[275px] xl:w-[300px] h-[63px] lg:h-[73px] xl:h-[80px]">
             <Image
               src="/images/medbridgeglobalhealth.png"
               alt="MedBridge Global Health"

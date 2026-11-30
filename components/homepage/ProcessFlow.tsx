@@ -36,7 +36,7 @@ export default function ProcessFlow() {
       
       if (scrollRef.current) {
         scrollRef.current.scrollTo({
-          left: nextStep * 236, // Card (180) + Gap (56)
+          left: nextStep * 212, // Card (164) + Gap (48)
           behavior: 'smooth'
         });
       }
@@ -48,7 +48,7 @@ export default function ProcessFlow() {
   const handleScroll = () => {
     if (scrollRef.current) {
       const scrollLeft = scrollRef.current.scrollLeft;
-      const index = Math.round(scrollLeft / 236);
+      const index = Math.round(scrollLeft / 212);
       if (index !== activeStep) {
         setActiveStep(index);
       }
@@ -56,7 +56,7 @@ export default function ProcessFlow() {
   };
 
   return (
-    <section className="relative w-full  mt-15 md:mt- lg:mt-0 py-12 lg:py-20 flex flex-col  items-center overflow-hidden bg-white font-montserrat">
+    <section className="relative mt-0 flex w-full flex-col items-center overflow-hidden bg-white pt-5 pb-1 font-montserrat lg:mt-0 lg:py-20">
       
     
       {/* BACKGROUND STROKES (Moved below cards) */}
@@ -101,7 +101,7 @@ export default function ProcessFlow() {
               
               {/* Dashed Arrow (Centered in the gap) */}
               {idx < processSteps.length - 1 && (
-                 <div className="w-[56px] flex items-center justify-center px-3">
+                 <div className="w-[48px] flex items-center justify-center px-2">
                    <div className="w-full h-0 border-t-2 border-dashed border-[var(--color-brand-primary)] relative">
                      <div className="absolute right-[-4px] top-[-6px] border-t-[6px] border-l-[8px] border-b-[6px] border-transparent border-l-[var(--color-brand-primary)]" />
                    </div>
@@ -173,9 +173,9 @@ function ProcessCard({ step }: { step: any }) {
     <article className="relative group shrink-0">
       {/* Gradient Border Wrap */}
       <div 
-        className="relative h-[160px] p-[1px] rounded-[36px] shadow-[0px_10px_30px_rgba(0,0,0,0.03)] transition-all lg:h-[176px] lg:rounded-[40px]"
+        className="relative h-[148px] p-[1px] rounded-[32px] shadow-[0px_10px_30px_rgba(0,0,0,0.03)] transition-all lg:h-[176px] lg:rounded-[40px]"
         style={{
-          width: isWider ? 'var(--wider-card-w, 280px)' : 'var(--standard-card-w, 180px)',
+          width: isWider ? 'var(--wider-card-w, 164px)' : 'var(--standard-card-w, 164px)',
           background: 'linear-gradient(39.31deg, rgba(2, 132, 199, 0) 45.41%, rgba(2, 132, 199, 0.4) 113.52%), linear-gradient(222.62deg, rgba(255, 255, 255, 0) 14.53%, rgba(255, 255, 255, 0.75) 101.14%)'
         }}
       >
@@ -184,21 +184,25 @@ function ProcessCard({ step }: { step: any }) {
             div {
               --wider-card-w: 312px;
               --standard-card-w: 200px;
+              --wider-title-w: 240px;
+              --standard-title-w: 150px;
             }
           }
           @media (min-width: 1024px) and (max-width: 1279px) {
             div {
               --wider-card-w: 260px;
               --standard-card-w: 170px;
+              --wider-title-w: 210px;
+              --standard-title-w: 140px;
             }
           }
         `}</style>
         <div 
-          className="w-full h-full bg-white rounded-[35px] flex flex-col items-center justify-start transition-transform group-hover:scale-[1.02] duration-300 lg:rounded-[39px]"
-          style={{ padding: '12px 10px' }}
+          className="w-full h-full bg-white rounded-[31px] flex flex-col items-center justify-start transition-transform group-hover:scale-[1.02] duration-300 lg:rounded-[39px]"
+          style={{ padding: '8px 8px' }}
         >
           {/* Icon Area */}
-          <div className="relative mb-[8px] h-[52px] w-[52px] shrink-0 lg:mb-[12px] lg:h-[64px] lg:w-[64px]">
+          <div className="relative mb-1 h-11 w-11 shrink-0 lg:mb-[12px] lg:h-[64px] lg:w-[64px]">
             <Image 
               src={step.icon} 
               alt={`${step.title} icon`} 
@@ -209,8 +213,8 @@ function ProcessCard({ step }: { step: any }) {
           
           {/* Title Area */}
           <h3 
-            className={`font-bold text-[#334155] leading-[1.2] text-center font-montserrat flex items-center justify-center ${isLongLocale ? 'text-[14px]' : 'text-[16px] xl:text-[20px]'}`}
-            style={{ width: '100%', maxWidth: isWider ? '240px' : '150px', minHeight: '48px' }}
+            className={`font-bold text-[#334155] leading-[1.2] text-center font-montserrat flex items-center justify-center ${isLongLocale ? 'text-[13px] lg:text-[14px]' : 'text-[14px] lg:text-[16px] xl:text-[20px]'}`}
+            style={{ width: '100%', maxWidth: isWider ? 'var(--wider-title-w, 140px)' : 'var(--standard-title-w, 140px)', minHeight: '48px' }}
           >
             {step.title}
           </h3>

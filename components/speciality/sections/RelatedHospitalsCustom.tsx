@@ -39,7 +39,7 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
       <div className="max-w-[1440px] mx-auto flex flex-col items-center gap-8 md:gap-12 px-4 w-full">
         
         {/* Heading Box */}
-        <div className="border border-[#334155] rounded-full w-fit px-6 sm:px-10 py-3 sm:py-4 min-h-fit sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center">
+        <div className="border border-slate-300 rounded-full w-fit px-6 sm:px-10 py-3 sm:py-4 min-h-fit sm:min-h-[73px] flex items-center justify-center bg-white mx-auto text-center">
           <h2 className="font-bold text-xl sm:text-[32px] text-[#334155] font-montserrat leading-tight">
             {tShared('related_hospitals')}
           </h2>

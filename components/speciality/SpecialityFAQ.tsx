@@ -52,7 +52,7 @@ export default function SpecialityFAQ({
         {/* LEFT COLUMN */}
         <div className="flex flex-col items-center lg:items-start gap-5 w-full lg:w-[360px] xl:w-[427px] text-center lg:text-left">
           {/* FAQs Heading Badge */}
-          <header className="flex items-center justify-center border-2 border-[#334155] rounded-full px-8 py-3.5 w-fit mx-auto lg:mx-0 bg-white shadow-sm">
+          <header className="flex items-center justify-center border border-slate-300 lg:border-2 rounded-full px-8 py-3.5 w-fit mx-auto lg:mx-0 bg-white shadow-sm">
             <h2 className="text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize text-lg md:text-xl lg:text-[22px]">
               {faqTitle}
             </h2>
