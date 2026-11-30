@@ -85,7 +85,7 @@ export default function BeyondBoundaries() {
 
       {/* --- MOBILE VIEW ONLY --- */}
       <div
-        className="relative z-10 w-full max-w-[376px] h-[682px] px-[30px] py-[35px] flex md:hidden flex-col items-start overflow-hidden rounded-[40px]"
+        className="relative z-10 flex h-[682px] w-full max-w-[376px] flex-col items-center overflow-hidden rounded-[40px] px-6 py-[35px] md:hidden"
         style={{ background: 'linear-gradient(180deg, var(--color-brand-primary) 0%, var(--color-brand-primary-dark) 100%)' }}
       >
         {/* Background Lines for Mobile Card */}
@@ -94,16 +94,16 @@ export default function BeyondBoundaries() {
         </div>
 
         {/* Category Header */}
-        <p className="text-[17px] font-semibold text-white leading-[100%] font-montserrat mb-[16px] w-[153px] h-[42px] flex items-center whitespace-pre-line">
+        <p className="mb-4 flex h-[42px] w-full items-center justify-center whitespace-pre-line text-center font-montserrat text-[17px] font-semibold leading-[100%] text-white">
           {t('title').split(' ').join('\n')}
         </p>
         {/* Main Title */}
-        <h2 className="text-[23px] font-bold text-white leading-[100%] font-montserrat w-[313px] mb-[30px]">
+        <h2 className="mb-[30px] w-full text-center font-montserrat text-[21px] font-bold leading-[1.15] text-white">
           {t('heading')}
         </h2>
 
         {/* The Globe Asset */}
-        <div className="relative w-[343px] h-[311px] ml-[-15px] mb-[30px]">
+        <div className="relative mb-[30px] h-[290px] w-full max-w-[343px] shrink-0">
           <Image
             src="/images/sections/common/globe.svg"
             alt="World Medical Network Globe"
@@ -127,7 +127,7 @@ export default function BeyondBoundaries() {
         </div>
 
         {/* Know More and Contact Button Row */}
-        <div className="flex items-center gap-[24px] w-full mt-auto">
+        <div className="mt-auto flex w-full items-center justify-center gap-4">
           <button className="group flex items-center gap-1 text-white font-bold text-[16px]">
             {t('know_more')}
             <ChevronRight size={18} className="transition-transform group-hover:translate-x-1" />

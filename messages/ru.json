@@ -31,6 +31,7 @@
   "Specialities": {
     "title": "Наши направления",
     "search_placeholder": "Поиск направлений...",
+    "no_results": "Направления не найдены.",
     "view_all": "Все направления",
     "show_less": "Свернуть",
     "know_more": "Подробнее",
@@ -395,7 +396,7 @@
       "contact": {
         "title": "Связаться с нами",
         "content": "Если у вас есть какие-либо вопросы, опасения или запросы относительно настоящей Политики конфиденциальности или вашей личной информации, пожалуйста, свяжитесь с нами:",
-        "footer": "MedBridge Global Health\nТелефон: +91 8421224985\nВеб-сайт: https://medbridgeglobalhealth.com\n\nМы стремимся защищать вашу конфиденциальность и сохранять конфиденциальность вашей информации."
+        "footer": "MedBridge Global Health\nТелефон: +91 00000 00000\nВеб-сайт: https://medbridgeglobalhealth.com\n\nМы стремимся защищать вашу конфиденциальность и сохранять конфиденциальность вашей информации."
       }
     }
   },
@@ -458,7 +459,7 @@
       "contact": {
         "title": "Контактная информация",
         "content": "Если у вас есть вопросы об этих Условиях и положениях, пожалуйста, свяжитесь с нами:",
-        "footer": "MedBridge Global Health\nТелефон: +91 8421224985\nВеб-сайт: https://medbridgeglobalhealth.com"
+        "footer": "MedBridge Global Health\nТелефон: +91 00000 00000\nВеб-сайт: https://medbridgeglobalhealth.com"
       }
     }
   },
@@ -550,7 +551,7 @@
     "full_name_placeholder": "Ваше полное имя",
     "email_address": "Адрес электронной почты",
     "email_placeholder": "your@email.com",
-    "phone_placeholder": "+91 8421224985",
+    "phone_placeholder": "+91 00000 00000",
     "message": "Сообщение",
     "message_placeholder": "Расскажите о ваших медицинских потребностях...",
     "send_message": "Отправить сообщение",

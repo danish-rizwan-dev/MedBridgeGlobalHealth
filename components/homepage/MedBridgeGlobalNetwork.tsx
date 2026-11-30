@@ -106,10 +106,10 @@ export default function MedBridgeGlobalNetwork() {
     <section className="relative w-full bg-transparent flex flex-col items-center mt-12 lg:mt-16 mb-16 ">
 
       {/* HEADING */}
-      <header className="relative z-10 flex items-center justify-center border-2 border-[#334155] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto bg-white">
+      <header className="relative z-10 mx-auto mb-12 flex w-fit max-w-[calc(100%-32px)] items-center justify-center rounded-full border-2 border-[#334155] bg-white px-5 py-3 text-center lg:mb-16 lg:px-14 lg:py-5">
         <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
-            ? "text-2xl md:text-3xl lg:text-[42px]"
-            : "text-[20px] md:text-[28px] lg:text-[38px]"
+            ? "text-[18px] leading-tight sm:text-2xl md:text-3xl lg:text-[42px]"
+            : "text-[17px] leading-tight sm:text-[20px] md:text-[28px] lg:text-[38px]"
           }`}>
           {t('title')}
         </h2>

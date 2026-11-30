@@ -31,6 +31,7 @@
   "Specialities": {
     "title": "Біздің мамандықтар",
     "search_placeholder": "Мамандықтарды іздеу...",
+    "no_results": "Мамандықтар табылмады.",
     "view_all": "Барлық мамандықтарды көру",
     "show_less": "Аз көрсету",
     "know_more": "Толығырақ",
@@ -395,7 +396,7 @@
       "contact": {
         "title": "Бізбен байланысу",
         "content": "Егер сізде осы Құпиялылық саясатына немесе жеке ақпаратыңызға қатысты сұрақтарыңыз, алаңдаушылықтарыңыз немесе өтініштеріңіз болса, бізге хабарласыңыз:",
-        "footer": "MedBridge Global Health\nТелефон: +91 8421224985\nВеб-сайт: https://medbridgeglobalhealth.com\n\nБіз сіздің құпиялылығыңызды қорғауға және ақпаратыңыздың құпиялылығын сақтауға дайынбыз."
+        "footer": "MedBridge Global Health\nТелефон: +91 00000 00000\nВеб-сайт: https://medbridgeglobalhealth.com\n\nБіз сіздің құпиялылығыңызды қорғауға және ақпаратыңыздың құпиялылығын сақтауға дайынбыз."
       }
     }
   },
@@ -458,7 +459,7 @@
       "contact": {
         "title": "Байланыс ақпараты",
         "content": "Егер сізде осы Шарттар мен ережелер туралы сұрақтарыңыз болса, бізге хабарласыңыз:",
-        "footer": "MedBridge Global Health\nТелефон: +91 8421224985\nВеб-сайт: https://medbridgeglobalhealth.com"
+        "footer": "MedBridge Global Health\nТелефон: +91 00000 00000\nВеб-сайт: https://medbridgeglobalhealth.com"
       }
     }
   },
@@ -550,7 +551,7 @@
     "full_name_placeholder": "Толық аты-жөніңіз",
     "email_address": "Электрондық пошта",
     "email_placeholder": "your@email.com",
-    "phone_placeholder": "+91 8421224985",
+    "phone_placeholder": "+91 00000 00000",
     "message": "Хабарлама",
     "message_placeholder": "Медициналық қажеттіліктеріңіз туралы жазыңыз...",
     "send_message": "Хабарлама жіберу",

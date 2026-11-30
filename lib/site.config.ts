@@ -5,10 +5,10 @@ export const SITE_CONFIG = {
   url: SITE_URL,
   logo: "/images/medbridgeglobalhealth.png",
   contact: {
-    displayPhone: "+91 8421224985",
-    telephone: "+918421224985",
-    phoneHref: "tel:+918421224985",
-    whatsappHref: "https://wa.me/918421224985",
+    displayPhone: "+91 00000 00000",
+    telephone: "+910000000000",
+    phoneHref: "tel:+910000000000",
+    whatsappHref: "https://wa.me/910000000000",
     // The supplied email was invalid. Do not publish an address until confirmed.
     email: null as string | null,
   },

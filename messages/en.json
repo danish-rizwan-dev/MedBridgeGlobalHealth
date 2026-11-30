@@ -37,7 +37,7 @@
     "full_name_placeholder": "Your full name",
     "email_address": "Email Address",
     "email_placeholder": "your@email.com",
-    "phone_placeholder": "+91 8421224985",
+    "phone_placeholder": "+91 00000 00000",
     "message": "Message",
     "message_placeholder": "Tell us about your medical needs...",
     "send_message": "Send Message",
@@ -527,6 +527,7 @@
   "Specialities": {
     "title": "Our Specialities",
     "search_placeholder": "Search specialities...",
+    "no_results": "No specialities found.",
     "view_all": "View All Specialities",
     "show_less": "Show Less",
     "know_more": "Know More",
@@ -874,7 +875,7 @@
       "contact": {
         "title": "Contact Us",
         "content": "If you have any questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us:",
-        "footer": "MedBridge Global Health\nPhone: +91 8421224985\nWebsite: https://medbridgeglobalhealth.com\n\nWe are committed to protecting your privacy and maintaining the confidentiality of your information."
+        "footer": "MedBridge Global Health\nPhone: +91 00000 00000\nWebsite: https://medbridgeglobalhealth.com\n\nWe are committed to protecting your privacy and maintaining the confidentiality of your information."
       }
     }
   },
@@ -937,7 +938,7 @@
       "contact": {
         "title": "Contact Information",
         "content": "If you have any questions about these Terms & Conditions, please contact us at:",
-        "footer": "MedBridge Global Health\nPhone: +91 8421224985\nWebsite: https://medbridgeglobalhealth.com"
+        "footer": "MedBridge Global Health\nPhone: +91 00000 00000\nWebsite: https://medbridgeglobalhealth.com"
       }
     }
   },

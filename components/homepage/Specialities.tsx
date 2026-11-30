@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import { useTranslations, useLocale } from 'next-intl';
@@ -21,96 +21,54 @@ export default function Specialities() {
   ];
 
   const [search, setSearch] = useState("");
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  useEffect(() => {
-    if (search) return;
-    const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 4) % specialities.length);
-    }, 3000);
-    return () => clearInterval(interval);
-  }, [search, specialities.length]);
-
   const filtered = specialities.filter((s) =>
     s.title.toLowerCase().includes(search.toLowerCase())
   );
-
-  const showScrolling = !search;
+  const visibleSpecialities = search ? filtered : specialities.slice(0, 4);
 
   return (
     <section id="specialities" className="relative w-full overflow-hidden bg-[#FBFCFA]">
       <div className="relative z-10 flex flex-col items-center px-6 py-16 lg:py-24">
 
-        <header className="flex items-center justify-center border-2 border-[#334155] rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
+        <header className="mx-auto mb-8 flex w-fit items-center justify-center rounded-full border border-slate-300 px-7 py-3 lg:mb-16 lg:border-2 lg:px-14 lg:py-5">
           <h2 className={`text-[#334155] font-bold font-montserrat leading-none text-center tracking-[0px] capitalize ${locale === 'en'
-            ? "text-2xl md:text-3xl lg:text-[42px]"
-            : "text-[20px] md:text-[28px] lg:text-[38px]"
+            ? "text-xl leading-tight md:text-3xl lg:text-[42px]"
+            : "text-[18px] leading-tight md:text-[28px] lg:text-[38px]"
             }`}>
             {t('title')}
           </h2>
         </header>
 
         {/* --- MOBILE/IPAD VIEW --- */}
-        <div className="flex md:hidden flex-col items-center rounded-2xl border border-slate-200 bg-white p-6 gap-5 w-full max-w-[351px] shadow-[0_8px_28px_rgba(15,23,42,0.04)] transition-all duration-300 overflow-hidden">
-
-          {showScrolling ? (
-            <div className="w-full h-[328px] overflow-hidden relative">
-              <nav
-                className="w-full flex flex-col gap-[32px] transition-transform duration-700 ease-in-out"
-                style={{ transform: `translateY(-${currentIndex * 82}px)` }}
-                aria-label="Scrolling specialities list"
-              >
-                {[...specialities, ...specialities].map((item, index) => (
-                  <Link
-                    key={index}
-                    href={`/speciality/${item.slug}`}
-                    className="group flex items-center justify-between w-full h-[50px] border-b border-black/5 pb-2 shrink-0 transition-colors"
-                    title={`Learn more about ${item.title}`}
-                  >
-                    <div className="flex items-center gap-[20px]">
-                      <div className="relative w-[35px] h-[35px]">
-                        <Image src={item.icon} alt={item.title} fill className="object-contain" />
-                      </div>
-                      <span className="font-montserrat font-bold text-[#334155] text-lg">
-                        {item.title}
-                      </span>
-                    </div>
-                    <div className="bg-[#334155] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                        <path d="M9 18l6-6-6-6" />
-                      </svg>
-                    </div>
-                  </Link>
-                ))}
-              </nav>
-            </div>
-          ) : (
-            <nav className="w-full flex flex-col gap-[32px]" aria-label="Static specialities list">
-              {filtered.map((item, index) => (
+        <div className="flex w-full max-w-[351px] flex-col items-center gap-4 rounded-[24px] border border-slate-200/80 bg-white p-5 shadow-[0_12px_36px_rgba(15,23,42,0.06)] md:hidden">
+          <nav className="w-full" aria-label="Specialities list">
+            {visibleSpecialities.map((item, index) => (
                 <Link
                   key={index}
                   href={`/speciality/${item.slug}`}
-                  className="group flex items-center justify-between w-full h-[50px] border-b border-black/5 pb-2 transition-colors"
+                  className="group flex min-h-[58px] w-full items-center justify-between border-b border-slate-100 px-1 py-2 transition-colors last:border-b-0"
                 >
-                  <div className="flex items-center gap-[20px]">
-                    <div className="relative w-[35px] h-[35px]">
+                  <div className="flex min-w-0 items-center gap-3">
+                    <div className="relative h-8 w-8 shrink-0">
                       <Image src={item.icon} alt={item.title} fill className="object-contain" />
                     </div>
-                    <span className="font-montserrat font-bold text-[#334155] text-lg">
+                    <span className="truncate font-montserrat text-[15px] font-semibold text-slate-700 transition-colors group-hover:text-[var(--color-brand-primary)]">
                       {item.title}
                     </span>
                   </div>
-                  <div className="bg-[#334155] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                  <div className="ml-3 rounded-full bg-slate-100 p-1 transition-colors group-hover:bg-[var(--color-brand-primary)]">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" className="text-slate-600 group-hover:text-white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M9 18l6-6-6-6" />
                     </svg>
                   </div>
                 </Link>
-              ))}
-            </nav>
-          )}
+            ))}
+            {search && visibleSpecialities.length === 0 && (
+              <p className="py-5 text-center font-montserrat text-sm text-slate-500">{t('no_results')}</p>
+            )}
+          </nav>
 
-          <div className="relative w-full h-[49px] mt-4">
+          <div className="relative mt-1 h-11 w-full">
             <label htmlFor="speciality-search" className="sr-only">Search Specialities</label>
             <input
               id="speciality-search"
@@ -118,7 +76,7 @@ export default function Specialities() {
               placeholder={t('search_placeholder')}
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="w-full h-full rounded-full border border-[var(--color-brand-primary)] px-12 focus:outline-none text-sm font-montserrat placeholder:text-gray-400"
+              className="h-full w-full rounded-xl border border-slate-200 bg-slate-50/70 px-11 font-montserrat text-sm outline-none transition focus:border-[var(--color-brand-primary)] focus:bg-white focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 placeholder:text-slate-400"
             />
             <svg className="absolute left-4 top-1/2 -translate-y-1/2 text-[var(--color-brand-primary)]" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
@@ -128,10 +86,10 @@ export default function Specialities() {
           {!search && (
             <Link
               href="/speciality"
-              className="flex items-center w-full h-[49px] bg-[var(--color-brand-accent)] rounded-full text-white font-bold pl-[40px] pr-[30px] active:scale-95 transition-all hover:bg-teal-700 whitespace-nowrap"
+              className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--color-brand-accent)] px-5 font-montserrat text-sm font-bold text-white transition hover:bg-teal-700 active:scale-[0.99]"
             >
-              <span className="mr-3">{t('view_all')}</span>
-              <span className="text-xl">›</span>
+              <span>{t('view_all')}</span>
+              <span aria-hidden="true" className="text-lg leading-none">›</span>
             </Link>
           )}
         </div>

@@ -37,7 +37,7 @@
     "full_name_placeholder": "To'liq ismingiz",
     "email_address": "Elektron pochta manzili",
     "email_placeholder": "your@email.com",
-    "phone_placeholder": "+91 8421224985",
+    "phone_placeholder": "+91 00000 00000",
     "message": "Xabar",
     "message_placeholder": "Tibbiy ehtiyojlaringiz haqida yozing...",
     "send_message": "Xabar yuborish",
@@ -902,6 +902,7 @@
   "Specialities": {
     "title": "Bizning mutaxassisliklarimiz",
     "search_placeholder": "Mutaxassisliklarni qidirish...",
+    "no_results": "Mutaxassisliklar topilmadi.",
     "view_all": "Barcha mutaxassisliklarni ko'rish",
     "show_less": "Kamroq ko'rsatish",
     "know_more": "Batafsil",
@@ -1266,7 +1267,7 @@
       "contact": {
         "title": "Biz bilan bog'lanish",
         "content": "Agar sizda ushbu Maxfiylik siyosati yoki shaxsiy ma'lumotlaringiz bo'yicha savollaringiz, xavotirlaringiz yoki so'rovlaringiz bo'lsa, iltimos biz bilan bog'laning:",
-        "footer": "MedBridge Global Health\nTelefon: +91 8421224985\nVeb-sayt: https://medbridgeglobalhealth.com\n\nBiz sizning maxfiyligingizni himoya qilishga va ma'lumotlaringiz maxfiyligini saqlashga sodiqmiz."
+        "footer": "MedBridge Global Health\nTelefon: +91 00000 00000\nVeb-sayt: https://medbridgeglobalhealth.com\n\nBiz sizning maxfiyligingizni himoya qilishga va ma'lumotlaringiz maxfiyligini saqlashga sodiqmiz."
       }
     }
   },
@@ -1329,7 +1330,7 @@
       "contact": {
         "title": "Bog'lanish ma'lumotlari",
         "content": "Agar sizda ushbu Foydalanish shartlari bo'yicha savollaringiz bo'lsa, iltimos biz bilan bog'laning:",
-        "footer": "MedBridge Global Health\nTelefon: +91 8421224985\nVeb-sayt: https://medbridgeglobalhealth.com"
+        "footer": "MedBridge Global Health\nTelefon: +91 00000 00000\nVeb-sayt: https://medbridgeglobalhealth.com"
       }
     }
   },
