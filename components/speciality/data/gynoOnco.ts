@@ -11,7 +11,7 @@ export const gynoOncoData: SpecialityData = {
       "role": "Director - Gynecology Oncology",
       "hospital": "Fortis Memorial Research Institute, Gurugram",
       "initials": "RJ",
-      "gradient": "from-pink-500 to-rose-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/336-Dr.-Jyoti-Wadhwa.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const gynoOncoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/609-Dr.-(Prof)-Shefali-Agrawal.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const gynoOncoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/587-Dr.-Harit-Chaturvedi.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const gynoOncoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/111-Dr.-Geeta-Chadha.jpg"
     }
   ],
@@ -368,7 +368,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Директор - гинекология онкология",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "RJ",
-          gradient: "from-pink-500 to-rose-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/336-Dr.-Jyoti-Wadhwa.jpg",
         },
         {
@@ -377,7 +377,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/609-Dr.-(Prof)-Shefali-Agrawal.jpg",
         },
         {
@@ -386,7 +386,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/587-Dr.-Harit-Chaturvedi.jpg",
         },
         {
@@ -395,7 +395,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/111-Dr.-Geeta-Chadha.jpg",
         }
       ],
@@ -565,7 +565,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Direktor - Ginekologiya Onkologiyasi",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "RJ",
-          gradient: "from-pink-500 to-rose-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/336-Dr.-Jyoti-Wadhwa.jpg",
         },
         {
@@ -574,7 +574,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/609-Dr.-(Prof)-Shefali-Agrawal.jpg",
         },
         {
@@ -583,7 +583,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/587-Dr.-Harit-Chaturvedi.jpg",
         },
         {
@@ -592,7 +592,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/111-Dr.-Geeta-Chadha.jpg",
         }
       ],
@@ -762,7 +762,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Директор – гинекология онкологиясы",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "RJ",
-          gradient: "from-pink-500 to-rose-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/336-Dr.-Jyoti-Wadhwa.jpg",
         },
         {
@@ -771,7 +771,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/609-Dr.-(Prof)-Shefali-Agrawal.jpg",
         },
         {
@@ -780,7 +780,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/587-Dr.-Harit-Chaturvedi.jpg",
         },
         {
@@ -789,7 +789,7 @@ export const gynoOncoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/111-Dr.-Geeta-Chadha.jpg",
         }
       ],

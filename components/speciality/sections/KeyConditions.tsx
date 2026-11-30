@@ -47,7 +47,7 @@ export default function KeyConditions({
     <section className="py-12 md:py-20 bg-white font-montserrat overflow-hidden">
       <div className="max-w-[1320px] mx-auto px-4 sm:px-6 text-center">
         
-        <h2 className="text-[#EE4423] font-bold text-[28px] sm:text-[36px] lg:text-[47px] leading-tight mb-3 text-center">
+        <h2 className="text-[var(--color-brand-primary)] font-bold text-[28px] sm:text-[36px] lg:text-[47px] leading-tight mb-3 text-center">
           {specLang.conditions_title || tShared('key_conditions')}
         </h2>
         
@@ -66,7 +66,7 @@ export default function KeyConditions({
                 <div className="w-full max-w-[315px] min-h-[310px] bg-white rounded-[40px] p-8 flex flex-col items-start text-left relative shadow-[0px_15px_35px_0px_rgba(67,41,57,0.08)] border border-gray-100">
                   
                   {/* Gradient Border Overlay */}
-                  <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "2px", background: "linear-gradient(135deg, rgba(255,173,157,0.4) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.4) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
+                  <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "2px", background: "linear-gradient(135deg, rgba(34,186,200,0.4) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.4) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
                   
                   <div className="w-[50px] h-[50px] flex items-center justify-center mb-5">
                     <Image 
@@ -97,7 +97,7 @@ export default function KeyConditions({
                 className="w-[315px] h-[310px] bg-white/30 backdrop-blur-md rounded-[40px] p-[40px] flex flex-col items-start text-left relative group shadow-[10px_24px_50px_0px_rgba(67,41,57,0.1)] transition-all duration-300 hover:shadow-2xl hover:-translate-y-1"
               >
                 {/* Gradient Border */}
-                <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "3px", background: "linear-gradient(135deg, rgba(255,173,157,0.4) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.4) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
+                <div className="absolute inset-0 rounded-[40px] pointer-events-none" style={{ padding: "3px", background: "linear-gradient(135deg, rgba(34,186,200,0.4) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.4) 100%)", WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)", WebkitMaskComposite: "xor", maskComposite: "exclude" }} />
                 
                 <div className="w-[60px] h-[60px] flex items-center justify-center mb-6">
                   <Image 

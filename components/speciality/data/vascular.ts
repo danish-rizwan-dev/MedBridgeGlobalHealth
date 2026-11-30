@@ -11,7 +11,7 @@ export const vascularData: SpecialityData = {
       "role": "Chairman - Peripheral Vascular & Endovascular Sciences",
       "hospital": "Medanta - The Medicity, Gurugram",
       "initials": "RP",
-      "gradient": "from-red-500 to-rose-700",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/758-Dr.-Rakesh-Mahajan.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const vascularData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/359-Dr.-Mukesh-Goel.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const vascularData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/532-Dr.-Pradeep-Chowbey.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const vascularData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/979-Dr.-Manish-Baijal.jpg"
     }
   ],

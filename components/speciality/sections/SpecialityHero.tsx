@@ -90,7 +90,7 @@ export default function SpecialityHero({
         <div className="hidden sm:block mt-2">
           <button 
             onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-            className="w-fit min-h-[48px] px-8 py-2.5 bg-[#EE4423] text-white font-bold text-[17px] rounded-[50px] flex items-center justify-center gap-2 active:scale-95 transition-all shadow-md leading-tight hover:bg-[#d63a1b] cursor-pointer"
+            className="w-fit min-h-[48px] px-8 py-2.5 bg-[var(--color-brand-primary)] text-white font-bold text-[17px] rounded-[50px] flex items-center justify-center gap-2 active:scale-95 transition-all shadow-md leading-tight hover:bg-[var(--color-brand-primary-dark)] cursor-pointer"
             aria-label={`${tShared('enquire_now')} for ${badgeText}`}
           >
             <Phone className="text-white shrink-0" size={16} strokeWidth={3} />
@@ -126,10 +126,10 @@ export default function SpecialityHero({
                 height={36}
                 className="mb-1 sm:mb-2"
               />
-              <h2 className="text-[#EE4423] font-bold text-[14px] sm:text-[20px] leading-tight">{tShared('top_hospitals')}</h2>
+              <h2 className="text-[var(--color-brand-primary)] font-bold text-[14px] sm:text-[20px] leading-tight">{tShared('top_hospitals')}</h2>
               <p className="text-[#58595B] text-[11px] sm:text-[14px] font-medium mt-0.5 line-clamp-2">{tShared('for_treatment', { badge: badgeText })}</p>
             </div>
-            <Link href={`/hospitals`} className="bg-[#EE4423] text-white font-bold text-[11px] sm:text-[14px] px-3 py-2 rounded-full flex items-center justify-center gap-1 w-full active:scale-95 transition-all hover:bg-[#d63a1b] mt-1.5">
+            <Link href={`/hospitals`} className="bg-[var(--color-brand-primary)] text-white font-bold text-[11px] sm:text-[14px] px-3 py-2 rounded-full flex items-center justify-center gap-1 w-full active:scale-95 transition-all hover:bg-[var(--color-brand-primary-dark)] mt-1.5">
               <span className="truncate">{tShared('explore_hospitals')}</span> <ChevronRight size={12} strokeWidth={3} className="shrink-0" />
             </Link>
           </div>
@@ -140,21 +140,21 @@ export default function SpecialityHero({
           {/* Card 3: Get Free Quote */}
           <div className="bg-[#F5F5F5] w-full min-h-[170px] sm:h-[256px] rounded-[20px] sm:rounded-[25.26px] p-3 sm:p-[34px_19px_33px_19px] flex flex-col justify-between shadow-sm">
             <div>
-              <h2 className="text-[#EE4423] font-bold text-[14px] sm:text-[22px] mb-1 text-left">{tShared('get_free_quote')}</h2>
+              <h2 className="text-[var(--color-brand-primary)] font-bold text-[14px] sm:text-[22px] mb-1 text-left">{tShared('get_free_quote')}</h2>
               <p className="text-[#58595B] text-[11px] sm:text-[14px] font-medium leading-tight text-left line-clamp-3 sm:line-clamp-none">
                 {tShared('quote_desc')}
               </p>
             </div>
             <button
               onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-              className="bg-[#EE4423] text-white font-bold text-[11px] sm:text-[14px] px-3 py-2 rounded-full flex items-center justify-center gap-1 w-full active:scale-95 transition-all hover:bg-[#d63a1b] mt-1.5 cursor-pointer"
+              className="bg-[var(--color-brand-primary)] text-white font-bold text-[11px] sm:text-[14px] px-3 py-2 rounded-full flex items-center justify-center gap-1 w-full active:scale-95 transition-all hover:bg-[var(--color-brand-primary-dark)] mt-1.5 cursor-pointer"
             >
               <span className="truncate">{tShared('quote_request')}</span> <ChevronRight size={12} strokeWidth={3} className="shrink-0" />
             </button>
           </div>
 
           {/* Card 4: Top Doctors */}
-          <div className="bg-[#EE4423] w-full min-h-[170px] sm:h-[256px] rounded-[20px] sm:rounded-[25.26px] p-3 sm:p-[24px_19px_33px_19px] flex flex-col justify-between text-white shadow-md">
+          <div className="bg-[var(--color-brand-primary)] w-full min-h-[170px] sm:h-[256px] rounded-[20px] sm:rounded-[25.26px] p-3 sm:p-[24px_19px_33px_19px] flex flex-col justify-between text-white shadow-md">
             <div className="flex flex-col items-center text-center">
               <Image 
                 src="/images/specialities/cardiological-assistance/doctorHeroSection.svg"
@@ -168,7 +168,7 @@ export default function SpecialityHero({
             </div>
             <Link
               href={`/doctors?department=${encodeURIComponent(departmentFilter)}`}
-              className="bg-white text-[#EE4423] font-bold text-[11px] sm:text-[14px] px-3 py-2 rounded-full flex items-center justify-center gap-1 w-full active:scale-95 transition-all hover:bg-white/90 mt-1.5"
+              className="bg-white text-[var(--color-brand-primary)] font-bold text-[11px] sm:text-[14px] px-3 py-2 rounded-full flex items-center justify-center gap-1 w-full active:scale-95 transition-all hover:bg-white/90 mt-1.5"
             >
               <span className="truncate">{tShared('find_doctors')}</span> <ChevronRight size={12} strokeWidth={3} className="shrink-0" />
             </Link>
@@ -180,7 +180,7 @@ export default function SpecialityHero({
       <div className="w-full sm:hidden order-3 mt-4">
         <button 
           onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-          className="w-full min-h-[48px] px-8 py-3 bg-[#EE4423] text-white font-bold text-[16px] rounded-[50px] flex items-center justify-center gap-2 active:scale-95 transition-all shadow-md text-center leading-tight hover:bg-[#d63a1b] cursor-pointer"
+          className="w-full min-h-[48px] px-8 py-3 bg-[var(--color-brand-primary)] text-white font-bold text-[16px] rounded-[50px] flex items-center justify-center gap-2 active:scale-95 transition-all shadow-md text-center leading-tight hover:bg-[var(--color-brand-primary-dark)] cursor-pointer"
           aria-label={`${tShared('enquire_now')} for ${badgeText}`}
         >
           <Phone className="text-white shrink-0" size={18} strokeWidth={2.5} />

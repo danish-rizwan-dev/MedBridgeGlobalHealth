@@ -71,7 +71,7 @@ export default function BeyondBoundaries() {
       ref={sectionRef}
       id="beyond-boundaries"
       // RESPONSIVE FIX: Switched background activation and min-height to md: to fully cover tablet screens
-      className="relative w-full bg-white md:bg-[#EE4423] overflow-hidden flex flex-col items-center justify-center py-12 md:py-16 lg:py-0 lg:min-h-[682px]"
+      className="relative w-full bg-white md:bg-[var(--color-brand-primary)] overflow-hidden flex flex-col items-center justify-center py-12 md:py-16 lg:py-0 lg:min-h-[682px]"
     >
       {/* 1. Background Image Layer (Active on Tablet & Desktop) */}
       <div className="absolute inset-0 z-0 pointer-events-none hidden md:block" aria-hidden="true">
@@ -86,11 +86,11 @@ export default function BeyondBoundaries() {
       {/* --- MOBILE VIEW ONLY --- */}
       <div
         className="relative z-10 w-full max-w-[376px] h-[682px] px-[30px] py-[35px] flex md:hidden flex-col items-start overflow-hidden rounded-[40px]"
-        style={{ background: 'linear-gradient(180deg, #EE4423 0%, #D63A1B 100%)' }}
+        style={{ background: 'linear-gradient(180deg, var(--color-brand-primary) 0%, var(--color-brand-primary-dark) 100%)' }}
       >
         {/* Background Lines for Mobile Card */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-100">
-          <Image src="/images/sections/common/beyond-boundaries-lines.png" alt="" fill className="object-cover" />
+          <Image src="/images/sections/common/beyond-boundaries-lines.jpg" alt="" fill className="object-cover" />
         </div>
 
         {/* Category Header */}

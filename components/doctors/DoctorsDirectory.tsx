@@ -125,7 +125,7 @@ export default function DoctorsDirectory({ doctors }: Props) {
   const hasFilters = query || department || hospital || location;
 
   return (
-    <section className="relative w-full overflow-visible bg-gradient-to-tr from-[#FAFAFA] via-[#FCF9F7] to-[#FFF5F2]">
+    <section className="relative w-full overflow-visible bg-gradient-to-tr from-[#FAFAFA] via-[var(--color-brand-page)] to-[var(--color-brand-surface)]">
       <div className="absolute inset-0 pointer-events-none opacity-70" aria-hidden="true">
         <Image src="/images/sections/process-flow/background-strokes.png" alt="" fill className="object-cover object-top" priority />
       </div>
@@ -133,7 +133,7 @@ export default function DoctorsDirectory({ doctors }: Props) {
       <div className="relative z-10 mx-auto flex w-full max-w-[1320px] flex-col gap-10 px-5 py-14 md:px-8 lg:py-20">
         <header className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
-            <p className="mb-4 w-fit rounded-full border border-[#EE4423]/20 bg-white px-4 py-2 text-[13px] font-bold uppercase tracking-[0px] text-[#EE4423] shadow-sm">
+            <p className="mb-4 w-fit rounded-full border border-[var(--color-brand-primary)]/20 bg-white px-4 py-2 text-[13px] font-bold uppercase tracking-[0px] text-[var(--color-brand-primary)] shadow-sm">
               {t("eyebrow")}
             </p>
             <h1 className="text-[34px] font-bold leading-tight text-[#414042] md:text-[48px] lg:text-[56px]">
@@ -151,11 +151,11 @@ export default function DoctorsDirectory({ doctors }: Props) {
           <aside className="sticky top-[92px] z-20 rounded-[28px] border border-white bg-white/90 p-5 shadow-[10px_24px_50px_rgba(67,41,57,0.08)] backdrop-blur lg:p-6">
             <div className="mb-6 flex items-center justify-between">
               <div className="flex items-center gap-3 text-[#414042]">
-                <Filter className="h-5 w-5 text-[#EE4423]" />
+                <Filter className="h-5 w-5 text-[var(--color-brand-primary)]" />
                 <h2 className="text-[20px] font-bold">{t("filters")}</h2>
               </div>
               {hasFilters ? (
-                <button onClick={clearFilters} className="flex items-center gap-1 text-[13px] font-bold text-[#EE4423]">
+                <button onClick={clearFilters} className="flex items-center gap-1 text-[13px] font-bold text-[var(--color-brand-primary)]">
                   <X className="h-4 w-4" />
                   {t("clear")}
                 </button>
@@ -165,12 +165,12 @@ export default function DoctorsDirectory({ doctors }: Props) {
             <label className="mb-5 block">
               <span className="mb-2 block text-[13px] font-bold text-[#58595B]">{t("search_label")}</span>
               <span className="relative block">
-                <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[#EE4423]" />
+                <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--color-brand-primary)]" />
                 <input
                   value={query}
                   onChange={(event) => updateQuery(event.target.value)}
                   placeholder={t("search_placeholder")}
-                  className="h-12 w-full rounded-full border border-[#E9DAD4] bg-white pl-11 pr-4 text-[14px] font-semibold text-[#414042] outline-none transition focus:border-[#EE4423]"
+                  className="h-12 w-full rounded-full border border-[var(--color-brand-border)] bg-white pl-11 pr-4 text-[14px] font-semibold text-[#414042] outline-none transition focus:border-[var(--color-brand-primary)]"
                 />
               </span>
             </label>
@@ -225,7 +225,7 @@ function FilterSelect({
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-12 w-full rounded-full border border-[#E9DAD4] bg-white px-4 text-[14px] font-semibold text-[#414042] outline-none transition focus:border-[#EE4423]"
+        className="h-12 w-full rounded-full border border-[var(--color-brand-border)] bg-white px-4 text-[14px] font-semibold text-[#414042] outline-none transition focus:border-[var(--color-brand-primary)]"
       >
         <option value="">{placeholder}</option>
         {options.map((option) => (
@@ -265,7 +265,7 @@ function Pagination({
           type="button"
           onClick={() => onPageChange(Math.max(1, currentPage - 1))}
           disabled={currentPage === 1}
-          className="inline-flex h-11 items-center gap-2 rounded-full px-3 text-[#777777] transition hover:text-[#EE4423] disabled:cursor-not-allowed disabled:opacity-45"
+          className="inline-flex h-11 items-center gap-2 rounded-full px-3 text-[#777777] transition hover:text-[var(--color-brand-primary)] disabled:cursor-not-allowed disabled:opacity-45"
         >
           <ChevronLeft className="h-5 w-5" />
           {t("previous")}
@@ -285,7 +285,7 @@ function Pagination({
                 className={`h-11 min-w-11 rounded-lg px-4 transition ${
                   page === currentPage
                     ? "border border-[#E7E7E7] bg-white text-[#111827] shadow-sm"
-                    : "text-[#111827] hover:bg-[#FFF5F2] hover:text-[#EE4423]"
+                    : "text-[#111827] hover:bg-[var(--color-brand-surface)] hover:text-[var(--color-brand-primary)]"
                 }`}
               >
                 {page}
@@ -298,7 +298,7 @@ function Pagination({
           type="button"
           onClick={() => onPageChange(Math.min(totalPages, currentPage + 1))}
           disabled={currentPage === totalPages}
-          className="inline-flex h-11 items-center gap-2 rounded-full px-3 text-[#111827] transition hover:text-[#EE4423] disabled:cursor-not-allowed disabled:opacity-45"
+          className="inline-flex h-11 items-center gap-2 rounded-full px-3 text-[#111827] transition hover:text-[var(--color-brand-primary)] disabled:cursor-not-allowed disabled:opacity-45"
         >
           {t("next")}
           <ChevronRight className="h-5 w-5" />
@@ -349,11 +349,11 @@ function DoctorCard({ doctor }: { doctor: Doctor }) {
       <div className="flex min-w-0 flex-col">
         <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
           <div>
-            <p className="mb-2 w-fit rounded-full bg-[#EE4423]/10 px-3 py-1 text-[12px] font-bold text-[#EE4423]">
+            <p className="mb-2 w-fit rounded-full bg-[var(--color-brand-primary)]/10 px-3 py-1 text-[12px] font-bold text-[var(--color-brand-primary)]">
               {doctorDepartment}
             </p>
             <h2 className="text-[24px] font-bold leading-tight text-[#414042] md:text-[28px]">{doctorName}</h2>
-            <p className="mt-1 text-[15px] font-bold text-[#EE4423]">{doctorTitle}</p>
+            <p className="mt-1 text-[15px] font-bold text-[var(--color-brand-primary)]">{doctorTitle}</p>
           </div>
         </div>
 
@@ -370,14 +370,14 @@ function DoctorCard({ doctor }: { doctor: Doctor }) {
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-end">
           <Link
             href={`/doctors/${doctor.slug}`}
-            className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[#EE4423] px-6 text-[15px] font-bold text-[#EE4423] transition hover:bg-[#EE4423] hover:text-white"
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[var(--color-brand-primary)] px-6 text-[15px] font-bold text-[var(--color-brand-primary)] transition hover:bg-[var(--color-brand-primary)] hover:text-white"
           >
             <Stethoscope className="h-4 w-4" />
             {t("view_profile")}
           </Link>
           <button
             onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-            className="h-12 rounded-full bg-[#EE4423] px-7 text-[15px] font-bold text-white shadow-[0px_10px_25px_rgba(238,68,35,0.25)] transition hover:bg-[#d63a1b]"
+            className="h-12 rounded-full bg-[var(--color-brand-primary)] px-7 text-[15px] font-bold text-white shadow-[0px_10px_25px_rgba(2,132,199,0.25)] transition hover:bg-[var(--color-brand-primary-dark)]"
           >
             {t("contact_now")}
           </button>
@@ -389,8 +389,8 @@ function DoctorCard({ doctor }: { doctor: Doctor }) {
 
 function Info({ icon, text }: { icon: ReactNode; text: string }) {
   return (
-    <div className="flex min-w-0 items-center gap-2 rounded-full bg-[#FFF5F2] px-4 py-3">
-      <span className="shrink-0 text-[#EE4423]">{icon}</span>
+    <div className="flex min-w-0 items-center gap-2 rounded-full bg-[var(--color-brand-surface)] px-4 py-3">
+      <span className="shrink-0 text-[var(--color-brand-primary)]">{icon}</span>
       <span className="truncate">{text}</span>
     </div>
   );

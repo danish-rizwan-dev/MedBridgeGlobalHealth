@@ -42,7 +42,7 @@ export default function IntroSection({
   
   return (
     <section className="w-full max-w-[1442px] mx-auto px-4 py-6 md:py-12">
-      <div className="bg-[#EE4423] rounded-[40px] sm:rounded-[60px] lg:rounded-[80px] w-full min-h-fit lg:min-h-[976px] p-6 sm:p-12 lg:p-24 flex flex-col items-center justify-center relative overflow-hidden">
+      <div className="bg-[var(--color-brand-primary)] rounded-[40px] sm:rounded-[60px] lg:rounded-[80px] w-full min-h-fit lg:min-h-[976px] p-6 sm:p-12 lg:p-24 flex flex-col items-center justify-center relative overflow-hidden">
         
         {/* Pill Heading "Introduction" - Made fluid instead of fixed height */}
         <div className="border-2 border-white rounded-full flex items-center justify-center px-6 sm:px-10 py-3 sm:py-4 mb-8 lg:mb-12 max-w-full text-center">

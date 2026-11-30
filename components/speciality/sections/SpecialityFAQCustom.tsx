@@ -72,7 +72,7 @@ export default function SpecialityFAQCustom({ faqItems }: SpecialityFAQCustomPro
                     style={{
                       padding: "3px",
                       background:
-                        "linear-gradient(135deg, rgba(255,173,157,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
+                        "linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
                       WebkitMask:
                         "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                       WebkitMaskComposite: "xor",
@@ -129,7 +129,7 @@ export default function SpecialityFAQCustom({ faqItems }: SpecialityFAQCustomPro
                     style={{
                       padding: "3px",
                       background:
-                        "linear-gradient(135deg, rgba(255,173,157,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
+                        "linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
                       WebkitMask:
                         "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                       WebkitMaskComposite: "xor",

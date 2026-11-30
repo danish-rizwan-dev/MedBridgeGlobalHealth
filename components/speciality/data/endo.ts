@@ -11,7 +11,7 @@ export const endoData: SpecialityData = {
       "role": "Chairman & Head - Endocrinology & Diabetes",
       "hospital": "Max Super Speciality Hospital, Saket, New Delhi",
       "initials": "AM",
-      "gradient": "from-amber-500 to-orange-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/145-Dr.-Sandeep-Guleria.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const endoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/938-Dr.-Kailash-Nath-Singh.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const endoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/461-Dr.-Gagan-Deep-Chhabra.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const endoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/261-Dr.-Akhil-Mishra.jpg"
     }
   ],
@@ -368,7 +368,7 @@ export const endoData: SpecialityData = {
           role: "Председатель и руководитель отдела эндокринологии и диабета",
           hospital: "Max Super Speciality Hospital, Saket, New Delhi",
           initials: "AM",
-          gradient: "from-amber-500 to-orange-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/145-Dr.-Sandeep-Guleria.jpg",
         },
         {
@@ -377,7 +377,7 @@ export const endoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/938-Dr.-Kailash-Nath-Singh.jpg",
         },
         {
@@ -386,7 +386,7 @@ export const endoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/461-Dr.-Gagan-Deep-Chhabra.jpg",
         },
         {
@@ -395,7 +395,7 @@ export const endoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/261-Dr.-Akhil-Mishra.jpg",
         }
       ],
@@ -565,7 +565,7 @@ export const endoData: SpecialityData = {
           role: "Rais va rahbari - Endokrinologiya va diabet",
           hospital: "Max Super Speciality Hospital, Saket, New Delhi",
           initials: "AM",
-          gradient: "from-amber-500 to-orange-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/145-Dr.-Sandeep-Guleria.jpg",
         },
         {
@@ -574,7 +574,7 @@ export const endoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/938-Dr.-Kailash-Nath-Singh.jpg",
         },
         {
@@ -583,7 +583,7 @@ export const endoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/461-Dr.-Gagan-Deep-Chhabra.jpg",
         },
         {
@@ -592,7 +592,7 @@ export const endoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/261-Dr.-Akhil-Mishra.jpg",
         }
       ],
@@ -762,7 +762,7 @@ export const endoData: SpecialityData = {
           role: "Төраға және басшы – эндокринология және қант диабеті",
           hospital: "Max Super Speciality Hospital, Saket, New Delhi",
           initials: "AM",
-          gradient: "from-amber-500 to-orange-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/145-Dr.-Sandeep-Guleria.jpg",
         },
         {
@@ -771,7 +771,7 @@ export const endoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/938-Dr.-Kailash-Nath-Singh.jpg",
         },
         {
@@ -780,7 +780,7 @@ export const endoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/461-Dr.-Gagan-Deep-Chhabra.jpg",
         },
         {
@@ -789,7 +789,7 @@ export const endoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/261-Dr.-Akhil-Mishra.jpg",
         }
       ],

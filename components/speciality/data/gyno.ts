@@ -11,7 +11,7 @@ export const gynoData: SpecialityData = {
       "role": "Chairperson - Gynecology & Robotics",
       "hospital": "Medanta - The Medicity, Gurugram",
       "initials": "SG",
-      "gradient": "from-fuchsia-500 to-pink-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/111-Dr.-Geeta-Chadha.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const gynoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/210-Dr.-Kaberi-Banerjee.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const gynoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/495-Dr.-Malvika-Sabharwal.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const gynoData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/357-Dr.-Sheetal-Agarwal.jpg"
     }
   ],
@@ -368,7 +368,7 @@ export const gynoData: SpecialityData = {
           role: "Председатель - Гинекология и робототехника",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "SG",
-          gradient: "from-fuchsia-500 to-pink-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/111-Dr.-Geeta-Chadha.jpg",
         },
         {
@@ -377,7 +377,7 @@ export const gynoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/210-Dr.-Kaberi-Banerjee.jpg",
         },
         {
@@ -386,7 +386,7 @@ export const gynoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/495-Dr.-Malvika-Sabharwal.jpg",
         },
         {
@@ -395,7 +395,7 @@ export const gynoData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/357-Dr.-Sheetal-Agarwal.jpg",
         }
       ],
@@ -565,7 +565,7 @@ export const gynoData: SpecialityData = {
           role: "Rais - Ginekologiya va robototexnika",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "SG",
-          gradient: "from-fuchsia-500 to-pink-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/111-Dr.-Geeta-Chadha.jpg",
         },
         {
@@ -574,7 +574,7 @@ export const gynoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/210-Dr.-Kaberi-Banerjee.jpg",
         },
         {
@@ -583,7 +583,7 @@ export const gynoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/495-Dr.-Malvika-Sabharwal.jpg",
         },
         {
@@ -592,7 +592,7 @@ export const gynoData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/357-Dr.-Sheetal-Agarwal.jpg",
         }
       ],
@@ -762,7 +762,7 @@ export const gynoData: SpecialityData = {
           role: "Төраға – Гинекология және робототехника",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "SG",
-          gradient: "from-fuchsia-500 to-pink-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/111-Dr.-Geeta-Chadha.jpg",
         },
         {
@@ -771,7 +771,7 @@ export const gynoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/210-Dr.-Kaberi-Banerjee.jpg",
         },
         {
@@ -780,7 +780,7 @@ export const gynoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/495-Dr.-Malvika-Sabharwal.jpg",
         },
         {
@@ -789,7 +789,7 @@ export const gynoData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/357-Dr.-Sheetal-Agarwal.jpg",
         }
       ],

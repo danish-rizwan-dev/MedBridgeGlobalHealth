@@ -10,7 +10,7 @@ export const cardioData: SpecialityData = {
       role: "Chairman & Chief Cardiac Surgeon",
       hospital: "Medanta - The Medicity, Gurugram",
       initials: "PA",
-      gradient: "from-rose-500 to-red-600",
+      gradient: "from-sky-600 to-cyan-700",
       image: "/images/doctors/228-Dr.-Praveer-Agarwal.jpg",
     },
     {
@@ -19,7 +19,7 @@ export const cardioData: SpecialityData = {
       role: "Chairman - Fortis Escorts Heart Institute",
       hospital: "Fortis Escorts, New Delhi",
       initials: "SB",
-      gradient: "from-red-600 to-amber-600",
+      gradient: "from-sky-600 to-cyan-700",
       image: "/images/doctors/565-Dr.-Suman-Bhandari.jpg",
     },
     {
@@ -28,7 +28,7 @@ export const cardioData: SpecialityData = {
       role: "Senior Director - Interventional Cardiology",
       hospital: "Max Super Speciality Hospital, New Delhi",
       initials: "VK",
-      gradient: "from-red-600 to-orange-500",
+      gradient: "from-sky-600 to-cyan-700",
       image: "/images/doctors/600-Dr.-Vijay-Kumar.jpg",
     },
     {
@@ -37,7 +37,7 @@ export const cardioData: SpecialityData = {
       role: "Chairman - Metro Group of Hospitals",
       hospital: "Metro Hospital, Noida",
       initials: "VS",
-      gradient: "from-rose-600 to-red-700",
+      gradient: "from-sky-600 to-cyan-700",
       image: "/images/doctors/870-Dr.-Vivudh-Pratap-Singh.jpg",
     }
   ],
@@ -325,7 +325,7 @@ export const cardioData: SpecialityData = {
           role: "Председатель и главный кардиохирург",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "NT",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/228-Dr.-Praveer-Agarwal.jpg",
         },
         {
@@ -334,7 +334,7 @@ export const cardioData: SpecialityData = {
           role: "Председатель - Институт сердца Fortis Escorts",
           hospital: "Fortis Escorts, New Delhi",
           initials: "AS",
-          gradient: "from-red-600 to-amber-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/565-Dr.-Suman-Bhandari.jpg",
         },
         {
@@ -343,7 +343,7 @@ export const cardioData: SpecialityData = {
           role: "Старший директор отделения интервенционной кардиологии",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "SG",
-          gradient: "from-red-600 to-orange-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/600-Dr.-Vijay-Kumar.jpg",
         },
         {
@@ -352,7 +352,7 @@ export const cardioData: SpecialityData = {
           role: "Председатель - Группа больниц Метро",
           hospital: "Metro Hospital, Noida",
           initials: "PL",
-          gradient: "from-rose-600 to-red-700",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/870-Dr.-Vivudh-Pratap-Singh.jpg",
         }
       ],
@@ -504,7 +504,7 @@ export const cardioData: SpecialityData = {
           role: "Rais va bosh kardiojarroh",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "NT",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/228-Dr.-Praveer-Agarwal.jpg",
         },
         {
@@ -513,7 +513,7 @@ export const cardioData: SpecialityData = {
           role: "Rais - Fortis Escorts Heart Institute",
           hospital: "Fortis Escorts, New Delhi",
           initials: "AS",
-          gradient: "from-red-600 to-amber-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/565-Dr.-Suman-Bhandari.jpg",
         },
         {
@@ -522,7 +522,7 @@ export const cardioData: SpecialityData = {
           role: "Katta direktor - Interventsion kardiologiya",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "SG",
-          gradient: "from-red-600 to-orange-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/600-Dr.-Vijay-Kumar.jpg",
         },
         {
@@ -531,7 +531,7 @@ export const cardioData: SpecialityData = {
           role: "Rais - Metro kasalxonalar guruhi",
           hospital: "Metro Hospital, Noida",
           initials: "PL",
-          gradient: "from-rose-600 to-red-700",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/870-Dr.-Vivudh-Pratap-Singh.jpg",
         }
       ],
@@ -683,7 +683,7 @@ export const cardioData: SpecialityData = {
           role: "Төраға және бас кардиохирург",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "NT",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/228-Dr.-Praveer-Agarwal.jpg",
         },
         {
@@ -692,7 +692,7 @@ export const cardioData: SpecialityData = {
           role: "Төраға - Fortis Escorts жүрек институты",
           hospital: "Fortis Escorts, New Delhi",
           initials: "AS",
-          gradient: "from-red-600 to-amber-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/565-Dr.-Suman-Bhandari.jpg",
         },
         {
@@ -701,7 +701,7 @@ export const cardioData: SpecialityData = {
           role: "Аға директор – интервенциялық кардиология",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "SG",
-          gradient: "from-red-600 to-orange-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/600-Dr.-Vijay-Kumar.jpg",
         },
         {
@@ -710,7 +710,7 @@ export const cardioData: SpecialityData = {
           role: "Төраға – Метро ауруханалар тобы",
           hospital: "Metro Hospital, Noida",
           initials: "PL",
-          gradient: "from-rose-600 to-red-700",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/870-Dr.-Vivudh-Pratap-Singh.jpg",
         }
       ],

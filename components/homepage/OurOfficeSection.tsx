@@ -3,6 +3,7 @@
 
 import Image from "next/image";
 import { useTranslations, useLocale } from 'next-intl';
+import { SITE_CONFIG } from "@/lib/site.config";
 
 export default function OurOfficeSection() {
   const t = useTranslations('OurOffices');
@@ -11,21 +12,16 @@ export default function OurOfficeSection() {
   const officeSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalOrganization",
-    "name": "MedBridge Global",
-    "url": "https://medbridgeglobalhealth.com",
-    "logo": "https://medbridgeglobalhealth.com/logo.png",
+    "name": SITE_CONFIG.name,
+    "url": SITE_CONFIG.url,
+    "logo": `${SITE_CONFIG.url}${SITE_CONFIG.logo}`,
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "+998-78-555-11-71",
+        "telephone": SITE_CONFIG.contact.telephone,
         "contactType": "customer service",
-        "areaServed": ["UZ", "KZ"],
-        "availableLanguage": ["Uzbek", "Russian", "English"]
-      },
-      {
-        "@type": "ContactPoint",
-        "telephone": "+998-99-929-11-66",
-        "contactType": "customer service"
+        "areaServed": ["IN", "UZ", "KZ", "RU"],
+        "availableLanguage": ["English", "Russian", "Kazakh", "Uzbek"]
       }
     ],
     "address": {
@@ -87,7 +83,7 @@ export default function OurOfficeSection() {
             {/* Toshkent Section */}
             <div className="flex flex-col gap-3 md:gap-4">
               {/* Increased font size for tablet view (md:text-3xl) */}
-              <h3 className="text-[#E84E36] font-bold text-2xl md:text-3xl lg:text-[32px] leading-tight text-center lg:text-left">
+              <h3 className="text-[var(--color-brand-primary-dark)] font-bold text-2xl md:text-3xl lg:text-[32px] leading-tight text-center lg:text-left">
                 {t('uzbekistan')}
               </h3>
               <div className="flex flex-row items-start justify-between lg:justify-start gap-4 md:gap-8">
@@ -108,36 +104,23 @@ export default function OurOfficeSection() {
                   className="order-1 lg:order-2 flex flex-col items-start lg:pt-4 w-[178px] md:w-auto lg:w-auto lg:flex-1 justify-start gap-3 md:gap-6 lg:gap-12"
                 >
                   {/* Phones */}
-                  <div className="flex flex-col xl:flex-row xl:flex-nowrap items-start gap-2 md:gap-3 xl:gap-x-12">
-                    <div className="flex items-center gap-2 lg:gap-4 text-[#58595B]">
+                  <div className="flex items-start">
+                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#58595B] hover:text-[var(--color-brand-primary-dark)] transition-colors">
                       <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
-                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="phone" fill className="object-contain orange-icon" />
+                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
                       </div>
-                      {/* Increased font size for tablet view (md:text-[19px]) */}
                       <span
                         className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
                         style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
                       >
-                        +998 78 555 11 71
+                        {SITE_CONFIG.contact.displayPhone}
                       </span>
-                    </div>
-                    <div className="flex items-center gap-2 lg:gap-4 text-[#58595B]">
-                      <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
-                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="phone" fill className="object-contain orange-icon" />
-                      </div>
-                      {/* Increased font size for tablet view (md:text-[19px]) */}
-                      <span
-                        className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
-                        style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
-                      >
-                        +998 99 929 11 66
-                      </span>
-                    </div>
+                    </a>
                   </div>
                   {/* Address */}
                   <div className="flex items-start gap-2 lg:gap-4 text-[#58595B]">
                     <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative mt-0.5 lg:mt-0">
-                      <Image src="/images/sections/our-offices/location-icon.svg" alt="location" fill className="object-contain orange-icon" />
+                      <Image src="/images/sections/our-offices/location-icon.svg" alt="location" fill className="object-contain brand-icon" />
                     </div>
                     {/* Increased font size for tablet view (md:text-[18px]) and removed narrow max-w text constraints */}
                     <span
@@ -154,7 +137,7 @@ export default function OurOfficeSection() {
             {/* Qozog’iston Section */}
             <div className="flex flex-col gap-3 md:gap-4">
               {/* Increased font size for tablet view (md:text-3xl) */}
-              <h3 className="text-[#E84E36] font-bold text-2xl md:text-3xl lg:text-[32px] leading-tight text-center lg:text-left">
+              <h3 className="text-[var(--color-brand-primary-dark)] font-bold text-2xl md:text-3xl lg:text-[32px] leading-tight text-center lg:text-left">
                 {t('kazakhstan')}
               </h3>
               <div className="flex flex-row items-start justify-between lg:justify-start gap-4 md:gap-8">
@@ -175,36 +158,23 @@ export default function OurOfficeSection() {
                   className="order-1 lg:order-2 flex flex-col items-start lg:pt-4 w-[178px] md:w-auto lg:w-auto lg:flex-1 justify-start gap-3 md:gap-6 lg:gap-12"
                 >
                   {/* Phones */}
-                  <div className="flex flex-col xl:flex-row xl:flex-nowrap items-start gap-2 md:gap-3 xl:gap-x-12">
-                    <div className="flex items-center gap-2 lg:gap-4 text-[#58595B]">
+                  <div className="flex items-start">
+                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#58595B] hover:text-[var(--color-brand-primary-dark)] transition-colors">
                       <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
-                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="phone" fill className="object-contain orange-icon" />
+                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
                       </div>
-                      {/* Increased font size for tablet view (md:text-[19px]) */}
                       <span
                         className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
                         style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
                       >
-                        +777 688 414 93
+                        {SITE_CONFIG.contact.displayPhone}
                       </span>
-                    </div>
-                    <div className="flex items-center gap-2 lg:gap-4 text-[#58595B]">
-                      <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
-                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="phone" fill className="object-contain orange-icon" />
-                      </div>
-                      {/* Increased font size for tablet view (md:text-[19px]) */}
-                      <span
-                        className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
-                        style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
-                      >
-                        +7777 884 14 93
-                      </span>
-                    </div>
+                    </a>
                   </div>
                   {/* Address */}
                   <div className="flex items-start gap-2 lg:gap-4 text-[#58595B]">
                     <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative mt-0.5 lg:mt-0">
-                      <Image src="/images/sections/our-offices/location-icon.svg" alt="location" fill className="object-contain orange-icon" />
+                      <Image src="/images/sections/our-offices/location-icon.svg" alt="location" fill className="object-contain brand-icon" />
                     </div>
                     {/* Increased font size for tablet view (md:text-[18px]) and removed narrow max-w text constraints */}
                     <span
@@ -239,10 +209,8 @@ export default function OurOfficeSection() {
             .animate-float {
               animation: float 2s ease-in-out infinite;
             }
-            @media (max-width: 1023px) {
-              .orange-icon {
-                filter: invert(41%) sepia(91%) saturate(2335%) hue-rotate(345deg) brightness(96%) contrast(97%);
-              }
+            .brand-icon {
+              filter: none;
             }
           `}</style>
         </div>

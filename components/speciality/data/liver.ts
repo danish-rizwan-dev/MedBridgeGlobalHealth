@@ -11,7 +11,7 @@ export const liverData: SpecialityData = {
       "role": "Chairman & Chief Surgeon - Liver Transplant",
       "hospital": "Medanta - The Medicity, Gurugram",
       "initials": "AS",
-      "gradient": "from-amber-600 to-orange-700",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/351-Dr.-Neerav-Goyal.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const liverData: SpecialityData = {
       "role": "Chairman - Max Centre for Liver & Biliary Sciences",
       "hospital": "Max Hospital, Saket",
       "initials": "SG",
-      "gradient": "from-orange-600 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/114-Dr.-Surendra-Nath-Khanna.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const liverData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/359-Dr.-Mukesh-Goel.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const liverData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/216-Dr.-Deepak-Govil.jpg"
     }
   ],
@@ -378,7 +378,7 @@ export const liverData: SpecialityData = {
           role: "Председатель и главный хирург отделения трансплантации печени",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AS",
-          gradient: "from-amber-600 to-orange-700",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/351-Dr.-Neerav-Goyal.jpg",
         },
         {
@@ -387,7 +387,7 @@ export const liverData: SpecialityData = {
           role: "Председатель - Центр Макса по изучению печени и желчевыводящих путей",
           hospital: "Max Hospital, Saket",
           initials: "SG",
-          gradient: "from-orange-600 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/114-Dr.-Surendra-Nath-Khanna.jpg",
         },
         {
@@ -396,7 +396,7 @@ export const liverData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/359-Dr.-Mukesh-Goel.jpg",
         },
         {
@@ -405,7 +405,7 @@ export const liverData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/216-Dr.-Deepak-Govil.jpg",
         }
       ],
@@ -575,7 +575,7 @@ export const liverData: SpecialityData = {
           role: "Rais va bosh jarroh - jigar transplantatsiyasi",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AS",
-          gradient: "from-amber-600 to-orange-700",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/351-Dr.-Neerav-Goyal.jpg",
         },
         {
@@ -584,7 +584,7 @@ export const liverData: SpecialityData = {
           role: "Rais - Maks jigar va o't yo'llari fanlari markazi",
           hospital: "Max Hospital, Saket",
           initials: "SG",
-          gradient: "from-orange-600 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/114-Dr.-Surendra-Nath-Khanna.jpg",
         },
         {
@@ -593,7 +593,7 @@ export const liverData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/359-Dr.-Mukesh-Goel.jpg",
         },
         {
@@ -602,7 +602,7 @@ export const liverData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/216-Dr.-Deepak-Govil.jpg",
         }
       ],
@@ -772,7 +772,7 @@ export const liverData: SpecialityData = {
           role: "Төраға және бас хирург – бауыр трансплантаты",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AS",
-          gradient: "from-amber-600 to-orange-700",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/351-Dr.-Neerav-Goyal.jpg",
         },
         {
@@ -781,7 +781,7 @@ export const liverData: SpecialityData = {
           role: "Төраға – Макс бауыр және өт шығару ғылымдары орталығы",
           hospital: "Max Hospital, Saket",
           initials: "SG",
-          gradient: "from-orange-600 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/114-Dr.-Surendra-Nath-Khanna.jpg",
         },
         {
@@ -790,7 +790,7 @@ export const liverData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/359-Dr.-Mukesh-Goel.jpg",
         },
         {
@@ -799,7 +799,7 @@ export const liverData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/216-Dr.-Deepak-Govil.jpg",
         }
       ],

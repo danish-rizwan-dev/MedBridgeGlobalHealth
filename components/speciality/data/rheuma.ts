@@ -11,7 +11,7 @@ export const rheumaData: SpecialityData = {
       "role": "Director & Head - Rheumatology & Clinical Immunology",
       "hospital": "Jaypee Hospital, Noida",
       "initials": "SM",
-      "gradient": "from-purple-500 to-indigo-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/145-Dr.-Sandeep-Guleria.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const rheumaData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/938-Dr.-Kailash-Nath-Singh.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const rheumaData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/461-Dr.-Gagan-Deep-Chhabra.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const rheumaData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/261-Dr.-Akhil-Mishra.jpg"
     }
   ],

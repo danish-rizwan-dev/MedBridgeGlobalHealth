@@ -48,8 +48,8 @@ export default function LanguageSwitcher() {
         disabled={isPending}
         className={`flex items-center gap-1.5 px-3 py-2 rounded-full border transition-all duration-300 ${
           isOpen 
-            ? "border-[#EE4423] bg-[#EE4423] text-white shadow-md" 
-            : "border-[#E5E7EB] bg-white text-[#58595B] hover:border-[#EE4423] hover:text-[#EE4423]"
+            ? "border-[var(--color-brand-primary)] bg-[var(--color-brand-primary)] text-white shadow-md"
+            : "border-[#E5E7EB] bg-white text-[#58595B] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]"
         } ${isPending ? "opacity-50 cursor-wait" : "cursor-pointer"}`}
       >
         <span className="text-[14px] leading-none mb-[2px]">{currentLanguage.flag}</span>
@@ -75,8 +75,8 @@ export default function LanguageSwitcher() {
                 onClick={() => onLanguageSelect(lang.code)}
                 className={`w-full flex items-center justify-between px-4 py-2.5 text-left transition-colors font-montserrat font-semibold text-[14px] ${
                   locale === lang.code 
-                    ? "bg-[#FFF5F3] text-[#EE4423]" 
-                    : "text-[#58595B] hover:bg-[#F9FAFB] hover:text-[#EE4423]"
+                    ? "bg-[var(--color-brand-surface)] text-[var(--color-brand-primary)]"
+                    : "text-[#58595B] hover:bg-[#F9FAFB] hover:text-[var(--color-brand-primary)]"
                 }`}
               >
                 <div className="flex items-center gap-2.5">

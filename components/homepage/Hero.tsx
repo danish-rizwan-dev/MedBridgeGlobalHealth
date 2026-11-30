@@ -108,7 +108,7 @@ export default function Hero() {
             <span className="whitespace-nowrap font-montserrat text-[11px] font-bold text-[#414042] sm:text-[12px] md:text-[14px] lg:text-[15px]">
               {doctorName}
             </span>
-            <span className="h-px w-7 shrink-0 bg-[#EE4423] sm:w-9 lg:w-10" aria-hidden="true" />
+            <span className="h-px w-7 shrink-0 bg-[var(--color-brand-primary)] sm:w-9 lg:w-10" aria-hidden="true" />
           </span>
         </Link>
 
@@ -132,7 +132,7 @@ export default function Hero() {
             className={`flex flex-col w-full ${isLongLocale ? "gap-[10px] lg:gap-[16px]" : "gap-[20px]"} text-center md:text-left`}
           >
             <span
-              className={`font-montserrat font-bold text-[#EE4423] block ${brandSizeClass}`}
+              className={`font-montserrat font-bold text-[var(--color-brand-primary)] block ${brandSizeClass}`}
             >
               {t("brand")}
             </span>
@@ -144,7 +144,7 @@ export default function Hero() {
               `}
             >
               {t("heading_main")}
-              <span className="text-[#EE4423]"> {t("heading_highlight")}</span>
+              <span className="text-[var(--color-brand-primary)]"> {t("heading_highlight")}</span>
             </h1>
 
             <p
@@ -169,9 +169,9 @@ export default function Hero() {
             title="Book a medical consultation"
             className={`
               flex items-center justify-center
-              bg-[#EE4423] text-white cursor-pointer
-              transition-transform active:scale-95
-              shadow-[0px_10px_20px_rgba(238,68,35,0.2)]
+              bg-[var(--color-brand-primary-dark)] text-white cursor-pointer
+              transition-all hover:bg-[#075985] active:scale-95
+              shadow-[0px_10px_20px_rgba(2,132,199,0.2)]
               rounded-full mr-auto lg:mr-0
               ${isLongLocale ? "w-fit px-[20px] md:px-[25px] h-[40px] md:h-[48px] lg:h-[49px] gap-[8px] md:gap-[10px]" : "w-[140px] md:w-[158.9px] lg:w-[252px] h-[40px] md:h-[48px] lg:h-[49px] gap-[8px] md:gap-[10px] px-[15px] md:px-[20px]"}
             `}

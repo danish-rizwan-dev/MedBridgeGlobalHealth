@@ -65,13 +65,13 @@ export default function BlogSection() {
           onClick={() => scroll('left')}
           className="absolute top-[176px] left-2 z-20 -translate-y-1/2 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center shadow-md active:scale-90 transition-transform"
         >
-           <ChevronRight className="rotate-180 text-[#EE4423]" size={16} strokeWidth={3} />
+           <ChevronRight className="rotate-180 text-[var(--color-brand-primary)]" size={16} strokeWidth={3} />
         </button>
         <button 
           onClick={() => scroll('right')}
           className="absolute top-[176px] right-2 z-20 -translate-y-1/2 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center shadow-md active:scale-90 transition-transform"
         >
-           <ChevronRight className="text-[#EE4423]" size={16} strokeWidth={3} />
+           <ChevronRight className="text-[var(--color-brand-primary)]" size={16} strokeWidth={3} />
         </button>
 
         <div 
@@ -96,7 +96,7 @@ export default function BlogSection() {
                 
                 <div className="flex items-center justify-between w-[265px] mt-auto">
                   <span className="text-gray-400 font-medium text-[14px]">{blog.date}</span>
-                  <Link href={blog.slug} className="flex items-center gap-1 text-[#EE4423] font-bold text-[14px]">
+                  <Link href={blog.slug} className="flex items-center gap-1 text-[var(--color-brand-primary)] font-bold text-[14px]">
                     {t('read_more')} <ChevronRight size={14} strokeWidth={3} />
                   </Link>
                 </div>
@@ -108,7 +108,7 @@ export default function BlogSection() {
         {/* VIEW ALL BUTTON */}
         <Link 
           href="/under-construction"
-          className="mt-4 bg-[#EE4423] text-white font-bold text-[18px] px-8 py-3 rounded-[40px] flex items-center gap-2 shadow-lg active:scale-95 transition-all"
+          className="mt-4 bg-[var(--color-brand-primary)] text-white font-bold text-[18px] px-8 py-3 rounded-[40px] flex items-center gap-2 shadow-lg active:scale-95 transition-all"
         >
           {t('view_all')} <ChevronRight size={20} strokeWidth={3} />
         </Link>
@@ -128,13 +128,13 @@ export default function BlogSection() {
                   className="object-cover transition-transform group-hover:scale-105" 
                 />
               </div>
-              <h3 className="mt-8 text-[#414042] font-bold text-[36px] leading-[1.2] group-hover:text-[#EE4423] transition-colors line-clamp-3">
+              <h3 className="mt-8 text-[#414042] font-bold text-[36px] leading-[1.2] group-hover:text-[var(--color-brand-primary)] transition-colors line-clamp-3">
                 {blogs[0].title}
               </h3>
             </Link>
             <div className="flex items-center justify-between w-full mt-6">
               <time className="text-gray-500 font-medium text-lg">{blogs[0].date}</time>
-              <Link href={blogs[0].slug} className="flex items-center gap-1 text-[#EE4423] font-bold text-lg group">
+              <Link href={blogs[0].slug} className="flex items-center gap-1 text-[var(--color-brand-primary)] font-bold text-lg group">
                 {t('read_more')} <ChevronRight size={20} className="transition-transform group-hover:translate-x-1" />
               </Link>
             </div>
@@ -148,12 +148,12 @@ export default function BlogSection() {
                   <Image src={blog.image} alt={blog.title} fill className="object-cover transition-transform group-hover:scale-105" />
                 </Link>
                 <div className="flex flex-col justify-between flex-grow py-1">
-                  <h4 className="text-[#414042] font-bold text-[20px] leading-tight group-hover:text-[#EE4423] transition-colors line-clamp-3">
+                  <h4 className="text-[#414042] font-bold text-[20px] leading-tight group-hover:text-[var(--color-brand-primary)] transition-colors line-clamp-3">
                     {blog.title}
                   </h4>
                   <div className="flex items-center justify-between w-full mt-auto">
                     <span className="text-gray-400 text-[14px] font-medium">{blog.date}</span>
-                    <Link href={blog.slug} className="flex items-center gap-1 text-[#EE4423] font-bold text-[14px] group">
+                    <Link href={blog.slug} className="flex items-center gap-1 text-[var(--color-brand-primary)] font-bold text-[14px] group">
                       {t('read_more')} <ChevronRight size={14} strokeWidth={3} className="transition-transform group-hover:translate-x-1" />
                     </Link>
                   </div>
@@ -167,7 +167,7 @@ export default function BlogSection() {
         <div className="w-full flex justify-end mt-8">
           <Link 
             href="/under-construction"
-            className="bg-[#EE4423] text-white font-bold text-[16px] px-10 py-3 rounded-full flex items-center gap-2 shadow-lg hover:scale-105 transition-all"
+            className="bg-[var(--color-brand-primary)] text-white font-bold text-[16px] px-10 py-3 rounded-full flex items-center gap-2 shadow-lg hover:scale-105 transition-all"
           >
             {t('view_all')} <ChevronRight size={18} strokeWidth={3} />
           </Link>

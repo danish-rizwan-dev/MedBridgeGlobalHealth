@@ -1,8 +1,8 @@
 {
   "Metadata": {
-    "title": "Hindiston Med Xizmati | Hindistonda tibbiy davolanish",
-    "description": "Hindiston Med Xizmati — Hindistondagi eng yaxshi shifoxonalar va ekspert shifokorlar bilan bog'laning. Hamyonbop operatsiyalar, viza yordami va to'liq parvarish.",
-    "keywords": "Hindiston Med Xizmati, Hindiston Med, Hindistonda davolanish, Hindistondagi eng yaxshi shifoxonalar, tibbiy turizm Hindiston, Hindistondagi operatsiyalar, tibbiy viza Hindiston"
+    "title": "MedBridge Global Health | Hindistonda tibbiy davolanish",
+    "description": "MedBridge Global Health — Hindistondagi eng yaxshi shifoxonalar va ekspert shifokorlar bilan bog'laning. Hamyonbop operatsiyalar, viza yordami va to'liq parvarish.",
+    "keywords": "MedBridge Global Health, MedBridge Global Health, Hindistonda davolanish, Hindistondagi eng yaxshi shifoxonalar, tibbiy turizm Hindiston, Hindistondagi operatsiyalar, tibbiy viza Hindiston"
   },
   "Navbar": {
     "home": "Bosh sahifa",
@@ -13,6 +13,38 @@
     "request_call": "Qo'ng'iroqqa buyurtma berish",
     "search_placeholder": "Izlash...",
     "hospitals": "Shifoxonalar"
+  },
+  "Contact": {
+    "call_now": "Qo'ng'iroq qilish",
+    "whatsapp": "WhatsApp",
+    "phone": "Telefon"
+  },
+  "ContactPage": {
+    "metadata_title": "MedBridge Global Health bilan bog'lanish | Tibbiy turizm bo'yicha yordam",
+    "metadata_description": "Hindistonda davolanishni muvofiqlashtirish, bepul maslahat, davolash narxini baholash, viza va sayohat yordami uchun MedBridge Global Health bilan bog'laning.",
+    "hero_title": "Biz bilan bog'laning",
+    "hero_subtitle": "Tibbiy koordinatorlarimiz sizga Hindistondagi mos shifoxona va davolash rejasini tanlashda yordam beradi.",
+    "whatsapp_description": "Tibbiy koordinator bilan yozish",
+    "head_office": "Bosh ofis",
+    "head_office_address": "MedBridge Global Health, Nyu-Dehli, Hindiston",
+    "working_hours": "Ish vaqti",
+    "working_hours_value": "Dushanba – shanba: 9:00–18:00 (IST)",
+    "form_title": "Xabar yuborish",
+    "form_subtitle": "Formani to'ldiring, tibbiy koordinatorimiz 24 soat ichida siz bilan bog'lanadi.",
+    "success_title": "Xabar yuborildi!",
+    "success_text": "Murojaatingiz uchun rahmat. Tibbiy koordinatorimiz 24 soat ichida siz bilan bog'lanadi.",
+    "full_name": "To'liq ism",
+    "full_name_placeholder": "To'liq ismingiz",
+    "email_address": "Elektron pochta manzili",
+    "email_placeholder": "your@email.com",
+    "phone_placeholder": "+91 8421224985",
+    "message": "Xabar",
+    "message_placeholder": "Tibbiy ehtiyojlaringiz haqida yozing...",
+    "send_message": "Xabar yuborish",
+    "sending": "Xabar yuborilmoqda",
+    "immediate_title": "Shoshilinch yordam kerakmi?",
+    "immediate_text": "Bizga qo'ng'iroq qiling yoki qayta qo'ng'iroq buyurtma bering, jamoamiz tez orada siz bilan bog'lanadi.",
+    "qr_alt": "{city} ofisi bilan bog'lanish QR-kodi"
   },
   "DoctorsPage": {
     "eyebrow": "Ishonchli shifokorlar tarmog'i",
@@ -896,7 +928,7 @@
     "reason_4_desc": "Kompleks qo'llab-quvvatlash: sayohat, viza, davolanish va reabilitatsiya parvarishi."
   },
   "MedBridgeGlobalNetwork": {
-    "title": "Hindiston Med tarmog'i",
+    "title": "MedBridge Global Health tarmog'i",
     "know_more": "Batafsil",
     "contact_now": "Hozir bog'lanish",
     "locations": {
@@ -917,7 +949,7 @@
       "paras_desc": "Neyrologiya va bo'g'imlarni almashtirish sohasidagi yetakchi, hamyonbop narxlarda ixtisoslashtirilgan yordam ko'rsatadi.",
       "marengo": "Marengo Osiyo",
       "marengo_desc": "Yuqori darajadagi klinik parvarish va bemorga yo'naltirilgan yondashuvni taklif qiluvchi zamonaviy ko'p tarmoqli muassasa.",
-      "medbridge_lucknow": "Hindiston Med super ixtisoslashgan",
+      "medbridge_lucknow": "MedBridge Global Health super ixtisoslashgan",
       "medbridge_lucknow_desc": "12,58 akr maydonni egallagan Medanta Laknau - eng yirik ko'p tarmoqli shifoxonalardan biri.",
       "jay_prabha": "Jay Prabha Medanta",
       "jay_prabha_desc": "2020 yilda tashkil etilgan ushbu ixtisoslashtirilgan shifoxona o'z faoliyatini ambulatoriya bo'limidan (OPD) boshlagan."
@@ -936,18 +968,18 @@
     }
   },
   "ModelOfCare": {
-    "title": "Hindiston Med parvarish modeli",
+    "title": "MedBridge Global Health parvarish modeli",
     "know_more": "Batafsil",
     "step_1_title": "Istisno klinik iqtidorlar",
-    "step_1_desc": "Hindiston Med ekspert klinisistlar va shifokorlar rahbarligida yuqori sifatli kompleks parvarishni taqdim etadi.",
+    "step_1_desc": "MedBridge Global Health ekspert klinisistlar va shifokorlar rahbarligida yuqori sifatli kompleks parvarishni taqdim etadi.",
     "step_2_title": "Jahon darajasidagi infratuzilma",
-    "step_2_desc": "Hindiston Med murakkab davolanish va tezroq sog'ayishni qo'llab-quvvatlash uchun ilg'or infratuzilmani taqdim etadi.",
+    "step_2_desc": "MedBridge Global Health murakkab davolanish va tezroq sog'ayishni qo'llab-quvvatlash uchun ilg'or infratuzilmani taqdim etadi.",
     "step_3_title": "Eng so'nggi yuqori texnologiyalar",
-    "step_3_desc": "Hindiston Med aniq diagnostika va murakkab davolash uchun zamonaviy texnologiyalardan foydalanadi.",
+    "step_3_desc": "MedBridge Global Health aniq diagnostika va murakkab davolash uchun zamonaviy texnologiyalardan foydalanadi.",
     "step_4_title": "Parvarish tizimlari va jarayonlari",
-    "step_4_desc": "Hindiston Med xavfsiz va samarali davolashni ta'minlash uchun raqamli yechimlar va yagona standartlardan foydalanadi.",
+    "step_4_desc": "MedBridge Global Health xavfsiz va samarali davolashni ta'minlash uchun raqamli yechimlar va yagona standartlardan foydalanadi.",
     "step_5_title": "Ishonchga asoslangan mehribon parvarish",
-    "step_5_desc": "Hindiston Med davolash, tadqiqot va o'qitishni «bemor birinchi navbatda» falsafasi bilan birlashtiradi."
+    "step_5_desc": "MedBridge Global Health davolash, tadqiqot va o'qitishni «bemor birinchi navbatda» falsafasi bilan birlashtiradi."
   },
   "BeyondBoundaries": {
     "title": "Chegaradan tashqari",
@@ -1002,11 +1034,14 @@
   },
   "Leadership": {
     "title": "Rahbariyat",
-    "faisal_name": "Faysal Iqbol janoblari",
-    "faisal_title": "Asoschi va boshqaruvchi direktor – Hindiston Med Xizmati",
-    "faisal_bio_1": "Faysal Iqbol janoblari Hindistonda xalqaro bemorlar uchun davolanishni tashkil etishga ixtisoslashgan ishonchli tibbiy fasilitatsiya kompaniyasi – Hindiston Med Xizmati asoschisi va direktoridir. Sog'liqni saqlashni muvofiqlashtirish sohasida 6 yildan ortiq tajribaga ega bo'lib, u turli mamlakatlardan kelgan 1750 dan ortiq bemorga yuqori sifatli tibbiy yordam olishda muvaffaqiyatli yordam bergan.",
-    "faisal_bio_2": "U shifoxona tanlash, shifokorlar maslahati, davolanishni rejalashtirish va bemorlarni qo'llab-quvvatlash kabi tibbiy sayohatlarni to'liq muvofiqlashtirishda katta tajribaga ega. Iqbol janoblari bemorlar, shifoxonalar va tibbiyot mutaxassislari o'rtasidagi uzluksiz aloqani shaxsan ta'minlaydi.",
-    "faisal_bio_3": "Uning rahbarligida Hindiston Med Xizmati Hindistondagi yetakchi shifoxonalar va mutaxassislar bilan mustahkam hamkorlik o'rnatib, ishonchli, shaffof va bemorga yo'naltirilgan xizmatlarni taqdim etadi.",
+    "founder_name": "Mr. Abdul Malik Khan",
+    "founder_title": "Asoschi va boshqaruvchi direktor – MedBridge Global Health",
+    "founder_experience": "Tajriba: {years} yil",
+    "founder_photo_alt": "Abdul Malik Khan, MedBridge Global Health asoschisi va boshqaruvchi direktori",
+    "founder_bio_1": "Abdul Malik Khan MedBridge Global Health asoschisi va boshqaruvchi direktori bo'lib, kompaniya xalqaro bemorlarga Hindistonda sifatli tibbiy xizmatlardan foydalanishda yordam beradi.",
+    "founder_bio_2": "U sog'liqni saqlashni muvofiqlashtirish va tibbiy fasilitatsiya sohasidagi 8 yillik tajribasi bilan bemorlarni davolanish jarayoni davomida qo'llab-quvvatlash bo'yicha qimmatli soha bilimlari va tajribasiga ega.",
+    "founder_bio_3": "U shifoxonalar bilan muvofiqlashtirish, shifokor maslahatlari, davolashni rejalashtirish va bemorlarni qo'llab-quvvatlash orqali tibbiy yordamni xalqaro bemorlar uchun qulay va ochiq qilishga intiladi.",
+    "founder_bio_4": "Uning maqsadi bemorlar, tibbiyot mutaxassislari va Hindistonning yetakchi shifoxonalari o'rtasida ishonchli aloqalarni yo'lga qo'yishdir.",
     "daniyar_name": "Daniyar Aydimirov janoblari",
     "daniyar_title": "Mintaqaviy direktor – Qozog'iston",
     "daniyar_bio": "Daniyar Aydimirov Qozog'istonda bemorlarni muvofiqlashtirishni nazorat qiladi va xalqaro bemorlarga maxsus yordam ko'rsatadi. U 1000 dan ortiq bemorga yordam bergan va bemorlarga g'amxo'rlik hamda ishonchga asoslangan holda rus, qozoq va o'zbek tillarida uzluksiz muloqotni ta'minlaydi.",
@@ -1017,11 +1052,11 @@
       "Tibbiy davolanishni rejalashtirish va yordam",
       "Bemorlarni qo'llab-quvvatlashning kompleks xizmatlari"
     ],
-    "achievements_title": "Asosiy yutuqlar",
+    "achievements_title": "Kasbiy ustuvorliklar",
     "achievements_list": [
-      "Tibbiy fasilitatsiyada 6 yildan ortiq tajriba",
-      "2500 dan ortiq xalqaro bemorga muvaffaqiyatli xizmat ko'rsatildi",
-      "Hindistondagi eng yaxshi shifoxonalar bilan mustahkam tarmoq"
+      "Sog'liqni saqlashni muvofiqlashtirish va tibbiy fasilitatsiya sohasida 8 yil",
+      "Xalqaro bemorlar uchun qulay va ochiq tibbiy sayohatlar",
+      "Bemorlar, shifoxonalar va tibbiyot mutaxassislari o'rtasida ishonchli aloqalar"
     ],
     "services_title": "Taklif etilayotgan xizmatlar",
     "services_list": [
@@ -1045,13 +1080,13 @@
     "book_title": "15 daqiqalik qo'ng'iroqqa buyurtma bering",
     "book_desc": "Agar sizda savollar bo'lsa, biz bilan 15 daqiqalik qo'ng'iroqqa buyurtma bering.",
     "book_button": "Uchrashuvga yozilish",
-    "q1": "Hindiston Med tibbiy davolanishda qanday yordam beradi?",
-    "a1": "Hindiston Med sizni yuqori darajadagi sog'liqni saqlash provayderlari bilan bog'laydi, davolash variantlarini solishtirishga yordam beradi va tibbiy sayohatingiz davomida yordam beradi.",
-    "q2": "Hindiston Med qaysi mutaxassisliklarni qamrab oladi?",
+    "q1": "MedBridge Global Health tibbiy davolanishda qanday yordam beradi?",
+    "a1": "MedBridge Global Health sizni yuqori darajadagi sog'liqni saqlash provayderlari bilan bog'laydi, davolash variantlarini solishtirishga yordam beradi va tibbiy sayohatingiz davomida yordam beradi.",
+    "q2": "MedBridge Global Health qaysi mutaxassisliklarni qamrab oladi?",
     "a2": "Biz kardiologiya, onkologiya, ortopediya va boshqa ko'plab mutaxassisliklarni qamrab olamiz.",
     "q3": "Davolanish narxini qanday bilish mumkin?",
     "a3": "Siz tibbiy hisobotlaringizni bizning portal orqali yuklashingiz mumkin va bizning mutaxassislarimiz 24-48 soat ichida batafsil xarajatlar smetasini taqdim etadilar.",
-    "q4": "Hindiston Med xalqaro bemorlarga xizmat ko'rsatadimi?",
+    "q4": "MedBridge Global Health xalqaro bemorlarga xizmat ko'rsatadimi?",
     "a4": "Ha, biz viza qo'llab-quvvatlash, aeroportdan transfer va tarjimonlik xizmatlarini o'z ichiga olgan to'liq konsyerj xizmatlarini taklif etamiz.",
     "q5": "Shifokor qabuliga qanday yozilish mumkin?",
     "a5": "Veb-saytimiz orqali qo'ng'iroqqa buyurtma bering yoki kerakli mutaxassisni tanlash uchun uchrashuv funksiyasidan foydalaning."
@@ -1075,7 +1110,7 @@
     "col_2_title": "Mutaxassisliklar",
     "col_3_title": "Bizning shifoxonalarimiz",
     "col_4_title": "Korporativ",
-    "copyright": "© {year} Hindiston Med Tarmog'i. Global sog'liqni saqlash tashabbusi.",
+    "copyright": "© {year} MedBridge Global Health. Barcha huquqlar himoyalangan.",
     "privacy": "Maxfiylik siyosati",
     "terms": "Foydalanish shartlari",
     "secure_payments": "Xavfsiz to'lovlar",
@@ -1234,7 +1269,7 @@
       "contact": {
         "title": "Biz bilan bog'lanish",
         "content": "Agar sizda ushbu Maxfiylik siyosati yoki shaxsiy ma'lumotlaringiz bo'yicha savollaringiz, xavotirlaringiz yoki so'rovlaringiz bo'lsa, iltimos biz bilan bog'laning:",
-        "footer": "MedBridge Global Health\nElektron pochta: info@medbridgeglobalhealth.com\nVeb-sayt: https://medbridgeglobalhealth.com\n\nBiz sizning maxfiyligingizni himoya qilishga va ma'lumotlaringiz maxfiyligini saqlashga sodiqmiz."
+        "footer": "MedBridge Global Health\nTelefon: +91 8421224985\nVeb-sayt: https://medbridgeglobalhealth.com\n\nBiz sizning maxfiyligingizni himoya qilishga va ma'lumotlaringiz maxfiyligini saqlashga sodiqmiz."
       }
     }
   },
@@ -1297,7 +1332,7 @@
       "contact": {
         "title": "Bog'lanish ma'lumotlari",
         "content": "Agar sizda ushbu Foydalanish shartlari bo'yicha savollaringiz bo'lsa, iltimos biz bilan bog'laning:",
-        "footer": "MedBridge Global Health\nElektron pochta: info@medbridgeglobalhealth.com\nVeb-sayt: https://medbridgeglobalhealth.com"
+        "footer": "MedBridge Global Health\nTelefon: +91 8421224985\nVeb-sayt: https://medbridgeglobalhealth.com"
       }
     }
   },

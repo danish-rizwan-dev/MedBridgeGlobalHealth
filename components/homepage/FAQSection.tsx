@@ -94,7 +94,7 @@ export default function FAQSection() {
               style={{
                 padding: "2px",
                 background:
-                  "linear-gradient(135deg, rgba(255,173,157,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
+                  "linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
                 WebkitMask:
                   "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                 WebkitMaskComposite: "xor",
@@ -109,7 +109,7 @@ export default function FAQSection() {
               {t('book_desc')}
             </p>
 
-            <button className="bg-[#EE4423] text-white px-5 py-3 rounded-full flex items-center gap-3 font-bold shadow-lg transition-all hover:scale-105 active:scale-95">
+            <button className="bg-[var(--color-brand-primary)] text-white px-5 py-3 rounded-full flex items-center gap-3 font-bold shadow-lg transition-all hover:scale-105 active:scale-95">
               <Image
                 src="/images/sections/common/appointment-calendar.svg"
                 width={20}
@@ -139,7 +139,7 @@ export default function FAQSection() {
                   style={{
                     padding: "2px",
                     background:
-                      "linear-gradient(135deg, rgba(255,173,157,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
+                      "linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)",
                     WebkitMask:
                       "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
                     WebkitMaskComposite: "xor",

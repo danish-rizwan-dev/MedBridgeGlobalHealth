@@ -87,7 +87,7 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
   };
 
   return (
-    <section className="relative w-full overflow-visible bg-gradient-to-tr from-[#FAFAFA] via-[#FCF9F7] to-[#FFF5F2] text-[#414042]">
+    <section className="relative w-full overflow-visible bg-gradient-to-tr from-[#FAFAFA] via-[var(--color-brand-page)] to-[var(--color-brand-surface)] text-[#414042]">
       <div className="absolute inset-0 pointer-events-none opacity-70" aria-hidden="true">
         <Image src="/images/sections/process-flow/background-strokes.png" alt="" fill className="object-cover object-top" priority />
       </div>
@@ -95,19 +95,19 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
       <div className="relative z-10 mx-auto w-full max-w-[1320px] px-5 py-10 md:px-8 lg:py-14">
         <div className="mb-7 grid gap-5 lg:grid-cols-[1fr_620px] lg:items-center">
           <nav className="flex flex-wrap items-center gap-3 text-[15px] font-bold text-[#58595B]">
-            <Link href="/" className="transition hover:text-[#EE4423]">{t("home")}</Link>
+            <Link href="/" className="transition hover:text-[var(--color-brand-primary)]">{t("home")}</Link>
             <span>/</span>
-            <Link href="/doctors" className="transition hover:text-[#EE4423]">{t("doctors")}</Link>
+            <Link href="/doctors" className="transition hover:text-[var(--color-brand-primary)]">{t("doctors")}</Link>
             <span>/</span>
             <span className="text-[#414042]">{doctorName}</span>
           </nav>
 
           <label className="relative block">
-            <Search className="absolute left-5 top-1/2 h-5 w-5 -translate-y-1/2 text-[#EE4423]" />
+            <Search className="absolute left-5 top-1/2 h-5 w-5 -translate-y-1/2 text-[var(--color-brand-primary)]" />
             <input
               type="search"
               placeholder={t("search_placeholder")}
-              className="h-[56px] w-full rounded-full border border-[#E9DAD4] bg-white/90 pl-14 pr-5 text-[15px] font-semibold text-[#414042] shadow-sm outline-none transition focus:border-[#EE4423]"
+              className="h-[56px] w-full rounded-full border border-[var(--color-brand-border)] bg-white/90 pl-14 pr-5 text-[15px] font-semibold text-[#414042] shadow-sm outline-none transition focus:border-[var(--color-brand-primary)]"
             />
           </label>
         </div>
@@ -115,7 +115,7 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
         <div className="grid gap-6 rounded-[30px] border border-white bg-white/82 p-4 shadow-[10px_24px_50px_rgba(67,41,57,0.08)] backdrop-blur md:p-6 lg:grid-cols-[1fr_330px] xl:grid-cols-[1fr_370px]">
           <main className="min-w-0">
             <header className="mb-8 grid gap-6 rounded-[26px] bg-white/70 p-4 md:grid-cols-[300px_1fr] md:items-center lg:p-5">
-              <div className="w-full max-w-[300px] rounded-[24px] bg-[#FFF5F2] p-3 shadow-[10px_20px_40px_rgba(238,68,35,0.10)]">
+              <div className="w-full max-w-[300px] rounded-[24px] bg-[var(--color-brand-surface)] p-3 shadow-[10px_20px_40px_rgba(2,132,199,0.10)]">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[18px] bg-white">
                   <Image
                     src={doctor.image}
@@ -129,13 +129,13 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
               </div>
 
               <div className="min-w-0">
-                <p className="mb-3 w-fit rounded-full bg-[#EE4423]/10 px-4 py-2 text-[12px] font-bold uppercase text-[#EE4423]">
+                <p className="mb-3 w-fit rounded-full bg-[var(--color-brand-primary)]/10 px-4 py-2 text-[12px] font-bold uppercase text-[var(--color-brand-primary)]">
                   {department}
                 </p>
                 <h1 className="text-[34px] font-bold leading-tight text-[#414042] md:text-[46px]">
                   {doctorName}
                 </h1>
-                <p className="mt-3 text-[18px] font-bold text-[#EE4423] md:text-[20px]">{title}</p>
+                <p className="mt-3 text-[18px] font-bold text-[var(--color-brand-primary)] md:text-[20px]">{title}</p>
 
                 <div className="mt-6 grid gap-3 text-[14px] font-bold text-[#414042] sm:grid-cols-3">
                   <Fact icon={<Building2 className="h-4 w-4" />} text={hospital} />
@@ -146,7 +146,7 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
                 <button
                   type="button"
                   onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-                  className="mt-7 inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[#EE4423] px-7 text-[15px] font-bold text-white shadow-[0px_10px_25px_rgba(238,68,35,0.25)] transition hover:bg-[#d63a1b]"
+                  className="mt-7 inline-flex h-12 items-center justify-center gap-2 rounded-full bg-[var(--color-brand-primary)] px-7 text-[15px] font-bold text-white shadow-[0px_10px_25px_rgba(2,132,199,0.25)] transition hover:bg-[var(--color-brand-primary-dark)]"
                 >
                   <Stethoscope className="h-4 w-4" />
                   {t("contact_now")}
@@ -179,14 +179,14 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
                     <Link
                       key={related.slug}
                       href={`/doctors/${related.slug}`}
-                      className="grid grid-cols-[78px_1fr] gap-4 rounded-[18px] bg-[#FFF5F2] p-3 transition hover:bg-[#FFE9E1]"
+                      className="grid grid-cols-[78px_1fr] gap-4 rounded-[18px] bg-[var(--color-brand-surface)] p-3 transition hover:bg-[var(--color-brand-surface-strong)]"
                     >
                       <span className="relative aspect-square overflow-hidden rounded-[14px] bg-white">
                         <Image src={related.image} alt={related.name} fill sizes="78px" className="object-contain object-bottom" />
                       </span>
                       <span className="min-w-0 self-center">
                         <span className="block text-[16px] font-bold text-[#414042]">{getDoctorLabel(related, "name")}</span>
-                        <span className="mt-1 block truncate text-[13px] font-bold text-[#EE4423]">{getDoctorLabel(related, "title")}</span>
+                        <span className="mt-1 block truncate text-[13px] font-bold text-[var(--color-brand-primary)]">{getDoctorLabel(related, "title")}</span>
                       </span>
                     </Link>
                   ))}
@@ -203,8 +203,8 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
                   <a
                     key={section.id}
                     href={`#${section.id}`}
-                    className={`rounded-full px-4 py-2 text-[15px] font-bold transition hover:bg-[#FFF5F2] hover:text-[#EE4423] ${
-                      index === 0 ? "bg-[#FFF5F2] text-[#EE4423]" : "text-[#58595B]"
+                    className={`rounded-full px-4 py-2 text-[15px] font-bold transition hover:bg-[var(--color-brand-surface)] hover:text-[var(--color-brand-primary)] ${
+                      index === 0 ? "bg-[var(--color-brand-surface)] text-[var(--color-brand-primary)]" : "text-[#58595B]"
                     }`}
                   >
                     {t(section.labelKey)}
@@ -219,7 +219,7 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
                 <button
                   type="button"
                   onClick={() => openShare("https://wa.me/?text=")}
-                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[#E9DAD4] bg-[#FFF5F2] px-4 text-[14px] font-bold text-[#414042] transition hover:border-[#EE4423] hover:text-[#EE4423]"
+                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[var(--color-brand-border)] bg-[var(--color-brand-surface)] px-4 text-[14px] font-bold text-[#414042] transition hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]"
                 >
                   <Share2 className="h-4 w-4" />
                   {t("whatsapp")}
@@ -227,7 +227,7 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
                 <button
                   type="button"
                   onClick={() => openShare("https://t.me/share/url?url=")}
-                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[#E9DAD4] bg-white px-4 text-[14px] font-bold text-[#414042] transition hover:border-[#EE4423] hover:text-[#EE4423]"
+                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[var(--color-brand-border)] bg-white px-4 text-[14px] font-bold text-[#414042] transition hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]"
                 >
                   <Send className="h-4 w-4" />
                   {t("telegram")}
@@ -235,7 +235,7 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
                 <button
                   type="button"
                   onClick={() => openShare("https://www.facebook.com/sharer/sharer.php?u=")}
-                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[#E9DAD4] bg-white px-4 text-[14px] font-bold text-[#414042] transition hover:border-[#EE4423] hover:text-[#EE4423]"
+                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[var(--color-brand-border)] bg-white px-4 text-[14px] font-bold text-[#414042] transition hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]"
                 >
                   <Facebook className="h-4 w-4" />
                   {t("facebook")}
@@ -243,7 +243,7 @@ export default function DoctorProfile({ doctor, relatedDoctors }: Props) {
                 <button
                   type="button"
                   onClick={copyLink}
-                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[#EE4423] bg-[#EE4423] px-4 text-[14px] font-bold text-white shadow-[0px_10px_25px_rgba(238,68,35,0.20)] transition hover:bg-[#d63a1b]"
+                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-[var(--color-brand-primary)] bg-[var(--color-brand-primary)] px-4 text-[14px] font-bold text-white shadow-[0px_10px_25px_rgba(2,132,199,0.20)] transition hover:bg-[var(--color-brand-primary-dark)]"
                 >
                   <Copy className="h-4 w-4" />
                   {t("copy_link")}
@@ -274,8 +274,8 @@ function ListSection({ id, title, items, columns = false }: { id: string; title:
     <ContentSection id={id} title={title}>
       <ul className={columns ? "grid gap-3 md:grid-cols-2" : "space-y-3"}>
         {items.map((item, index) => (
-          <li key={`${item}-${index}`} className="flex gap-3 rounded-[16px] bg-[#FFF5F2] px-4 py-3 text-[14px] font-semibold leading-6 text-[#414042]">
-            <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#EE4423]" />
+          <li key={`${item}-${index}`} className="flex gap-3 rounded-[16px] bg-[var(--color-brand-surface)] px-4 py-3 text-[14px] font-semibold leading-6 text-[#414042]">
+            <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[var(--color-brand-primary)]" />
             <span>{item}</span>
           </li>
         ))}
@@ -287,8 +287,8 @@ function ListSection({ id, title, items, columns = false }: { id: string; title:
 function Fact({ icon, text }: { icon: React.ReactNode; text: string }) {
   if (!text) return null;
   return (
-    <div className="flex min-w-0 items-center gap-2 rounded-full bg-[#FFF5F2] px-4 py-3">
-      <span className="shrink-0 text-[#EE4423]">{icon}</span>
+    <div className="flex min-w-0 items-center gap-2 rounded-full bg-[var(--color-brand-surface)] px-4 py-3">
+      <span className="shrink-0 text-[var(--color-brand-primary)]">{icon}</span>
       <span className="truncate">{text}</span>
     </div>
   );

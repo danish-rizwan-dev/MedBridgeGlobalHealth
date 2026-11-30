@@ -11,7 +11,7 @@ export const cancerData: SpecialityData = {
       "role": "Chairman - Medical & Pediatric Oncology",
       "hospital": "Jaslok Hospital & Sushrut Clinic, Mumbai",
       "initials": "SA",
-      "gradient": "from-pink-500 to-rose-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/365-Dr.-Dipanjan-Panda.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const cancerData: SpecialityData = {
       "role": "Executive Director - Medical Oncology",
       "hospital": "Fortis Memorial Research Institute, Gurugram",
       "initials": "VR",
-      "gradient": "from-rose-600 to-purple-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/438-Dr.-Feroz-Pasha.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const cancerData: SpecialityData = {
       "role": "Chairman - Medical & Pediatric Oncology",
       "hospital": "Medanta - The Medicity, Gurugram",
       "initials": "AV",
-      "gradient": "from-purple-600 to-indigo-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/822-Dr.-Ganesh--Jadhav.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const cancerData: SpecialityData = {
       "role": "Chairman - Max Institute of Cancer Care",
       "hospital": "Max Super Speciality Hospital, New Delhi",
       "initials": "HC",
-      "gradient": "from-pink-600 to-indigo-500",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/295-Dr.-Sameer-Kaul.jpg"
     }
   ],
@@ -378,7 +378,7 @@ export const cancerData: SpecialityData = {
           role: "Председатель - Медицинская и детская онкология",
           hospital: "Jaslok Hospital & Sushrut Clinic, Mumbai",
           initials: "SA",
-          gradient: "from-pink-500 to-rose-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/365-Dr.-Dipanjan-Panda.jpg",
         },
         {
@@ -387,7 +387,7 @@ export const cancerData: SpecialityData = {
           role: "Исполнительный директор - Медицинская онкология",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "VR",
-          gradient: "from-rose-600 to-purple-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/438-Dr.-Feroz-Pasha.jpg",
         },
         {
@@ -396,7 +396,7 @@ export const cancerData: SpecialityData = {
           role: "Председатель - Медицинская и детская онкология",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AV",
-          gradient: "from-purple-600 to-indigo-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/822-Dr.-Ganesh--Jadhav.jpg",
         },
         {
@@ -405,7 +405,7 @@ export const cancerData: SpecialityData = {
           role: "Председатель - Институт онкологии Макса",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "HC",
-          gradient: "from-pink-600 to-indigo-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/295-Dr.-Sameer-Kaul.jpg",
         }
       ],
@@ -575,7 +575,7 @@ export const cancerData: SpecialityData = {
           role: "Rais - Tibbiyot va bolalar onkologiyasi",
           hospital: "Jaslok Hospital & Sushrut Clinic, Mumbai",
           initials: "SA",
-          gradient: "from-pink-500 to-rose-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/365-Dr.-Dipanjan-Panda.jpg",
         },
         {
@@ -584,7 +584,7 @@ export const cancerData: SpecialityData = {
           role: "Ijrochi direktor - Tibbiy onkologiya",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "VR",
-          gradient: "from-rose-600 to-purple-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/438-Dr.-Feroz-Pasha.jpg",
         },
         {
@@ -593,7 +593,7 @@ export const cancerData: SpecialityData = {
           role: "Rais - Tibbiyot va bolalar onkologiyasi",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AV",
-          gradient: "from-purple-600 to-indigo-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/822-Dr.-Ganesh--Jadhav.jpg",
         },
         {
@@ -602,7 +602,7 @@ export const cancerData: SpecialityData = {
           role: "Rais - Maks saraton kasalligini davolash instituti",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "HC",
-          gradient: "from-pink-600 to-indigo-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/295-Dr.-Sameer-Kaul.jpg",
         }
       ],
@@ -772,7 +772,7 @@ export const cancerData: SpecialityData = {
           role: "Төраға – Медициналық және балалар онкологиясы",
           hospital: "Jaslok Hospital & Sushrut Clinic, Mumbai",
           initials: "SA",
-          gradient: "from-pink-500 to-rose-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/365-Dr.-Dipanjan-Panda.jpg",
         },
         {
@@ -781,7 +781,7 @@ export const cancerData: SpecialityData = {
           role: "Атқарушы директор – Медициналық онкология",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "VR",
-          gradient: "from-rose-600 to-purple-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/438-Dr.-Feroz-Pasha.jpg",
         },
         {
@@ -790,7 +790,7 @@ export const cancerData: SpecialityData = {
           role: "Төраға – Медициналық және балалар онкологиясы",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AV",
-          gradient: "from-purple-600 to-indigo-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/822-Dr.-Ganesh--Jadhav.jpg",
         },
         {
@@ -799,7 +799,7 @@ export const cancerData: SpecialityData = {
           role: "Төраға – Макс онкологиялық көмек көрсету институты",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "HC",
-          gradient: "from-pink-600 to-indigo-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/295-Dr.-Sameer-Kaul.jpg",
         }
       ],

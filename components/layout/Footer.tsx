@@ -3,8 +3,9 @@
 import { useState } from "react";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { Facebook, Twitter, Instagram, Youtube, ChevronDown } from "lucide-react";
+import { Facebook, Twitter, Instagram, Youtube, ChevronDown, Phone, MessageCircle } from "lucide-react";
 import { useTranslations } from 'next-intl';
+import { SITE_CONFIG } from "@/lib/site.config";
 
 const FacebookIcon = () => (
   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -36,7 +37,7 @@ const YoutubeIcon = () => (
 );
 
 const ShieldCheckIcon = () => (
-  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-[#EE4423]">
+  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-[var(--color-brand-primary)]">
     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
     <path d="m9 11 2 2 4-4" />
   </svg>
@@ -131,6 +132,7 @@ const PhonePeLogo = () => (
 
 export default function Footer() {
   const t = useTranslations('Footer');
+  const c = useTranslations('Contact');
   const currentYear = new Date().getFullYear();
   const [openSections, setOpenSections] = useState<Record<number, boolean>>({});
 
@@ -212,6 +214,17 @@ export default function Footer() {
               {t('desc')}
             </p>
 
+            <div className="flex flex-col gap-3 text-[14px] font-semibold">
+              <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 text-[var(--color-brand-primary-dark)] hover:text-[var(--color-brand-primary)] transition-colors">
+                <Phone size={17} aria-hidden="true" />
+                <span>{c('call_now')}: {SITE_CONFIG.contact.displayPhone}</span>
+              </a>
+              <a href={SITE_CONFIG.contact.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[var(--color-brand-accent)] hover:text-[var(--color-brand-primary)] transition-colors">
+                <MessageCircle size={18} aria-hidden="true" />
+                {c('whatsapp')}
+              </a>
+            </div>
+
             <nav className="flex gap-6 text-[#58595B]" aria-label="Social Media Links">
               {[
                 { Icon: FacebookIcon, label: "Facebook", href: "https://facebook.com/medbridgeglobalhealth" },
@@ -225,7 +238,7 @@ export default function Footer() {
                   aria-label={`Follow MedBridge Global on ${label}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#EE4423] transition-all hover:scale-110 opacity-80 hover:opacity-100"
+                  className="hover:text-[var(--color-brand-primary)] transition-all hover:scale-110 opacity-80 hover:opacity-100"
                 >
                   <Icon />
                 </a>
@@ -237,7 +250,7 @@ export default function Footer() {
           <div className="flex-1 grid grid-cols-2 xl:grid-cols-4 gap-x-6 gap-y-10 xl:gap-10">
             {footerSections.map((col, idx) => (
               <nav key={idx} aria-labelledby={`footer-col-${idx}`}>
-                <h4 id={`footer-col-${idx}`} className="text-[#EE4423] font-montserrat font-bold text-[18px] xl:text-[24px] mb-4 xl:mb-10">
+                <h4 id={`footer-col-${idx}`} className="text-[var(--color-brand-primary)] font-montserrat font-bold text-[18px] xl:text-[24px] mb-4 xl:mb-10">
                   {col.title}
                 </h4>
                 <ul className="flex flex-col gap-3">
@@ -245,7 +258,7 @@ export default function Footer() {
                     <li key={i}>
                       <Link
                         href={item.href}
-                        className="text-[#58595B] font-montserrat font-semibold text-[14px] xl:text-[17px] hover:text-[#EE4423] transition-colors opacity-90 hover:opacity-100 block break-words"
+                        className="text-[#58595B] font-montserrat font-semibold text-[14px] xl:text-[17px] hover:text-[var(--color-brand-primary)] transition-colors opacity-90 hover:opacity-100 block break-words"
                       >
                         {item.label}
                       </Link>
@@ -341,6 +354,16 @@ export default function Footer() {
           <p className="text-[#58595B] font-montserrat font-medium text-[14px] leading-relaxed max-w-[340px]">
             {t('desc')}
           </p>
+          <div className="flex flex-col items-center gap-3 text-[14px] font-semibold">
+            <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 text-[var(--color-brand-primary-dark)]">
+              <Phone size={17} aria-hidden="true" />
+              <span>{c('call_now')}: {SITE_CONFIG.contact.displayPhone}</span>
+            </a>
+            <a href={SITE_CONFIG.contact.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[var(--color-brand-accent)]">
+              <MessageCircle size={18} aria-hidden="true" />
+              {c('whatsapp')}
+            </a>
+          </div>
         </div>
 
         {/* Social Links */}
@@ -398,7 +421,7 @@ export default function Footer() {
         {/* Copyright */}
         <div className="flex items-center gap-2 text-[#58595B] font-montserrat text-[14px] font-medium opacity-80 mb-6">
           <div className="border border-[#58595B] rounded-full w-5 h-5 flex items-center justify-center text-[10px] font-bold">C</div>
-          <span>Copyright by Triolzs, All rights reserved</span>
+          <span>{t('copyright', { year: currentYear })}</span>
         </div>
       </div>
 
@@ -408,10 +431,10 @@ export default function Footer() {
           {t('copyright', { year: currentYear })}
         </p>
         <div className="flex gap-10">
-          <Link href="/privacy-policy" className="text-[#58595B] text-[14px] font-bold hover:text-[#EE4423] transition-colors">
+          <Link href="/privacy-policy" className="text-[#58595B] text-[14px] font-bold hover:text-[var(--color-brand-primary)] transition-colors">
             {t('privacy')}
           </Link>
-          <Link href="/terms-and-conditions" className="text-[#58595B] text-[14px] font-bold hover:text-[#EE4423] transition-colors">
+          <Link href="/terms-and-conditions" className="text-[#58595B] text-[14px] font-bold hover:text-[var(--color-brand-primary)] transition-colors">
             {t('terms')}
           </Link>
         </div>

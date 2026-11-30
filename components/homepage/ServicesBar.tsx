@@ -23,7 +23,7 @@ export default function ServiceBar() {
     <nav id="services" className="relative w-full flex justify-center px-4 lg:px-0 z-40" aria-label="Quick Services">
 
       {/* --- MOBILE VIEW --- */}
-      <div className="md:hidden absolute top-0 left-1/2 -translate-x-1/2 -translate-y-[55%] w-[300px] h-[300px] bg-[#EE4423]/15 blur-[100px] rounded-full pointer-events-none" style={{ zIndex: -1 }} />
+      <div className="md:hidden absolute top-0 left-1/2 -translate-x-1/2 -translate-y-[55%] w-[300px] h-[300px] bg-[var(--color-brand-primary)]/15 blur-[100px] rounded-full pointer-events-none" style={{ zIndex: -1 }} />
 
       {/* FIXED CONTAINER:
         - Added `absolute left-1/2 -translate-x-1/2` alongside `-translate-y-1/2`.
@@ -41,12 +41,12 @@ export default function ServiceBar() {
           }}
         >
           <div className="relative z-10 flex flex-col gap-[4px] w-[301.11px] h-[278px]">
-            <div className="grid grid-cols-2 gap-[2px] w-full bg-[#EE4423]/20 overflow-hidden" style={{ borderRadius: "21.6px 21.6px 0 0" }}>
+            <div className="grid grid-cols-2 gap-[2px] w-full bg-[var(--color-brand-primary)]/20 overflow-hidden" style={{ borderRadius: "21.6px 21.6px 0 0" }}>
               {mobileTopServices.map((service, idx) => (
                 <Link
                   href={`/${service.slug}`}
                   key={idx}
-                  className="group flex flex-col items-center justify-center bg-white text-center px-2 hover:bg-[#EE4423]"
+                  className="group flex flex-col items-center justify-center bg-white text-center px-2 hover:bg-[var(--color-brand-primary)]"
                   style={{ width: "149.5px", height: "90px" }}
                 >
                   <div className="relative w-7 h-7 mb-1 transition-all group-hover:scale-110 group-hover:brightness-0 group-hover:invert">
@@ -67,7 +67,7 @@ export default function ServiceBar() {
 
             <button
               onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-              className="flex items-center justify-center gap-2 bg-[#EE4423] w-full h-[90px] active:scale-[0.98] px-4 cursor-pointer"
+              className="flex items-center justify-center gap-2 bg-[var(--color-brand-primary)] w-full h-[90px] active:scale-[0.98] px-4 cursor-pointer"
               style={{ borderBottomLeftRadius: "21.6px", borderBottomRightRadius: "21.6px" }}
             >
               <div className="relative w-8 h-8 shrink-0">
@@ -92,7 +92,7 @@ export default function ServiceBar() {
 
       {/* --- TABLET & DESKTOP VIEW --- */}
       <div
-        className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[180px] bg-[#EE4423]/20 blur-[120px] rounded-full pointer-events-none hidden md:block"
+        className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[180px] bg-[var(--color-brand-primary)]/20 blur-[120px] rounded-full pointer-events-none hidden md:block"
         style={{ zIndex: -1 }}
       />
 
@@ -110,7 +110,7 @@ export default function ServiceBar() {
                 <div style={{ backdropFilter: "blur(5px)", clipPath: "url(#bgblur_service_left_clip)", height: "100%", width: "100%" }}></div>
               </foreignObject>
               <rect x="11.5" y="11.5" width="57" height="57" rx="28.5" fill="white" fillOpacity="0.5" stroke="white" strokeWidth="3" />
-              <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="#EE4423" />
+              <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="var(--color-brand-primary)" />
             </g>
             <defs>
               <clipPath id="bgblur_service_left_clip">
@@ -151,7 +151,7 @@ export default function ServiceBar() {
                 <button
                   key={index}
                   onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[#EE4423] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4 cursor-pointer outline-none border-none"
+                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[var(--color-brand-primary)] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4 cursor-pointer outline-none border-none"
                 >
                   {content}
                 </button>
@@ -159,7 +159,7 @@ export default function ServiceBar() {
                 <Link
                   href={`/${service.slug}`}
                   key={index}
-                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[#EE4423] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4"
+                  className="relative flex flex-col lg:flex-row items-center justify-center bg-white/90 group transition-all hover:bg-[var(--color-brand-primary)] flex-1 h-full px-2 lg:px-4 gap-2 lg:gap-4"
                 >
                   {content}
                 </Link>
@@ -180,7 +180,7 @@ export default function ServiceBar() {
                 <div style={{ backdropFilter: "blur(5px)", clipPath: "url(#bgblur_service_right_clip)", height: "100%", width: "100%" }}></div>
               </foreignObject>
               <rect x="11.5" y="11.5" width="57" height="57" rx="28.5" fill="white" fillOpacity="0.5" stroke="white" strokeWidth="3" />
-              <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="#EE4423" />
+              <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="var(--color-brand-primary)" />
             </g>
             <defs>
               <clipPath id="bgblur_service_right_clip">

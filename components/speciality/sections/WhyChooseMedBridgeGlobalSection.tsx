@@ -25,7 +25,7 @@ export default function WhyChooseMedBridgeGlobalSection({ specLang }: WhyChooseM
 
   return (
     <section className="relative w-full overflow-hidden bg-white">
-      <div className="h-[8px] w-full bg-[#EE4423]" aria-hidden="true" />
+      <div className="h-[8px] w-full bg-[var(--color-brand-primary)]" aria-hidden="true" />
 
       <div className="mx-auto grid w-full max-w-[1320px] grid-cols-1 gap-10 px-6 py-12 md:px-10 lg:grid-cols-[590px_1fr] lg:gap-[130px] lg:px-0 lg:py-14">
         <div className="flex flex-col items-start">
@@ -35,7 +35,7 @@ export default function WhyChooseMedBridgeGlobalSection({ specLang }: WhyChooseM
               <br />
               {t("title_line_2")}
               <br />
-              {t("title_line_3_prefix")} <span className="text-[#EE4423]">{careName}?</span>
+              {t("title_line_3_prefix")} <span className="text-[var(--color-brand-primary)]">{careName}?</span>
             </h2>
           </header>
 
@@ -45,7 +45,7 @@ export default function WhyChooseMedBridgeGlobalSection({ specLang }: WhyChooseM
 
           <Link
             href="/contact"
-            className="mt-4 inline-flex items-center gap-3 rounded-full bg-[#EE4423] px-8 py-3 text-sm font-bold text-white transition-all hover:bg-[#d63a1b]"
+            className="mt-4 inline-flex items-center gap-3 rounded-full bg-[var(--color-brand-primary)] px-8 py-3 text-sm font-bold text-white transition-all hover:bg-[var(--color-brand-primary-dark)]"
           >
             {t("contact_now")}
             <span aria-hidden="true">›</span>
@@ -65,7 +65,7 @@ export default function WhyChooseMedBridgeGlobalSection({ specLang }: WhyChooseM
         <div className="flex flex-col gap-8 lg:pt-10">
           {points.map((pointKey) => (
             <article key={pointKey} className="flex gap-4">
-              <span className="mt-[7px] h-[10px] w-[10px] shrink-0 rounded-full bg-[#EE4423]" />
+              <span className="mt-[7px] h-[10px] w-[10px] shrink-0 rounded-full bg-[var(--color-brand-primary)]" />
               <div>
                 <h3 className="text-[17px] font-bold leading-tight text-[#58595B]">
                   {t(`${pointKey}.title`)}

@@ -20,7 +20,7 @@ export const ophthalmologyData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/955-Dr.-Ranjana-Mithal.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const ophthalmologyData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/680-Dr.-Uma-Mallaiah.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const ophthalmologyData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/755-Dr.-L.-R.-Seth.jpg"
     }
   ],
@@ -377,7 +377,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/955-Dr.-Ranjana-Mithal.jpg",
         },
         {
@@ -386,7 +386,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/680-Dr.-Uma-Mallaiah.jpg",
         },
         {
@@ -395,7 +395,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/755-Dr.-L.-R.-Seth.jpg",
         }
       ],
@@ -574,7 +574,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/955-Dr.-Ranjana-Mithal.jpg",
         },
         {
@@ -583,7 +583,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/680-Dr.-Uma-Mallaiah.jpg",
         },
         {
@@ -592,7 +592,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/755-Dr.-L.-R.-Seth.jpg",
         }
       ],
@@ -771,7 +771,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/955-Dr.-Ranjana-Mithal.jpg",
         },
         {
@@ -780,7 +780,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/680-Dr.-Uma-Mallaiah.jpg",
         },
         {
@@ -789,7 +789,7 @@ export const ophthalmologyData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/755-Dr.-L.-R.-Seth.jpg",
         }
       ],

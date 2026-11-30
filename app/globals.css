@@ -4,14 +4,24 @@
   html, body {
     @apply overflow-x-hidden;
   }
+
+  a, button, input, select, textarea {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-brand-primary)] focus-visible:ring-offset-2;
+  }
 }
 
 @theme {
-  /* This defines 'font-montserrat' for Tailwind v4 */
   --font-montserrat: "Montserrat", sans-serif;
 
-  /* Brand Colors */
-  --color-brand-orange: #ee4423;
+  /* Logo-derived MedBridge palette: #0284C7, #0D9488 and #22BAC8. */
+  --color-brand-primary: #0284c7;
+  --color-brand-primary-dark: #0369a1;
+  --color-brand-accent: #0d9488;
+  --color-brand-cyan: #22bac8;
+  --color-brand-surface: #f0f9ff;
+  --color-brand-surface-strong: #e0f2fe;
+  --color-brand-border: #bae6fd;
+  --color-brand-page: #f8fcfe;
 }
 
 @layer components {
@@ -19,10 +29,7 @@
     display: none;
   }
 
-  .navbar-mobile-row {
-    display: flex;
-  }
-
+  .navbar-mobile-row,
   .navbar-mobile-layer {
     display: flex;
   }
@@ -38,38 +45,31 @@
     }
   }
 
-  /* Exact Spec for the Brand Label (23px Bold) */
   .brand-label {
     font-family: var(--font-montserrat);
     font-weight: 700;
     font-size: 23px;
     line-height: 39.19px;
     letter-spacing: -0.38px;
-    color: var(--color-brand-orange);
+    color: var(--color-brand-primary);
   }
 
-  /* Glassmorphism Utility */
   .glass-card {
-    background: rgba(255, 255, 255, 0.45);
+    background: rgba(255, 255, 255, 0.65);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 8px 32px 0 rgba(104, 33, 19, 0.08);
+    border: 1px solid rgba(186, 230, 253, 0.65);
+    box-shadow: 0 8px 32px 0 rgba(3, 105, 161, 0.08);
   }
-}
-@layer components {
+
   .specialty-card-glass {
-    /* Layered background: 
-       1. padding-box (The translucent center)
-       2. border-box (The two gradients for the 3px rim) 
-    */
     background:
-      linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.3))
+      linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.55))
         padding-box,
       linear-gradient(
           39.31deg,
-          rgba(238, 68, 35, 0) 45.41%,
-          rgba(238, 68, 35, 0.4) 113.52%
+          rgba(2, 132, 199, 0) 45.41%,
+          rgba(2, 132, 199, 0.35) 113.52%
         )
         border-box,
       linear-gradient(
@@ -78,27 +78,22 @@
           rgba(255, 255, 255, 0.6) 101.14%
         )
         border-box;
-
     border: 3px solid transparent;
-
-    /* Your requested props */
     backdrop-filter: blur(50px);
     -webkit-backdrop-filter: blur(50px);
-    box-shadow: 10px 20px 30px 0px #43293926;
+    box-shadow: 10px 20px 30px 0 rgba(3, 105, 161, 0.12);
   }
-}
 
-@layer components {
   .service-glass-card {
-    background: rgba(255, 255, 255, 0.45);
+    background: rgba(255, 255, 255, 0.65);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 3px solid transparent;
     border-image-source:
       linear-gradient(
         39.31deg,
-        rgba(238, 68, 35, 0) 45.41%,
-        rgba(238, 68, 35, 0.4) 113.52%
+        rgba(2, 132, 199, 0) 45.41%,
+        rgba(2, 132, 199, 0.35) 113.52%
       ),
       linear-gradient(
         222.62deg,
@@ -106,6 +101,6 @@
         rgba(255, 255, 255, 0.6) 101.14%
       );
     border-image-slice: 1;
-    box-shadow: 0 8px 32px 0 rgba(104, 33, 19, 0.08);
+    box-shadow: 0 8px 32px 0 rgba(3, 105, 161, 0.08);
   }
 }

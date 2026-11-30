@@ -79,10 +79,10 @@ export default function AdvancedTechniques({
           {/* Table Headers - Hidden on mobile for cleaner card UI stack */}
           <div className="hidden lg:grid grid-cols-5 gap-8 border-b border-white/20 pb-4">
             <div className="col-span-2">
-              <span className="text-[#EE4423] font-bold text-[32px] xl:text-[42px] leading-none">{specLang.techniques_label || tShared('techniques')}</span>
+              <span className="text-[var(--color-brand-primary)] font-bold text-[32px] xl:text-[42px] leading-none">{specLang.techniques_label || tShared('techniques')}</span>
             </div>
             <div className="col-span-3">
-              <span className="text-[#EE4423] font-bold text-[32px] xl:text-[42px] leading-none">{specLang.description_label || tShared('description')}</span>
+              <span className="text-[var(--color-brand-primary)] font-bold text-[32px] xl:text-[42px] leading-none">{specLang.description_label || tShared('description')}</span>
             </div>
           </div>
 
@@ -112,7 +112,7 @@ export default function AdvancedTechniques({
       </div>
 
       {/* ─── BOTTOM SECTION: ORANGE COSTS DIV ─── */}
-      <div className="bg-[#EE4423] text-white py-16 sm:py-24 lg:py-32 text-center px-4 relative z-10 pt-20 lg:pt-40 -mt-12 lg:-mt-24">
+      <div className="bg-[var(--color-brand-primary)] text-white py-16 sm:py-24 lg:py-32 text-center px-4 relative z-10 pt-20 lg:pt-40 -mt-12 lg:-mt-24">
         <div className="max-w-[909px] mx-auto flex flex-col gap-4 sm:gap-6">
           <h2 className="font-bold text-2xl sm:text-4xl lg:text-[47px] leading-tight flex flex-col gap-1 sm:gap-2">
             <span>{specLang.costs_title_custom || tShared('affordable_excellence')}</span>

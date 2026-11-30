@@ -85,7 +85,7 @@ export default function Specialities() {
                         {item.title}
                       </span>
                     </div>
-                    <div className="bg-[#58595B] group-hover:bg-[#EE4423] rounded-full p-1 transition-colors">
+                    <div className="bg-[#58595B] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M9 18l6-6-6-6" />
                       </svg>
@@ -110,7 +110,7 @@ export default function Specialities() {
                       {item.title}
                     </span>
                   </div>
-                  <div className="bg-[#58595B] group-hover:bg-[#EE4423] rounded-full p-1 transition-colors">
+                  <div className="bg-[#58595B] group-hover:bg-[var(--color-brand-primary)] rounded-full p-1 transition-colors">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M9 18l6-6-6-6" />
                     </svg>
@@ -128,9 +128,9 @@ export default function Specialities() {
               placeholder={t('search_placeholder')}
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="w-full h-full rounded-full border border-[#EE4423] px-12 focus:outline-none text-sm font-montserrat placeholder:text-gray-400"
+              className="w-full h-full rounded-full border border-[var(--color-brand-primary)] px-12 focus:outline-none text-sm font-montserrat placeholder:text-gray-400"
             />
-            <svg className="absolute left-4 top-1/2 -translate-y-1/2 text-[#EE4423]" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+            <svg className="absolute left-4 top-1/2 -translate-y-1/2 text-[var(--color-brand-primary)]" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
             </svg>
           </div>
@@ -138,7 +138,7 @@ export default function Specialities() {
           {!search && (
             <Link
               href="/speciality"
-              className="flex items-center w-full h-[49px] bg-[#EE4423] rounded-full text-white font-bold pl-[40px] pr-[30px] active:scale-95 transition-all hover:bg-[#d63a1b] whitespace-nowrap"
+              className="flex items-center w-full h-[49px] bg-[var(--color-brand-primary)] rounded-full text-white font-bold pl-[40px] pr-[30px] active:scale-95 transition-all hover:bg-[var(--color-brand-primary-dark)] whitespace-nowrap"
             >
               <span className="mr-3">{t('view_all')}</span>
               <span className="text-xl">›</span>
@@ -153,13 +153,13 @@ export default function Specialities() {
               <Link
                 key={index}
                 href={`/speciality/${item.slug}`}
-                className="group relative flex flex-col items-center justify-center p-4 lg:p-5 xl:p-8 overflow-hidden transition-all duration-500 hover:-translate-y-[8px] hover:shadow-2xl hover:![background:linear-gradient(rgba(255,255,255,0.95),rgba(255,255,255,0.95))_padding-box,#EE4423_border-box] cursor-pointer"
+                className="group relative flex flex-col items-center justify-center p-4 lg:p-5 xl:p-8 overflow-hidden transition-all duration-500 hover:-translate-y-[8px] hover:shadow-2xl hover:![background:linear-gradient(rgba(255,255,255,0.95),rgba(255,255,255,0.95))_padding-box,var(--color-brand-primary)_border-box] cursor-pointer"
                 style={{
                   borderRadius: "32px",
                   border: "3px solid transparent",
                   background: `
                     linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.72)) padding-box,
-                    linear-gradient(39.31deg, rgba(255, 255, 255, 0.05) 45.41%, rgba(255, 173, 157, 0.6) 93.87%) border-box,
+                    linear-gradient(39.31deg, rgba(255, 255, 255, 0.05) 45.41%, rgba(34, 186, 200, 0.6) 93.87%) border-box,
                     linear-gradient(222.62deg, rgba(255, 255, 255, 0.2) 14.53%, rgba(255, 255, 255, 0.8) 101.14%) border-box
                   `,
                   boxShadow: "10px 24px 50px 0px rgba(67, 41, 57, 0.1)",
@@ -175,10 +175,10 @@ export default function Specialities() {
                     className="object-contain"
                   />
                 </div>
-                <h3 className="relative z-20 text-[#414042] text-[18px] lg:text-[22px] font-bold font-montserrat mb-4 group-hover:text-[#EE4423] transition-colors leading-tight text-center">
+                <h3 className="relative z-20 text-[#414042] text-[18px] lg:text-[22px] font-bold font-montserrat mb-4 group-hover:text-[var(--color-brand-primary)] transition-colors leading-tight text-center">
                   {item.title}
                 </h3>
-                <div className="relative z-20 text-[14px] font-bold text-gray-400 group-hover:text-[#EE4423] transition-all flex items-center gap-1">
+                <div className="relative z-20 text-[14px] font-bold text-gray-400 group-hover:text-[var(--color-brand-primary)] transition-all flex items-center gap-1">
                   {t('know_more')} <span>›</span>
                 </div>
               </Link>
@@ -188,7 +188,7 @@ export default function Specialities() {
           <div className="flex justify-center mt-12 lg:mt-16">
             <Link
               href="/speciality"
-              className="group relative z-20 flex items-center gap-3 px-8 lg:px-10 py-3 lg:py-4 rounded-full bg-[#EE4423] text-white font-bold text-base lg:text-lg hover:bg-[#d63a1b] transition-all"
+              className="group relative z-20 flex items-center gap-3 px-8 lg:px-10 py-3 lg:py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-base lg:text-lg hover:bg-[var(--color-brand-primary-dark)] transition-all"
             >
               {t('view_all')}
               <span className="text-xl transition-transform duration-300 group-hover:translate-x-2">

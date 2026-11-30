@@ -102,8 +102,8 @@ export default function ProcessFlow() {
               {/* Dashed Arrow (Centered in the gap) */}
               {idx < processSteps.length - 1 && (
                  <div className="w-[80px] flex items-center justify-center px-4">
-                   <div className="w-full h-0 border-t-2 border-dashed border-[#EE4423] relative">
-                     <div className="absolute right-[-4px] top-[-6px] border-t-[6px] border-l-[8px] border-b-[6px] border-transparent border-l-[#EE4423]" />
+                   <div className="w-full h-0 border-t-2 border-dashed border-[var(--color-brand-primary)] relative">
+                     <div className="absolute right-[-4px] top-[-6px] border-t-[6px] border-l-[8px] border-b-[6px] border-transparent border-l-[var(--color-brand-primary)]" />
                    </div>
                  </div>
               )}
@@ -176,7 +176,7 @@ function ProcessCard({ step }: { step: any }) {
         className="relative h-[176px] p-[1px] rounded-[40px] shadow-[0px_10px_30px_rgba(0,0,0,0.03)] transition-all"
         style={{
           width: isWider ? 'var(--wider-card-w, 312px)' : 'var(--standard-card-w, 200px)',
-          background: 'linear-gradient(39.31deg, rgba(238, 68, 35, 0) 45.41%, rgba(238, 68, 35, 0.4) 113.52%), linear-gradient(222.62deg, rgba(255, 255, 255, 0) 14.53%, rgba(255, 255, 255, 0.75) 101.14%)'
+          background: 'linear-gradient(39.31deg, rgba(2, 132, 199, 0) 45.41%, rgba(2, 132, 199, 0.4) 113.52%), linear-gradient(222.62deg, rgba(255, 255, 255, 0) 14.53%, rgba(255, 255, 255, 0.75) 101.14%)'
         }}
       >
         <style jsx>{`

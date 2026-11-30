@@ -220,7 +220,7 @@ export default function ConsultationModal() {
       />
 
       {/* Modal Container */}
-      <div className="relative z-10 w-full max-w-[550px] bg-white rounded-[28px] shadow-[0px_20px_50px_rgba(238,68,35,0.15)] overflow-visible border border-gray-100 flex flex-col animate-in zoom-in duration-200">
+      <div className="relative z-10 w-full max-w-[550px] bg-white rounded-[28px] shadow-[0px_20px_50px_rgba(2,132,199,0.15)] overflow-visible border border-gray-100 flex flex-col animate-in zoom-in duration-200">
         
         {/* Header */}
         <div className="flex items-center justify-between px-6 pt-5 pb-3 border-b border-gray-50 flex-shrink-0">
@@ -239,7 +239,7 @@ export default function ConsultationModal() {
         {/* Success Screen */}
         {isSuccess ? (
           <div className="flex flex-col items-center justify-center text-center p-10 flex-grow">
-            <div className="w-24 h-24 bg-[#EE4423]/10 text-[#EE4423] rounded-full flex items-center justify-center mb-6 scale-in duration-300">
+            <div className="w-24 h-24 bg-[var(--color-brand-primary)]/10 text-[var(--color-brand-primary)] rounded-full flex items-center justify-center mb-6 scale-in duration-300">
               <Check size={44} strokeWidth={3} />
             </div>
             <h4 className="font-montserrat font-bold text-[22px] text-[#444444] mb-3">
@@ -250,7 +250,7 @@ export default function ConsultationModal() {
             </p>
             <button
               onClick={() => setIsOpen(false)}
-              className="bg-[#EE4423] text-white px-10 py-3.5 rounded-full font-montserrat font-bold text-[16px] transition-transform active:scale-95 shadow-[0px_10px_20px_rgba(238,68,35,0.2)] hover:bg-[#d63a1b]"
+              className="bg-[var(--color-brand-primary)] text-white px-10 py-3.5 rounded-full font-montserrat font-bold text-[16px] transition-transform active:scale-95 shadow-[0px_10px_20px_rgba(2,132,199,0.2)] hover:bg-[var(--color-brand-primary-dark)]"
             >
               {t.successClose}
             </button>
@@ -273,10 +273,10 @@ export default function ConsultationModal() {
                     setName(e.target.value);
                     if (errors.name) setErrors(prev => ({ ...prev, name: "" }));
                   }}
-                  className={`w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.name ? 'border-[#EE4423]' : 'border-gray-200'} focus:border-[#EE4423] focus:bg-white transition-all outline-none font-montserrat text-[14px] font-medium text-[#444444]`}
+                  className={`w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.name ? 'border-[var(--color-brand-primary)]' : 'border-gray-200'} focus:border-[var(--color-brand-primary)] focus:bg-white transition-all outline-none font-montserrat text-[14px] font-medium text-[#444444]`}
                 />
               </div>
-              {errors.name && <span className="text-[11px] font-semibold text-[#EE4423] px-2">{errors.name}</span>}
+              {errors.name && <span className="text-[11px] font-semibold text-[var(--color-brand-primary)] px-2">{errors.name}</span>}
             </div>
 
             {/* Email Input */}
@@ -290,10 +290,10 @@ export default function ConsultationModal() {
                     setEmail(e.target.value);
                     if (errors.email) setErrors(prev => ({ ...prev, email: "" }));
                   }}
-                  className={`w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.email ? 'border-[#EE4423]' : 'border-gray-200'} focus:border-[#EE4423] focus:bg-white transition-all outline-none font-montserrat text-[14px] font-medium text-[#444444]`}
+                  className={`w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.email ? 'border-[var(--color-brand-primary)]' : 'border-gray-200'} focus:border-[var(--color-brand-primary)] focus:bg-white transition-all outline-none font-montserrat text-[14px] font-medium text-[#444444]`}
                 />
               </div>
-              {errors.email && <span className="text-[11px] font-semibold text-[#EE4423] px-2">{errors.email}</span>}
+              {errors.email && <span className="text-[11px] font-semibold text-[var(--color-brand-primary)] px-2">{errors.email}</span>}
             </div>
 
             {/* Phone Input with Custom Dropdown */}
@@ -308,7 +308,7 @@ export default function ConsultationModal() {
                       setCountrySearch("");
                       setIsAgeDropdownOpen(false);
                     }}
-                    className={`flex items-center justify-center gap-1.5 h-[48px] min-w-[70px] px-3 rounded-[16px] bg-[#F9FAFB] border ${errors.phone ? 'border-[#EE4423]' : 'border-gray-200'} hover:border-[#EE4423] transition-all`}
+                    className={`flex items-center justify-center gap-1.5 h-[48px] min-w-[70px] px-3 rounded-[16px] bg-[#F9FAFB] border ${errors.phone ? 'border-[var(--color-brand-primary)]' : 'border-gray-200'} hover:border-[var(--color-brand-primary)] transition-all`}
                   >
                     <span className="font-montserrat text-[13px] font-bold leading-none text-[#444444] tracking-normal">
                       {selectedCountry.flag}
@@ -326,7 +326,7 @@ export default function ConsultationModal() {
                           onChange={(e) => setCountrySearch(e.target.value)}
                           placeholder="Search country or code"
                           autoFocus
-                          className="w-full h-10 px-3 rounded-xl bg-[#F9FAFB] border border-gray-200 focus:border-[#EE4423] focus:bg-white transition-all outline-none font-montserrat text-[13px] font-medium text-[#444444]"
+                          className="w-full h-10 px-3 rounded-xl bg-[#F9FAFB] border border-gray-200 focus:border-[var(--color-brand-primary)] focus:bg-white transition-all outline-none font-montserrat text-[13px] font-medium text-[#444444]"
                         />
                       </div>
                       <div className="max-h-[230px] overflow-y-auto">
@@ -358,7 +358,7 @@ export default function ConsultationModal() {
                 </div>
 
                 {/* Country Code & Phone Number Field */}
-                <div className="flex-1 flex items-center relative rounded-[16px] bg-[#F9FAFB] border border-gray-200 focus-within:border-[#EE4423] focus-within:bg-white overflow-hidden transition-all">
+                <div className="flex-1 flex items-center relative rounded-[16px] bg-[#F9FAFB] border border-gray-200 focus-within:border-[var(--color-brand-primary)] focus-within:bg-white overflow-hidden transition-all">
                   <span className="pl-4 pr-1 font-montserrat font-bold text-[12px] text-[#444444] select-none">
                     {selectedCountry.code}
                   </span>
@@ -374,7 +374,7 @@ export default function ConsultationModal() {
                   />
                 </div>
               </div>
-              {errors.phone && <span className="text-[11px] font-semibold text-[#EE4423] px-2">{errors.phone}</span>}
+              {errors.phone && <span className="text-[11px] font-semibold text-[var(--color-brand-primary)] px-2">{errors.phone}</span>}
             </div>
 
             {/* Custom Age Range Dropdown */}
@@ -385,7 +385,7 @@ export default function ConsultationModal() {
                   setIsAgeDropdownOpen(!isAgeDropdownOpen);
                   setIsCountryDropdownOpen(false);
                 }}
-                    className={`flex items-center justify-between w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.age ? 'border-[#EE4423]' : 'border-gray-200'} focus:border-[#EE4423] hover:border-[#EE4423] transition-all text-left font-montserrat text-[14px] font-medium text-[#444444]`}
+                    className={`flex items-center justify-between w-full h-[48px] px-5 rounded-[16px] bg-[#F9FAFB] border ${errors.age ? 'border-[var(--color-brand-primary)]' : 'border-gray-200'} focus:border-[var(--color-brand-primary)] hover:border-[var(--color-brand-primary)] transition-all text-left font-montserrat text-[14px] font-medium text-[#444444]`}
               >
                 <span className={ageRange ? "text-[#444444]" : "text-gray-400"}>
                   {ageRange || t.ageRangeLabel}
@@ -411,7 +411,7 @@ export default function ConsultationModal() {
                   ))}
                 </div>
               )}
-              {errors.age && <span className="text-[11px] font-semibold text-[#EE4423] px-2">{errors.age}</span>}
+              {errors.age && <span className="text-[11px] font-semibold text-[var(--color-brand-primary)] px-2">{errors.age}</span>}
             </div>
 
             {/* Medical Requirement Textarea */}
@@ -424,16 +424,16 @@ export default function ConsultationModal() {
                   if (errors.message) setErrors(prev => ({ ...prev, message: "" }));
                 }}
                 rows={3}
-                className={`w-full min-h-[104px] p-4 rounded-[16px] bg-[#F9FAFB] border ${errors.message ? 'border-[#EE4423]' : 'border-gray-200'} focus:border-[#EE4423] focus:bg-white transition-all outline-none font-montserrat text-[14px] font-medium text-[#444444] resize-none`}
+                className={`w-full min-h-[104px] p-4 rounded-[16px] bg-[#F9FAFB] border ${errors.message ? 'border-[var(--color-brand-primary)]' : 'border-gray-200'} focus:border-[var(--color-brand-primary)] focus:bg-white transition-all outline-none font-montserrat text-[14px] font-medium text-[#444444] resize-none`}
               />
-              {errors.message && <span className="text-[11px] font-semibold text-[#EE4423] px-2">{errors.message}</span>}
+              {errors.message && <span className="text-[11px] font-semibold text-[var(--color-brand-primary)] px-2">{errors.message}</span>}
             </div>
 
             {/* Submit Button */}
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full h-[52px] bg-[#EE4423] hover:bg-[#d63a1b] text-white font-montserrat font-bold text-[16px] rounded-[18px] transition-all flex items-center justify-center gap-2 active:scale-[0.98] disabled:opacity-75 disabled:pointer-events-none shadow-[0px_10px_25px_rgba(238,68,35,0.25)] flex-shrink-0 mt-1"
+              className="w-full h-[52px] bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-dark)] text-white font-montserrat font-bold text-[16px] rounded-[18px] transition-all flex items-center justify-center gap-2 active:scale-[0.98] disabled:opacity-75 disabled:pointer-events-none shadow-[0px_10px_25px_rgba(2,132,199,0.25)] flex-shrink-0 mt-1"
             >
               {isSubmitting ? (
                 <>

@@ -137,7 +137,7 @@ export default function FeaturedDestination() {
                     className="object-contain"
                   />
                 </div>
-                <span className="text-[#58595B] font-montserrat font-bold text-center text-[16px] px-2 leading-tight transition-colors duration-500 group-hover:text-[#EE4423]">
+                <span className="text-[#58595B] font-montserrat font-bold text-center text-[16px] px-2 leading-tight transition-colors duration-500 group-hover:text-[var(--color-brand-primary)]">
                   {dest.name}
                 </span>
 
@@ -160,7 +160,7 @@ export default function FeaturedDestination() {
                   <div style={{ backdropFilter: "blur(5px)", clipPath: "url(#bgblur_dest_left_clip_hf)", height: "100%", width: "100%" }}></div>
                 </foreignObject>
                 <rect x="11.5" y="11.5" width="57" height="57" rx="28.5" fill="white" fillOpacity="0.5" stroke="white" strokeWidth="3" />
-                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="#EE4423" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="var(--color-brand-primary)" />
               </g>
               <defs>
                 <clipPath id="bgblur_dest_left_clip_hf">
@@ -180,7 +180,7 @@ export default function FeaturedDestination() {
                   <div style={{ backdropFilter: "blur(5px)", clipPath: "url(#bgblur_dest_right_clip_hf)", height: "100%", width: "100%" }}></div>
                 </foreignObject>
                 <rect x="11.5" y="11.5" width="57" height="57" rx="28.5" fill="white" fillOpacity="0.5" stroke="white" strokeWidth="3" />
-                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="#EE4423" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="var(--color-brand-primary)" />
               </g>
               <defs>
                 <clipPath id="bgblur_dest_right_clip_hf">

@@ -41,7 +41,7 @@ export default function ModelOfCare() {
     <section className="relative flex flex-col items-center bg-white md:bg-white mx-auto py-10 md:py-16 w-full max-w-[1355px] px-0 md:px-0">
 
       {/* ORANGE BACKGROUND: Kept original 450px height for mobile, expanded for tablets */}
-      <div className="absolute inset-x-0 bg-[#EE4423] lg:hidden -top-12 h-[450px] md:h-[520px]" />
+      <div className="absolute inset-x-0 bg-[var(--color-brand-primary)] lg:hidden -top-12 h-[450px] md:h-[520px]" />
 
       {/* DESKTOP HEADER */}
       <header className="hidden lg:flex items-center justify-center border-2 border-[#58595B] rounded-full mb-20 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
@@ -69,7 +69,7 @@ export default function ModelOfCare() {
           <svg width="100%" height="100%" viewBox="0 0 1200 600" fill="none" preserveAspectRatio="none">
             <path
               d="M 0 300 Q 75 300, 150 360 C 220 360, 280 250, 380 250 S 530 360, 600 360 S 720 250, 820 250 S 980 360, 1050 360 Q 1125 360, 1200 300"
-              stroke="#EE4423"
+              stroke="var(--color-brand-primary)"
               strokeWidth="2"
               strokeDasharray="10 10"
               className="opacity-20"
@@ -80,8 +80,8 @@ export default function ModelOfCare() {
                 cx={step.circlePos.cx}
                 cy={step.circlePos.cy}
                 r={activeIndex === idx ? "10" : "8"}
-                fill={activeIndex === idx ? "#EE4423" : "white"}
-                stroke="#EE4423"
+                fill={activeIndex === idx ? "var(--color-brand-primary)" : "white"}
+                stroke="var(--color-brand-primary)"
                 strokeWidth="2"
                 className="transition-all duration-300"
               />
@@ -139,7 +139,7 @@ export default function ModelOfCare() {
               >
                 <div className="flex items-center justify-between">
                   <span
-                    className={`font-montserrat font-bold text-[16px] md:text-[18px] leading-tight flex-1 transition-colors duration-300 ${isHighlighted ? 'text-[#EE4423]' : 'text-[#58595B]'}`}
+                    className={`font-montserrat font-bold text-[16px] md:text-[18px] leading-tight flex-1 transition-colors duration-300 ${isHighlighted ? 'text-[var(--color-brand-primary)]' : 'text-[#58595B]'}`}
                   >
                     {step.title}
                   </span>
@@ -192,7 +192,7 @@ function Card({ title, desc, isMobile, knowMoreText }: { title: string; desc: st
 
       <Link
         href="/speciality"
-        className="flex items-center justify-center bg-[#EE4423] text-white rounded-[50px] font-bold transition-all active:scale-95 md:hover:scale-105 shadow-md"
+        className="flex items-center justify-center bg-[var(--color-brand-primary)] text-white rounded-[50px] font-bold transition-all active:scale-95 md:hover:scale-105 shadow-md"
         style={{ width: "159.36px", height: "40px", gap: "10px" }}
       >
         <span className="text-[14px] md:text-[16px]">{knowMoreText}</span>

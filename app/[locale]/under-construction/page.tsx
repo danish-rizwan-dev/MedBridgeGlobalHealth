@@ -12,7 +12,7 @@ export default function UnderConstructionPage() {
     <main className="min-h-screen flex flex-col items-center justify-center bg-white px-6 text-center">
       <div className="max-w-[520px]">
         <div
-          className="w-20 h-20 rounded-full bg-[#EE4423]/10 flex items-center justify-center mx-auto mb-8"
+          className="w-20 h-20 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center mx-auto mb-8"
           aria-hidden="true"
         >
           <span className="text-4xl">🚧</span>
@@ -27,13 +27,13 @@ export default function UnderConstructionPage() {
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
             href="/"
-            className="px-8 py-3 bg-[#EE4423] text-white font-bold rounded-full hover:bg-[#d63a1b] transition-all"
+            className="px-8 py-3 bg-[var(--color-brand-primary)] text-white font-bold rounded-full hover:bg-[var(--color-brand-primary-dark)] transition-all"
           >
             Back to Home
           </Link>
           <Link
             href="/speciality"
-            className="px-8 py-3 border-2 border-[#EE4423] text-[#EE4423] font-bold rounded-full hover:bg-[#EE4423] hover:text-white transition-all"
+            className="px-8 py-3 border-2 border-[var(--color-brand-primary)] text-[var(--color-brand-primary)] font-bold rounded-full hover:bg-[var(--color-brand-primary)] hover:text-white transition-all"
           >
             View Specialities
           </Link>

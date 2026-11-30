@@ -72,7 +72,7 @@ export default function PatientVideos({ videos }: { videos?: VideoItem[] }) {
               onClick={() => setActiveVideoId(video.id)}
               className="flex-[0_0_85%] md:flex-[0_0_50%] lg:flex-[0_0_25%] min-w-0 px-2 group"
             >
-              <div className="relative overflow-hidden bg-gray-100 shadow-md text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#EE4423] w-full aspect-[9/16] rounded-[32px]">
+              <div className="relative overflow-hidden bg-gray-100 shadow-md text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[var(--color-brand-primary)] w-full aspect-[9/16] rounded-[32px]">
                 <Image
                   src={`https://img.youtube.com/vi/${video.id}/maxresdefault.jpg`}
                   alt="Patient Video"
@@ -118,14 +118,14 @@ export default function PatientVideos({ videos }: { videos?: VideoItem[] }) {
         <button
           onClick={scrollPrev}
           disabled={prevBtnDisabled}
-          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${prevBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[#EE4423] hover:bg-gray-50"}`}
+          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${prevBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-primary)] hover:bg-gray-50"}`}
         >
           <ChevronLeft size={28} strokeWidth={2.5} />
         </button>
         <button
           onClick={scrollNext}
           disabled={nextBtnDisabled}
-          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${nextBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[#EE4423] hover:bg-gray-50"}`}
+          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${nextBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-primary)] hover:bg-gray-50"}`}
         >
           <ChevronRight size={28} strokeWidth={2.5} />
         </button>

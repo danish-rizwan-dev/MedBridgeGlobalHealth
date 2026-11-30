@@ -20,20 +20,20 @@ export async function generateMetadata({
 
 const SectionIcon = ({ type }: { type: string }) => {
   switch (type) {
-    case 'who_we_are': return <Users className="w-6 h-6 text-[#EE4423]" />;
-    case 'info_collect': return <Database className="w-6 h-6 text-[#EE4423]" />;
-    case 'usage': return <Eye className="w-6 h-6 text-[#EE4423]" />;
-    case 'disclaimer': return <AlertCircle className="w-6 h-6 text-[#EE4423]" />;
-    case 'sharing': return <ExternalLink className="w-6 h-6 text-[#EE4423]" />;
-    case 'cookies': return <Cookie className="w-6 h-6 text-[#EE4423]" />;
-    case 'security': return <Lock className="w-6 h-6 text-[#EE4423]" />;
-    case 'links': return <ExternalLink className="w-6 h-6 text-[#EE4423]" />;
-    case 'international': return <Globe className="w-6 h-6 text-[#EE4423]" />;
-    case 'rights': return <UserCheck className="w-6 h-6 text-[#EE4423]" />;
-    case 'children': return <Users className="w-6 h-6 text-[#EE4423]" />;
-    case 'changes': return <FileText className="w-6 h-6 text-[#EE4423]" />;
-    case 'contact': return <MessageCircle className="w-6 h-6 text-[#EE4423]" />;
-    default: return <Info className="w-6 h-6 text-[#EE4423]" />;
+    case 'who_we_are': return <Users className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'info_collect': return <Database className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'usage': return <Eye className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'disclaimer': return <AlertCircle className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'sharing': return <ExternalLink className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'cookies': return <Cookie className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'security': return <Lock className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'links': return <ExternalLink className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'international': return <Globe className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'rights': return <UserCheck className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'children': return <Users className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'changes': return <FileText className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    case 'contact': return <MessageCircle className="w-6 h-6 text-[var(--color-brand-primary)]" />;
+    default: return <Info className="w-6 h-6 text-[var(--color-brand-primary)]" />;
   }
 };
 
@@ -71,7 +71,7 @@ export default async function PrivacyPolicyPage({
           
           {/* Simple Header */}
           <header className="mb-16 border-b border-gray-100 pb-12">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#EE4423]/5 text-[#EE4423] rounded-full font-bold text-xs uppercase tracking-wider mb-6">
+            <div className="inline-flex items-center gap-2 px-3 py-1 bg-[var(--color-brand-primary)]/5 text-[var(--color-brand-primary)] rounded-full font-bold text-xs uppercase tracking-wider mb-6">
               <Shield size={14} />
               {t('legal_info_label')}
             </div>
@@ -99,7 +99,7 @@ export default async function PrivacyPolicyPage({
                     className="scroll-mt-32"
                   >
                     <h2 className="text-2xl md:text-3xl font-bold text-[#202124] mb-6 flex items-center gap-3">
-                      <span className="w-8 h-8 rounded-lg bg-[#EE4423]/10 flex items-center justify-center">
+                      <span className="w-8 h-8 rounded-lg bg-[var(--color-brand-primary)]/10 flex items-center justify-center">
                         <SectionIcon type={section} />
                       </span>
                       {data.title}
@@ -120,7 +120,7 @@ export default async function PrivacyPolicyPage({
                           <ul className="space-y-3 mb-6">
                             {sub.items.map((item, i) => (
                               <li key={i} className="flex gap-3 text-[#58595B] text-lg">
-                                <span className="text-[#EE4423] font-bold">•</span>
+                                <span className="text-[var(--color-brand-primary)] font-bold">•</span>
                                 <span>{item}</span>
                               </li>
                             ))}

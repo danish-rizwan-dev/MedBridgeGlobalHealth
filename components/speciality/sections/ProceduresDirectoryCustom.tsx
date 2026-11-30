@@ -52,13 +52,13 @@ export default function ProceduresDirectoryCustom({ procedures: propProcedures }
       {/* Header Container with Input Field */}
       <div className="max-w-[1320px] mx-auto px-4 mb-6 md:mb-8">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-          <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-[#EE4423] font-montserrat leading-tight">
+          <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-[var(--color-brand-primary)] font-montserrat leading-tight">
             {tShared('procedures_directory')}
           </h2>
 
           {/* Search Field Box */}
-          <div className="relative w-full md:w-[376px] h-[49px] rounded-full border border-[#EE4423] bg-white flex-shrink-0 shadow-sm">
-            <div className="absolute right-0 top-0 w-[49px] h-[49px] bg-[#EE4423] rounded-full flex items-center justify-center text-white z-10">
+          <div className="relative w-full md:w-[376px] h-[49px] rounded-full border border-[var(--color-brand-primary)] bg-white flex-shrink-0 shadow-sm">
+            <div className="absolute right-0 top-0 w-[49px] h-[49px] bg-[var(--color-brand-primary)] rounded-full flex items-center justify-center text-white z-10">
               <Search size={18} strokeWidth={2.5} />
             </div>
             <input
@@ -77,7 +77,7 @@ export default function ProceduresDirectoryCustom({ procedures: propProcedures }
         <div
           className="pl-4 pr-3 sm:pl-6 sm:pr-6 py-6 sm:py-10 flex flex-col h-[400px] md:h-[462px] rounded-[32px] sm:rounded-[50px] shadow-[0px_15px_25px_0px_rgba(67,41,57,0.02)]"
           style={{
-            background: 'linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(238, 68, 35, 0.08) 100%)',
+            background: 'linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(2, 132, 199, 0.08) 100%)',
           }}
         >
           {/* UNIVERSAL SCROLLABLE GRID CONTAINER:

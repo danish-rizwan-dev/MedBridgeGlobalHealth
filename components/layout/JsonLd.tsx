@@ -1,7 +1,8 @@
 
 import {useTranslations, useLocale} from 'next-intl';
+import { SITE_CONFIG } from "@/lib/site.config";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://medbridgeglobalhealth.com";
+const SITE_URL = SITE_CONFIG.url;
 
 export default function JsonLd() {
   const t = useTranslations();
@@ -34,12 +35,21 @@ export default function JsonLd() {
         "url": `${SITE_URL}/${locale}`,
         "logo": {
           "@type": "ImageObject",
-          "url": `${SITE_URL}/images/medbridgeglobalhealth_logo.png`,
-          "width": 193,
-          "height": 65
+          "url": `${SITE_URL}${SITE_CONFIG.logo}`,
+          "width": 1600,
+          "height": 409,
+          "caption": SITE_CONFIG.name
         },
         "image": `${SITE_URL}/images/sections/hero/doctor.png`,
         "description": description,
+        "telephone": SITE_CONFIG.contact.telephone,
+        "founder": {
+          "@type": "Person",
+          "name": SITE_CONFIG.founder.name,
+          "jobTitle": t('Leadership.founder_title'),
+          "description": t('Leadership.founder_bio_1'),
+          "image": `${SITE_URL}${encodeURI(SITE_CONFIG.founder.image)}`
+        },
         "medicalSpecialty": [
           t('Footer.links.cardiac'), 
           t('Footer.links.cancer'), 
@@ -58,7 +68,8 @@ export default function JsonLd() {
           {
             "@type": "ContactPoint",
             "contactType": "customer service",
-            "email": "info@medbridgeglobalhealth.com",
+            "telephone": SITE_CONFIG.contact.telephone,
+            "url": SITE_CONFIG.contact.whatsappHref,
             "areaServed": ["IN", "US", "GB", "AE", "SA", "NG", "KE", "UZ", "RU", "KZ"],
             "availableLanguage": ["English", "Russian", "Kazakh", "Uzbek"]
           }

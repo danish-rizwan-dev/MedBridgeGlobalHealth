@@ -11,7 +11,7 @@ export const neuroData: SpecialityData = {
       "role": "Executive Director - Neurosurgery",
       "hospital": "Fortis Memorial Research Institute, Gurugram",
       "initials": "SV",
-      "gradient": "from-purple-500 to-indigo-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/616-Dr.-Pranav-Kumar.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const neuroData: SpecialityData = {
       "role": "Chairman - Neurosurgery & Spine Surgery",
       "hospital": "Max Super Speciality Hospital, New Delhi",
       "initials": "BW",
-      "gradient": "from-violet-500 to-purple-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/817-Dr.-Sudhir-Tyagi.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const neuroData: SpecialityData = {
       "role": "Chairman - Department of Neurosurgery",
       "hospital": "Fortis Hospital, Okhla, New Delhi",
       "initials": "RP",
-      "gradient": "from-purple-600 to-rose-500",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/193-Dr.-Sogani-Shani-Kumar.jpg"
     }
   ],
@@ -378,7 +378,7 @@ export const neuroData: SpecialityData = {
           role: "Исполнительный директор - Нейрохирургия",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "SV",
-          gradient: "from-purple-500 to-indigo-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/616-Dr.-Pranav-Kumar.jpg",
         },
         {
@@ -396,7 +396,7 @@ export const neuroData: SpecialityData = {
           role: "Председатель - нейрохирургия и хирургия позвоночника",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "BW",
-          gradient: "from-violet-500 to-purple-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/817-Dr.-Sudhir-Tyagi.jpg",
         },
         {
@@ -405,7 +405,7 @@ export const neuroData: SpecialityData = {
           role: "Председатель - кафедра нейрохирургии",
           hospital: "Fortis Hospital, Okhla, New Delhi",
           initials: "RP",
-          gradient: "from-purple-600 to-rose-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/193-Dr.-Sogani-Shani-Kumar.jpg",
         }
       ],
@@ -575,7 +575,7 @@ export const neuroData: SpecialityData = {
           role: "Ijrochi direktor - Neyroxirurgiya",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "SV",
-          gradient: "from-purple-500 to-indigo-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/616-Dr.-Pranav-Kumar.jpg",
         },
         {
@@ -593,7 +593,7 @@ export const neuroData: SpecialityData = {
           role: "Rais - Neyroxirurgiya va orqa miya jarrohligi",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "BW",
-          gradient: "from-violet-500 to-purple-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/817-Dr.-Sudhir-Tyagi.jpg",
         },
         {
@@ -602,7 +602,7 @@ export const neuroData: SpecialityData = {
           role: "Rais - Neyroxirurgiya kafedrasi",
           hospital: "Fortis Hospital, Okhla, New Delhi",
           initials: "RP",
-          gradient: "from-purple-600 to-rose-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/193-Dr.-Sogani-Shani-Kumar.jpg",
         }
       ],
@@ -772,7 +772,7 @@ export const neuroData: SpecialityData = {
           role: "Атқарушы директор – нейрохирургия",
           hospital: "Fortis Memorial Research Institute, Gurugram",
           initials: "SV",
-          gradient: "from-purple-500 to-indigo-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/616-Dr.-Pranav-Kumar.jpg",
         },
         {
@@ -790,7 +790,7 @@ export const neuroData: SpecialityData = {
           role: "Төраға – нейрохирургия және омыртқа хирургиясы",
           hospital: "Max Super Speciality Hospital, New Delhi",
           initials: "BW",
-          gradient: "from-violet-500 to-purple-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/817-Dr.-Sudhir-Tyagi.jpg",
         },
         {
@@ -799,7 +799,7 @@ export const neuroData: SpecialityData = {
           role: "Төраға – нейрохирургия кафедрасы",
           hospital: "Fortis Hospital, Okhla, New Delhi",
           initials: "RP",
-          gradient: "from-purple-600 to-rose-500",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/193-Dr.-Sogani-Shani-Kumar.jpg",
         }
       ],

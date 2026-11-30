@@ -5,6 +5,7 @@ import Image from "next/image";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useTranslations, useLocale } from 'next-intl';
+import { SITE_CONFIG } from "@/lib/site.config";
 
 /**
  * FounderSection Component
@@ -33,13 +34,14 @@ export default function FounderSection() {
 
   const leaders = [
     {
-      name: t('faisal_name'),
-      title: t('faisal_title'),
-      image: "/images/sections/leadership/faisal-iqbal.svg",
+      name: t('founder_name'),
+      title: t('founder_title'),
+      image: SITE_CONFIG.founder.image,
       bio: [
-        t('faisal_bio_1'),
-        t('faisal_bio_2'),
-        t('faisal_bio_3')
+        t('founder_bio_1'),
+        t('founder_bio_2'),
+        t('founder_bio_3'),
+        t('founder_bio_4')
       ]
     },
     {
@@ -72,9 +74,9 @@ export default function FounderSection() {
 
   return (
     <section
-      className="relative w-full bg-[#F14E2F] pt-12 pb-16 lg:pt-16 lg:pb-24 overflow-hidden font-montserrat"
+      className="relative w-full bg-gradient-to-br from-[var(--color-brand-primary-dark)] via-[var(--color-brand-primary)] to-[var(--color-brand-accent)] pt-12 pb-16 lg:pt-16 lg:pb-24 overflow-hidden font-montserrat"
       id="leadership"
-      aria-label="Leadership Team"
+      aria-label={t('title')}
     >
       {/* ================= PREMIUM DECORATIVE STROKE ================= */}
       <div
@@ -114,17 +116,18 @@ export default function FounderSection() {
           </div>
         </header>
 
-        {/* ================= LEADER 1: FAISAL IQBAL ================= */}
+        {/* ================= FOUNDER: ABDUL MALIK KHAN ================= */}
         <div className="w-full flex flex-col items-center mb-12 lg:mb-[100px]">
           <article className="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-8 xl:gap-[76px] w-full">
             {/* Portrait Image */}
             <div className="relative flex-shrink-0 order-1 lg:order-2">
-              <div className="relative w-[300px] h-[360px] lg:w-[365px] lg:h-[441px] border-[5px] border-white/40 rounded-tr-[60px] lg:rounded-tr-[80px] rounded-bl-[60px] lg:rounded-bl-[80px] p-2 bg-white/10 shadow-2xl">
-                <div className="relative w-full h-full overflow-hidden rounded-tr-[50px] lg:rounded-tr-[70px] rounded-bl-[50px] lg:rounded-bl-[70px]">
+              <div className="relative w-[300px] sm:w-[340px] lg:w-[400px] max-w-full aspect-square border-[5px] border-white/50 rounded-[40px] lg:rounded-[56px] p-2 bg-white/10 shadow-2xl shadow-[#07598540]">
+                <div className="relative w-full h-full overflow-hidden rounded-[30px] lg:rounded-[44px] bg-[var(--color-brand-surface)]">
                   <Image
                     src={leaders[0].image}
-                    alt={leaders[0].name}
+                    alt={t('founder_photo_alt')}
                     fill
+                    sizes="(max-width: 640px) 300px, (max-width: 1024px) 340px, 400px"
                     className="object-cover"
                     priority
                   />
@@ -137,10 +140,13 @@ export default function FounderSection() {
               <h3 className="text-3xl lg:text-[34px] xl:text-[42px] font-bold leading-tight mb-2">
                 {leaders[0].name}
               </h3>
-              <p className="text-lg lg:text-[19px] xl:text-[23px] font-bold mb-6 text-white/90">
+              <p className="text-lg lg:text-[19px] xl:text-[23px] font-bold mb-3 text-white/90">
                 {leaders[0].title}
               </p>
-              <div className="flex flex-col gap-4 lg:gap-6 text-sm lg:text-[17px] font-medium lg:font-semibold leading-relaxed">
+              <p className="inline-flex rounded-full border border-white/40 bg-white/15 px-4 py-1.5 mb-6 text-sm lg:text-base font-bold text-white">
+                {t('founder_experience', { years: SITE_CONFIG.founder.experienceYears })}
+              </p>
+              <div className="flex flex-col gap-4 text-sm lg:text-[16px] font-medium leading-relaxed">
                 {leaders[0].bio.map((para, i) => (
                   <p key={i}>{para}</p>
                 ))}
@@ -219,7 +225,7 @@ function ExpertiseCard({ card }: { card: any }) {
   return (
     <div className={`bg-white rounded-[40px] pt-[30px] pb-[30px] px-[20px] shadow-xl flex flex-col w-full lg:w-[280px] xl:w-[323px] min-h-[319px] ${isEn ? 'lg:h-[319px]' : 'h-auto'}`}>
       <div className="flex items-center gap-[16px] mb-4">
-        <div className="w-[45px] h-[45px] lg:w-[52px] lg:h-[52px] bg-[#F14E2F] rounded-full flex items-center justify-center shrink-0 shadow-lg">
+        <div className="w-[45px] h-[45px] lg:w-[52px] lg:h-[52px] bg-[var(--color-brand-primary)] rounded-full flex items-center justify-center shrink-0 shadow-lg">
           <Image src={card.icon} alt={card.title} width={26} height={26} className="invert brightness-0" />
         </div>
         <h4 className={`text-[#333] font-bold leading-tight ${isEn ? 'text-lg lg:text-[22px]' : 'text-base lg:text-[19px]'}`}>

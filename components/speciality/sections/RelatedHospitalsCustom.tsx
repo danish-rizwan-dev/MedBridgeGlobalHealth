@@ -75,7 +75,7 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
                     <div className="flex items-center gap-4 text-[#58595B] text-[13px] font-semibold my-1">
                       <div className="flex items-center gap-1">
                         <svg width="11" height="14" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path d="M6 0C2.68629 0 0 2.68629 0 6C0 10.5 6 15 6 15C6 15 12 10.5 12 6C12 2.68629 9.31371 0 6 0ZM6 8.25C4.75736 8.25 3.75 7.24264 3.75 6C3.75 4.75736 4.75736 3.75 6 3.75C7.24264 3.75 8.25 4.75736 8.25 6C8.25 7.24264 7.24264 8.25 6 8.25Z" fill="#EE4423"/>
+                          <path d="M6 0C2.68629 0 0 2.68629 0 6C0 10.5 6 15 6 15C6 15 12 10.5 12 6C12 2.68629 9.31371 0 6 0ZM6 8.25C4.75736 8.25 3.75 7.24264 3.75 6C3.75 4.75736 4.75736 3.75 6 3.75C7.24264 3.75 8.25 4.75736 8.25 6C8.25 7.24264 7.24264 8.25 6 8.25Z" fill="var(--color-brand-primary)"/>
                         </svg>
                         <span>{hospital.city.split(',')[0]}</span>
                       </div>
@@ -93,11 +93,11 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
 
                     <button
                       onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-                      className="font-bold text-[13px] text-[#EE4423] font-montserrat flex items-center gap-1 justify-center active:scale-95 transition-transform cursor-pointer"
+                      className="font-bold text-[13px] text-[var(--color-brand-primary)] font-montserrat flex items-center gap-1 justify-center active:scale-95 transition-transform cursor-pointer"
                     >
                       {tShared('enquire_now')} 
                       <svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg" className="ml-0.5">
-                        <path d="M1 9L5 5L1 1" stroke="#EE4423" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                        <path d="M1 9L5 5L1 1" stroke="var(--color-brand-primary)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                       </svg>
                     </button>
                   </div>
@@ -135,7 +135,7 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
                 <div className="flex items-center gap-6 text-[#58595B] text-[14px] font-semibold">
                   <div className="flex items-center gap-1">
                     <svg width="12" height="15" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M6 0C2.68629 0 0 2.68629 0 6C0 10.5 6 15 6 15C6 15 12 10.5 12 6C12 2.68629 9.31371 0 6 0ZM6 8.25C4.75736 8.25 3.75 7.24264 3.75 6C3.75 4.75736 4.75736 3.75 6 3.75C7.24264 3.75 8.25 4.75736 8.25 6C8.25 7.24264 7.24264 8.25 6 8.25Z" fill="#EE4423"/>
+                      <path d="M6 0C2.68629 0 0 2.68629 0 6C0 10.5 6 15 6 15C6 15 12 10.5 12 6C12 2.68629 9.31371 0 6 0ZM6 8.25C4.75736 8.25 3.75 7.24264 3.75 6C3.75 4.75736 4.75736 3.75 6 3.75C7.24264 3.75 8.25 4.75736 8.25 6C8.25 7.24264 7.24264 8.25 6 8.25Z" fill="var(--color-brand-primary)"/>
                     </svg>
                     <span>{hospital.city.split(',')[0]}</span>
                   </div>
@@ -153,11 +153,11 @@ export default function RelatedHospitalsCustom({ hospitals }: RelatedHospitalsCu
 
                 <button
                   onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-                  className="font-bold text-[13px] text-[#EE4423] font-montserrat flex items-center gap-1 justify-center hover:translate-x-0.5 transition-transform duration-200 cursor-pointer"
+                  className="font-bold text-[13px] text-[var(--color-brand-primary)] font-montserrat flex items-center gap-1 justify-center hover:translate-x-0.5 transition-transform duration-200 cursor-pointer"
                 >
                   {tShared('enquire_now')} 
                   <svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg" className="ml-1">
-                    <path d="M1 9L5 5L1 1" stroke="#EE4423" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M1 9L5 5L1 1" stroke="var(--color-brand-primary)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
                 </button>
               </div>

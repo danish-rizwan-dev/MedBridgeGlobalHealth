@@ -76,7 +76,7 @@ export default function SpecialityFAQ({
 
             <a
               href="#enquire-section"
-              className="bg-[#EE4423] text-white px-8 py-3.5 rounded-full flex items-center justify-center gap-3 font-bold shadow-lg transition-transform hover:scale-[1.03] active:scale-[0.98] w-full text-center"
+              className="bg-[var(--color-brand-primary)] text-white px-8 py-3.5 rounded-full flex items-center justify-center gap-3 font-bold shadow-lg transition-transform hover:scale-[1.03] active:scale-[0.98] w-full text-center"
             >
               <Calendar size={18} strokeWidth={2.5} />
               <span>{bookButton}</span>
@@ -101,15 +101,15 @@ export default function SpecialityFAQ({
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className="relative w-full flex items-center justify-between p-6 lg:p-7 text-left z-10 transition-colors group"
                 >
-                  <span className="text-[#414042] font-bold text-[18px] lg:text-[20px] pr-4 group-hover:text-[#EE4423] transition-colors leading-snug">
+                  <span className="text-[#414042] font-bold text-[18px] lg:text-[20px] pr-4 group-hover:text-[var(--color-brand-primary)] transition-colors leading-snug">
                     {faq.question}
                   </span>
 
-                  <div className="shrink-0 w-6 h-6 flex items-center justify-center rounded-full bg-gray-50 group-hover:bg-[#EE4423]/10 transition-colors">
+                  <div className="shrink-0 w-6 h-6 flex items-center justify-center rounded-full bg-gray-50 group-hover:bg-[var(--color-brand-primary)]/10 transition-colors">
                     {isOpen ? (
-                      <X size={14} className="text-[#EE4423] transition-transform duration-300 rotate-90" strokeWidth={3} />
+                      <X size={14} className="text-[var(--color-brand-primary)] transition-transform duration-300 rotate-90" strokeWidth={3} />
                     ) : (
-                      <Plus size={14} className="text-[#58595B] group-hover:text-[#EE4423] transition-transform duration-300" strokeWidth={3} />
+                      <Plus size={14} className="text-[#58595B] group-hover:text-[var(--color-brand-primary)] transition-transform duration-300" strokeWidth={3} />
                     )}
                   </div>
                 </button>

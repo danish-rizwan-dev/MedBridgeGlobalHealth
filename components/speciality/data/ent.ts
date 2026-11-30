@@ -20,7 +20,7 @@ export const entData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/717-Dr.-P.-L.-Dhingra.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const entData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/644-Dr.-Sabir-Husain-Ansari.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const entData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/590-Dr.-Ameet-Kishore.jpg"
     }
   ],
@@ -377,7 +377,7 @@ export const entData: SpecialityData = {
           role: "Senior Consultant Specialist",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/717-Dr.-P.-L.-Dhingra.jpg",
         },
         {
@@ -386,7 +386,7 @@ export const entData: SpecialityData = {
           role: "Senior Consultant Specialist",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/644-Dr.-Sabir-Husain-Ansari.jpg",
         },
         {
@@ -395,7 +395,7 @@ export const entData: SpecialityData = {
           role: "Senior Consultant Specialist",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/590-Dr.-Ameet-Kishore.jpg",
         }
       ],
@@ -574,7 +574,7 @@ export const entData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/717-Dr.-P.-L.-Dhingra.jpg",
         },
         {
@@ -583,7 +583,7 @@ export const entData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/644-Dr.-Sabir-Husain-Ansari.jpg",
         },
         {
@@ -592,7 +592,7 @@ export const entData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/590-Dr.-Ameet-Kishore.jpg",
         }
       ],
@@ -771,7 +771,7 @@ export const entData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/717-Dr.-P.-L.-Dhingra.jpg",
         },
         {
@@ -780,7 +780,7 @@ export const entData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/644-Dr.-Sabir-Husain-Ansari.jpg",
         },
         {
@@ -789,7 +789,7 @@ export const entData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/590-Dr.-Ameet-Kishore.jpg",
         }
       ],

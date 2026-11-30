@@ -9,9 +9,10 @@ import {getMessages, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 import ConsultationModal from "@/components/homepage/ConsultationModal";
+import { SITE_CONFIG } from "@/lib/site.config";
 
 const montserrat = Montserrat({
-  subsets: ["latin"],
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
   weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-montserrat",
@@ -23,7 +24,7 @@ export function generateStaticParams() {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#EE4423",
+  themeColor: "#0284C7",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -126,7 +127,7 @@ export async function generateMetadata({
 }
 
 // ─── Replace with your actual GA4 Measurement ID from analytics.google.com ──
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://medbridgeglobalhealth.com";
+const SITE_URL = SITE_CONFIG.url;
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "";
 
 export default async function RootLayout({

@@ -11,7 +11,7 @@ export const gastroData: SpecialityData = {
       "role": "Chairman - Gastrosciences & Endoscopy",
       "hospital": "Medanta - The Medicity, Gurugram",
       "initials": "RS",
-      "gradient": "from-amber-500 to-orange-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/465-Dr.-Yogesh-Batra.jpg"
     },
     {
@@ -20,7 +20,7 @@ export const gastroData: SpecialityData = {
       "role": "Chairman - GI Surgery & GI Oncology",
       "hospital": "Medanta - The Medicity, Gurugram",
       "initials": "AC",
-      "gradient": "from-orange-600 to-yellow-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/358-Dr.-Hitendra-K-Garg.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const gastroData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/216-Dr.-Deepak-Govil.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const gastroData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/185-Dr.-Nikhil-Agrawal.jpg"
     }
   ],
@@ -378,7 +378,7 @@ export const gastroData: SpecialityData = {
           role: "Председатель - гастронауки и эндоскопия",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "RS",
-          gradient: "from-amber-500 to-orange-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/465-Dr.-Yogesh-Batra.jpg",
         },
         {
@@ -387,7 +387,7 @@ export const gastroData: SpecialityData = {
           role: "Председатель отделения желудочно-кишечной хирургии и желудочно-кишечной онкологии",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AC",
-          gradient: "from-orange-600 to-yellow-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/358-Dr.-Hitendra-K-Garg.jpg",
         },
         {
@@ -396,7 +396,7 @@ export const gastroData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/216-Dr.-Deepak-Govil.jpg",
         },
         {
@@ -405,7 +405,7 @@ export const gastroData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/185-Dr.-Nikhil-Agrawal.jpg",
         }
       ],
@@ -575,7 +575,7 @@ export const gastroData: SpecialityData = {
           role: "Rais - Gastrosciences & Endoskopiya",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "RS",
-          gradient: "from-amber-500 to-orange-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/465-Dr.-Yogesh-Batra.jpg",
         },
         {
@@ -584,7 +584,7 @@ export const gastroData: SpecialityData = {
           role: "Rais - GI jarrohlik va GI onkologiyasi",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AC",
-          gradient: "from-orange-600 to-yellow-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/358-Dr.-Hitendra-K-Garg.jpg",
         },
         {
@@ -593,7 +593,7 @@ export const gastroData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/216-Dr.-Deepak-Govil.jpg",
         },
         {
@@ -602,7 +602,7 @@ export const gastroData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/185-Dr.-Nikhil-Agrawal.jpg",
         }
       ],
@@ -772,7 +772,7 @@ export const gastroData: SpecialityData = {
           role: "Chairman - Gastrosciences & Endoscopy",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "RS",
-          gradient: "from-amber-500 to-orange-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/465-Dr.-Yogesh-Batra.jpg",
         },
         {
@@ -781,7 +781,7 @@ export const gastroData: SpecialityData = {
           role: "Chairman - GI Surgery & GI Oncology",
           hospital: "Medanta - The Medicity, Gurugram",
           initials: "AC",
-          gradient: "from-orange-600 to-yellow-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/358-Dr.-Hitendra-K-Garg.jpg",
         },
         {
@@ -790,7 +790,7 @@ export const gastroData: SpecialityData = {
           role: "Senior Consultant Specialist",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/216-Dr.-Deepak-Govil.jpg",
         },
         {
@@ -799,7 +799,7 @@ export const gastroData: SpecialityData = {
           role: "Senior Consultant Specialist",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/185-Dr.-Nikhil-Agrawal.jpg",
         }
       ],

@@ -2,12 +2,14 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { Link } from "@/i18n/routing";
-import { Mail, Phone, MapPin, Clock, Send, CheckCircle } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, Send, CheckCircle, MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { SITE_CONFIG } from "@/lib/site.config";
 
 export default function ContactPageContent({ locale }: { locale: string }) {
   const t = useTranslations("Navbar");
+  const c = useTranslations("Contact");
+  const p = useTranslations("ContactPage");
   const o = useTranslations("OurOffices");
 
   const [formData, setFormData] = useState({
@@ -31,13 +33,11 @@ export default function ContactPageContent({ locale }: { locale: string }) {
   const offices = [
     {
       city: o("uzbekistan"),
-      phones: ["+998 78 555 11 71", "+998 99 929 11 66"],
       address: o("tashkent_addr"),
       qr: "/images/sections/our-offices/qr-toshkent.svg",
     },
     {
       city: o("kazakhstan"),
-      phones: ["+777 688 414 93", "+7777 884 14 93"],
       address: o("shymkent_addr"),
       qr: "/images/sections/our-offices/qr-qozogiston.png",
     },
@@ -46,14 +46,14 @@ export default function ContactPageContent({ locale }: { locale: string }) {
   const contactSchema = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    name: "Contact MedBridge Global Health",
-    url: `https://medbridgeglobalhealth.com/${locale}/contact`,
-    description: "Get in touch with MedBridge Global Health for affordable medical treatment in India.",
+    name: p("metadata_title"),
+    url: `${SITE_CONFIG.url}/${locale}/contact`,
+    description: p("metadata_description"),
     mainEntity: {
       "@type": "MedicalOrganization",
-      name: "MedBridge Global Health",
-      url: "https://medbridgeglobalhealth.com",
-      email: "info@medbridgeglobalhealth.com",
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.url,
+      telephone: SITE_CONFIG.contact.telephone,
       address: {
         "@type": "PostalAddress",
         addressLocality: "New Delhi",
@@ -70,17 +70,16 @@ export default function ContactPageContent({ locale }: { locale: string }) {
       />
 
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-[#EE4423] to-[#d63a1b] text-white py-20 lg:py-28 px-6 text-center overflow-hidden">
+      <section className="relative bg-gradient-to-br from-[var(--color-brand-primary-dark)] via-[var(--color-brand-primary)] to-[var(--color-brand-accent)] text-white py-20 lg:py-28 px-6 text-center overflow-hidden">
         <div className="absolute inset-0 opacity-10" aria-hidden="true">
           <div className="absolute top-[-50%] left-[-50%] w-[200%] h-[200%] bg-[radial-gradient(circle_at_center,#fff_0%,transparent_70%)]" />
         </div>
         <div className="relative z-10 max-w-[800px] mx-auto">
           <h1 className="text-3xl lg:text-[52px] font-bold font-montserrat leading-tight mb-4">
-            Get in Touch
+            {p("hero_title")}
           </h1>
           <p className="text-lg lg:text-xl opacity-90 max-w-[600px] mx-auto font-medium">
-            Our medical coordinators are ready to help you find the best hospital
-            and treatment plan in India.
+            {p("hero_subtitle")}
           </p>
         </div>
       </section>
@@ -88,32 +87,37 @@ export default function ContactPageContent({ locale }: { locale: string }) {
       {/* Contact Cards */}
       <section className="max-w-[1100px] mx-auto px-6 -mt-12 relative z-20">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
-            <div className="w-14 h-14 rounded-full bg-[#EE4423]/10 flex items-center justify-center mb-4">
-              <Mail className="w-6 h-6 text-[#EE4423]" />
+          <a
+            href={SITE_CONFIG.contact.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-[var(--color-brand-border)] hover:shadow-xl transition-shadow"
+          >
+            <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
+              <MessageCircle className="w-6 h-6 text-[var(--color-brand-accent)]" />
             </div>
-            <h3 className="text-[#414042] font-bold text-lg mb-2">Email</h3>
-            <a href="mailto:info@medbridgeglobalhealth.com" className="text-[#EE4423] font-medium hover:underline">
-              info@medbridgeglobalhealth.com
+            <h2 className="text-[#414042] font-bold text-lg mb-2">{c("whatsapp")}</h2>
+            <span className="text-[var(--color-brand-primary-dark)] font-medium hover:underline">
+              {p("whatsapp_description")}
+            </span>
+          </a>
+
+          <div className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-[var(--color-brand-border)] hover:shadow-xl transition-shadow">
+            <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
+              <Phone className="w-6 h-6 text-[var(--color-brand-primary)]" />
+            </div>
+            <h2 className="text-[#414042] font-bold text-lg mb-2">{c("phone")}</h2>
+            <a href={SITE_CONFIG.contact.phoneHref} className="text-[var(--color-brand-primary-dark)] font-medium hover:underline">
+              {SITE_CONFIG.contact.displayPhone}
             </a>
           </div>
 
-          <div className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
-            <div className="w-14 h-14 rounded-full bg-[#EE4423]/10 flex items-center justify-center mb-4">
-              <Phone className="w-6 h-6 text-[#EE4423]" />
+          <div className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-[var(--color-brand-border)] hover:shadow-xl transition-shadow">
+            <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
+              <MapPin className="w-6 h-6 text-[var(--color-brand-primary)]" />
             </div>
-            <h3 className="text-[#414042] font-bold text-lg mb-2">Phone</h3>
-            <a href="tel:+998785551171" className="text-[#EE4423] font-medium hover:underline">
-              +998 78 555 11 71
-            </a>
-          </div>
-
-          <div className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
-            <div className="w-14 h-14 rounded-full bg-[#EE4423]/10 flex items-center justify-center mb-4">
-              <MapPin className="w-6 h-6 text-[#EE4423]" />
-            </div>
-            <h3 className="text-[#414042] font-bold text-lg mb-2">Head Office</h3>
-            <p className="text-[#58595B] font-medium">MedBridge Global Health, New Delhi, India</p>
+            <h2 className="text-[#414042] font-bold text-lg mb-2">{p("head_office")}</h2>
+            <p className="text-[#58595B] font-medium">{p("head_office_address")}</p>
           </div>
         </div>
       </section>
@@ -124,16 +128,16 @@ export default function ContactPageContent({ locale }: { locale: string }) {
           {/* Left - Office Locations */}
           <div>
             <h2 className="text-[#58595B] font-bold text-2xl lg:text-3xl font-montserrat mb-8">
-              Our Offices
+              {o("title")}
             </h2>
 
             <div className="space-y-8">
-              {offices.map((office, idx) => (
+              {offices.map((office) => (
                 <div
-                  key={idx}
-                  className="bg-[#F9FAFB] rounded-[24px] p-6 lg:p-8 border border-gray-100"
+                  key={office.city}
+                  className="bg-[var(--color-brand-page)] rounded-[24px] p-6 lg:p-8 border border-[var(--color-brand-border)]"
                 >
-                  <h3 className="text-[#EE4423] font-bold text-xl lg:text-2xl mb-4">
+                  <h3 className="text-[var(--color-brand-primary-dark)] font-bold text-xl lg:text-2xl mb-4">
                     {office.city}
                   </h3>
 
@@ -141,29 +145,24 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                     <div className="relative w-[100px] h-[100px] shrink-0 bg-white rounded-[10px] p-2 shadow-sm border border-gray-100">
                       <Image
                         src={office.qr}
-                        alt={`${office.city} QR`}
+                        alt={p("qr_alt", { city: office.city })}
                         fill
                         className="object-contain p-1"
                       />
                     </div>
 
-                    <div className="flex flex-col gap-3">
+                    <div className="flex flex-col gap-3 min-w-0">
                       <div className="flex items-start gap-2">
-                        <Phone className="w-4 h-4 text-[#EE4423] mt-1 shrink-0" />
-                        <div className="flex flex-col">
-                          {office.phones.map((phone, i) => (
-                            <a
-                              key={i}
-                              href={`tel:${phone.replace(/\s/g, "")}`}
-                              className="text-[#58595B] font-medium hover:text-[#EE4423] transition-colors"
-                            >
-                              {phone}
-                            </a>
-                          ))}
-                        </div>
+                        <Phone className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
+                        <a
+                          href={SITE_CONFIG.contact.phoneHref}
+                          className="text-[#58595B] font-medium hover:text-[var(--color-brand-primary-dark)] transition-colors break-words"
+                        >
+                          {SITE_CONFIG.contact.displayPhone}
+                        </a>
                       </div>
                       <div className="flex items-start gap-2">
-                        <MapPin className="w-4 h-4 text-[#EE4423] mt-1 shrink-0" />
+                        <MapPin className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
                         <p className="text-[#58595B] font-medium">{office.address}</p>
                       </div>
                     </div>
@@ -172,13 +171,11 @@ export default function ContactPageContent({ locale }: { locale: string }) {
               ))}
             </div>
 
-            <div className="mt-8 bg-[#F9FAFB] rounded-[24px] p-6 lg:p-8 border border-gray-100">
-              <h3 className="text-[#414042] font-bold text-lg mb-3">Working Hours</h3>
+            <div className="mt-8 bg-[var(--color-brand-page)] rounded-[24px] p-6 lg:p-8 border border-[var(--color-brand-border)]">
+              <h3 className="text-[#414042] font-bold text-lg mb-3">{p("working_hours")}</h3>
               <div className="flex items-start gap-2">
-                <Clock className="w-4 h-4 text-[#EE4423] mt-1 shrink-0" />
-                <p className="text-[#58595B] font-medium">
-                  Monday - Saturday: 9:00 AM - 6:00 PM (IST)
-                </p>
+                <Clock className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
+                <p className="text-[#58595B] font-medium">{p("working_hours_value")}</p>
               </div>
             </div>
           </div>
@@ -186,89 +183,90 @@ export default function ContactPageContent({ locale }: { locale: string }) {
           {/* Right - Contact Form */}
           <div>
             <h2 className="text-[#58595B] font-bold text-2xl lg:text-3xl font-montserrat mb-4">
-              Send Us a Message
+              {p("form_title")}
             </h2>
-            <p className="text-[#58595B] font-medium mb-8">
-              Fill in the form below and our medical coordinators will get back to you within 24 hours.
-            </p>
+            <p className="text-[#58595B] font-medium mb-8">{p("form_subtitle")}</p>
 
             {submitted ? (
-              <div className="bg-green-50 rounded-[24px] p-10 text-center border border-green-100">
+              <div className="bg-green-50 rounded-[24px] p-10 text-center border border-green-100" role="status">
                 <CheckCircle className="w-16 h-16 text-green-500 mx-auto mb-4" />
-                <h3 className="text-[#414042] font-bold text-xl mb-2">Message Sent!</h3>
-                <p className="text-[#58595B] font-medium">
-                  Thank you for reaching out. Our senior medical coordinators will contact you within 24 hours.
-                </p>
+                <h3 className="text-[#414042] font-bold text-xl mb-2">{p("success_title")}</h3>
+                <p className="text-[#58595B] font-medium">{p("success_text")}</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div>
-                  <label className="block text-[#58595B] font-semibold text-sm mb-1.5">
-                    Full Name
+                  <label htmlFor="contact-name" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                    {p("full_name")}
                   </label>
                   <input
+                    id="contact-name"
                     type="text"
                     required
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-1 focus:ring-[#EE4423] transition-all"
-                    placeholder="Your full name"
+                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
+                    placeholder={p("full_name_placeholder")}
                   />
                 </div>
 
                 <div>
-                  <label className="block text-[#58595B] font-semibold text-sm mb-1.5">
-                    Email Address
+                  <label htmlFor="contact-email" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                    {p("email_address")}
                   </label>
                   <input
+                    id="contact-email"
                     type="email"
                     required
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-1 focus:ring-[#EE4423] transition-all"
-                    placeholder="your@email.com"
+                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
+                    placeholder={p("email_placeholder")}
                   />
                 </div>
 
                 <div>
-                  <label className="block text-[#58595B] font-semibold text-sm mb-1.5">
-                    Phone Number
+                  <label htmlFor="contact-phone" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                    {c("phone")}
                   </label>
                   <input
+                    id="contact-phone"
                     type="tel"
                     required
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-1 focus:ring-[#EE4423] transition-all"
-                    placeholder="+1234567890"
+                    className="w-full px-4 py-3.5 rounded-full border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all"
+                    placeholder={p("phone_placeholder")}
                   />
                 </div>
 
                 <div>
-                  <label className="block text-[#58595B] font-semibold text-sm mb-1.5">
-                    Message
+                  <label htmlFor="contact-message" className="block text-[#58595B] font-semibold text-sm mb-1.5">
+                    {p("message")}
                   </label>
                   <textarea
+                    id="contact-message"
                     required
                     rows={4}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-[20px] border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-1 focus:ring-[#EE4423] transition-all resize-none"
-                    placeholder="Tell us about your medical needs..."
+                    className="w-full px-4 py-3.5 rounded-[20px] border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-1 focus:ring-[var(--color-brand-primary)] transition-all resize-none"
+                    placeholder={p("message_placeholder")}
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-[#EE4423] text-white font-bold rounded-full hover:bg-[#d63a1b] transition-all active:scale-[0.98] disabled:opacity-70 cursor-pointer border-none"
+                  aria-busy={loading}
+                  className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-[var(--color-brand-primary-dark)] text-white font-bold rounded-full hover:bg-[#075985] transition-all active:scale-[0.98] disabled:opacity-70 cursor-pointer border-none"
                 >
                   {loading ? (
-                    <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                    <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" aria-label={p("sending")} />
                   ) : (
                     <>
                       <Send className="w-4 h-4" />
-                      Send Message
+                      {p("send_message")}
                     </>
                   )}
                 </button>
@@ -279,26 +277,35 @@ export default function ContactPageContent({ locale }: { locale: string }) {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#EE4423] text-white py-16 px-6 text-center">
+      <section className="bg-gradient-to-r from-[var(--color-brand-primary-dark)] to-[#0F766E] text-white py-16 px-6 text-center">
         <h2 className="text-2xl lg:text-3xl font-bold font-montserrat mb-4">
-          Need Immediate Assistance?
+          {p("immediate_title")}
         </h2>
         <p className="text-lg opacity-90 max-w-[600px] mx-auto mb-8 font-medium">
-          Call us directly or request a callback and our team will reach out to you promptly.
+          {p("immediate_text")}
         </p>
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
           <a
-            href="tel:+998785551171"
-            className="inline-flex items-center gap-2 px-10 py-4 bg-white text-[#EE4423] font-bold rounded-full hover:bg-gray-100 transition-all"
+            href={SITE_CONFIG.contact.phoneHref}
+            className="inline-flex items-center gap-2 px-8 py-4 bg-white text-[var(--color-brand-primary-dark)] font-bold rounded-full hover:bg-gray-100 transition-all"
           >
             <Phone className="w-5 h-5" />
-            +998 78 555 11 71
+            {SITE_CONFIG.contact.displayPhone}
+          </a>
+          <a
+            href={SITE_CONFIG.contact.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all"
+          >
+            <MessageCircle className="w-5 h-5" />
+            {c("whatsapp")}
           </a>
           <button
             onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
-            className="inline-flex items-center gap-2 px-10 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all cursor-pointer"
           >
-            Request Call Back
+            {t("request_call")}
           </button>
         </div>
       </section>

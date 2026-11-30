@@ -20,7 +20,7 @@ export const plasticData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/103-Dr.-Shahin-Nooreyezdan.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const plasticData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/834-Dr.-Prateek-Arora.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const plasticData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/532-Dr.-Pradeep-Chowbey.jpg"
     }
   ],
@@ -377,7 +377,7 @@ export const plasticData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/103-Dr.-Shahin-Nooreyezdan.jpg",
         },
         {
@@ -386,7 +386,7 @@ export const plasticData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/834-Dr.-Prateek-Arora.jpg",
         },
         {
@@ -395,7 +395,7 @@ export const plasticData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/532-Dr.-Pradeep-Chowbey.jpg",
         }
       ],
@@ -574,7 +574,7 @@ export const plasticData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/103-Dr.-Shahin-Nooreyezdan.jpg",
         },
         {
@@ -583,7 +583,7 @@ export const plasticData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/834-Dr.-Prateek-Arora.jpg",
         },
         {
@@ -592,7 +592,7 @@ export const plasticData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/532-Dr.-Pradeep-Chowbey.jpg",
         }
       ],
@@ -771,7 +771,7 @@ export const plasticData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/103-Dr.-Shahin-Nooreyezdan.jpg",
         },
         {
@@ -780,7 +780,7 @@ export const plasticData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/834-Dr.-Prateek-Arora.jpg",
         },
         {
@@ -789,7 +789,7 @@ export const plasticData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/532-Dr.-Pradeep-Chowbey.jpg",
         }
       ],

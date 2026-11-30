@@ -130,7 +130,7 @@ export default function MedBridgeGlobalNetwork() {
                   <div style={{ backdropFilter: "blur(5px)", clipPath: "url(#bgblur_network_left_clip)", height: "100%", width: "100%" }}></div>
                 </foreignObject>
                 <rect x="11.5" y="11.5" width="57" height="57" rx="28.5" fill="white" fillOpacity="0.5" stroke="white" strokeWidth="3" />
-                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="#EE4423" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="var(--color-brand-primary)" />
               </g>
               <defs>
                 <clipPath id="bgblur_network_left_clip">
@@ -151,7 +151,7 @@ export default function MedBridgeGlobalNetwork() {
                   <div style={{ backdropFilter: "blur(5px)", clipPath: "url(#bgblur_network_right_clip)", height: "100%", width: "100%" }}></div>
                 </foreignObject>
                 <rect x="11.5" y="11.5" width="57" height="57" rx="28.5" fill="white" fillOpacity="0.5" stroke="white" strokeWidth="3" />
-                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="#EE4423" />
+                <path fillRule="evenodd" clipRule="evenodd" d="M34.7071 37.7071L41.3417 31.0726L43 32.731L37.1946 38.5363L43 44.3417L41.3417 46L34.7071 39.3655C34.4873 39.1456 34.3638 38.8473 34.3638 38.5363C34.3638 38.2253 34.4873 37.9271 34.7071 37.7071Z" fill="var(--color-brand-primary)" />
               </g>
               <defs>
                 <clipPath id="bgblur_network_right_clip">
@@ -179,7 +179,7 @@ export default function MedBridgeGlobalNetwork() {
                   style={{ opacity: isInFront ? 1 : 0.3 }}
                 >
                   <div
-                    className="relative overflow-hidden bg-[#EE4423]"
+                    className="relative overflow-hidden bg-[var(--color-brand-primary)]"
                     style={{
                       width: "100%",
                       height: "clamp(350px, 50vh, 400px)",
@@ -246,7 +246,7 @@ export default function MedBridgeGlobalNetwork() {
                             {t('know_more')}
                           </span>
                           <div className="bg-white rounded-full p-2 lg:p-3 transition-transform group-hover:rotate-45 flex items-center justify-center">
-                            <ArrowUpRight size={18} className="text-[#EE4423] lg:w-[24px] lg:h-[24px]" strokeWidth={3} />
+                            <ArrowUpRight size={18} className="text-[var(--color-brand-primary)] lg:w-[24px] lg:h-[24px]" strokeWidth={3} />
                           </div>
                         </Link>
 
@@ -275,7 +275,7 @@ export default function MedBridgeGlobalNetwork() {
               onClick={() => emblaApi?.scrollTo(i)}
               aria-label={`Go to slide ${i + 1}`}
               aria-current={selectedIndex === i ? "true" : "false"}
-              className={`h-2 rounded-full transition-all duration-500 ease-out ${selectedIndex === i ? "w-8 bg-[#EE4423]" : "w-2 bg-gray-200"}`}
+              className={`h-2 rounded-full transition-all duration-500 ease-out ${selectedIndex === i ? "w-8 bg-[var(--color-brand-primary)]" : "w-2 bg-gray-200"}`}
             />
           ))}
         </nav>

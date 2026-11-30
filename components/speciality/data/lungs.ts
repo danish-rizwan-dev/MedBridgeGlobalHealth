@@ -29,7 +29,7 @@ export const lungsData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/821-Dr.-Neeraj-Awasthy.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const lungsData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/228-Dr.-Praveer-Agarwal.jpg"
     }
   ],
@@ -396,7 +396,7 @@ export const lungsData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/821-Dr.-Neeraj-Awasthy.jpg",
         },
         {
@@ -405,7 +405,7 @@ export const lungsData: SpecialityData = {
           role: "Старший специалист-консультант",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/228-Dr.-Praveer-Agarwal.jpg",
         }
       ],
@@ -593,7 +593,7 @@ export const lungsData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/821-Dr.-Neeraj-Awasthy.jpg",
         },
         {
@@ -602,7 +602,7 @@ export const lungsData: SpecialityData = {
           role: "Katta maslahatchi mutaxassis",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/228-Dr.-Praveer-Agarwal.jpg",
         }
       ],
@@ -790,7 +790,7 @@ export const lungsData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/821-Dr.-Neeraj-Awasthy.jpg",
         },
         {
@@ -799,7 +799,7 @@ export const lungsData: SpecialityData = {
           role: "Аға кеңесші маман",
           hospital: "Network Associated Hospital",
           initials: "DS",
-          gradient: "from-rose-500 to-red-600",
+          gradient: "from-sky-600 to-cyan-700",
           image: "/images/doctors/228-Dr.-Praveer-Agarwal.jpg",
         }
       ],

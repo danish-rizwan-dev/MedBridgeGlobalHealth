@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Phone, Send, CheckCircle, ArrowLeft, Hospital, DollarSign, Globe, User, Mail, MessageSquare, Heart, Shield, Clock, Upload } from "lucide-react";
 import { Link } from "@/i18n/routing";
+import { SITE_CONFIG } from "@/lib/site.config";
 
 const ageOptions = [
   { value: "", label: { en: "Select age range", ru: "Выберите возраст", uz: "Yosh oralig'ini tanlang", kk: "Жас аралығын таңдаңыз" } },
@@ -55,10 +56,10 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
 
   if (submitted) {
     return (
-      <main className="min-h-screen bg-gradient-to-br from-[#FAFAFA] via-[#FCF9F7] to-[#FFF5F2] flex items-center justify-center px-6">
+      <main className="min-h-screen bg-gradient-to-br from-[#FAFAFA] via-[var(--color-brand-page)] to-[var(--color-brand-surface)] flex items-center justify-center px-6">
         <div className="relative w-full max-w-[520px]">
-          <div className="absolute -top-20 -left-20 w-40 h-40 bg-[#EE4423]/10 rounded-full blur-3xl" />
-          <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-[#EE4423]/10 rounded-full blur-2xl" />
+          <div className="absolute -top-20 -left-20 w-40 h-40 bg-[var(--color-brand-primary)]/10 rounded-full blur-3xl" />
+          <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-[var(--color-brand-primary)]/10 rounded-full blur-2xl" />
           <div className="relative bg-white rounded-[32px] p-10 lg:p-14 text-center shadow-xl border border-gray-100">
             <div className="w-20 h-20 rounded-full bg-gradient-to-br from-green-100 to-green-50 flex items-center justify-center mx-auto mb-6 shadow-inner">
               <CheckCircle className="w-10 h-10 text-green-500" />
@@ -66,7 +67,7 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
             <h1 className="text-[#414042] font-bold text-2xl lg:text-3xl font-montserrat mb-3">
               {tr(l, { en: "Estimate Request Sent!", ru: "Запрос отправлен!", uz: "So'rov yuborildi!", kk: "Сұраныс жіберілді!" })}
             </h1>
-            <div className="w-16 h-0.5 bg-[#EE4423] mx-auto mb-5 rounded-full" />
+            <div className="w-16 h-0.5 bg-[var(--color-brand-primary)] mx-auto mb-5 rounded-full" />
             <p className="text-[#58595B] font-medium leading-relaxed mb-8">
               {tr(l, {
                 en: "Thank you! Our senior medical coordinator will review your information and call you back within 24 hours with a personalized treatment cost estimate.",
@@ -75,7 +76,7 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                 kk: "Рақмет! Аға медициналық үйлестірушіміз ақпаратыңызды қарап, 24 сағат ішінде сізге жеке емдеу құнын бағалаумен қоңырау шалады.",
               })}
             </p>
-            <Link href="/" className="inline-flex items-center gap-2 px-8 py-3.5 bg-[#EE4423] text-white font-bold rounded-full hover:bg-[#d63a1b] transition-all active:scale-[0.97]">
+            <Link href="/" className="inline-flex items-center gap-2 px-8 py-3.5 bg-[var(--color-brand-primary)] text-white font-bold rounded-full hover:bg-[var(--color-brand-primary-dark)] transition-all active:scale-[0.97]">
               <ArrowLeft size={18} />
               {tr(l, { en: "Back to Home", ru: "На главную", uz: "Bosh sahifaga", kk: "Басты бетке" })}
             </Link>
@@ -88,7 +89,7 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
   return (
     <main className="min-h-screen bg-[#FAFAFA]">
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-[#EE4423] to-[#d63a1b] overflow-hidden">
+      <section className="relative bg-gradient-to-br from-[var(--color-brand-primary)] to-[var(--color-brand-primary-dark)] overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" />
           <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-white/5 rounded-full blur-3xl translate-y-1/3 -translate-x-1/4" />
@@ -130,8 +131,8 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
             { icon: Hospital, value: "50+", label: { en: "Partner Hospitals", ru: "Больниц-партнёров", uz: "Hamkor shifoxonalar", kk: "Серіктес ауруханалар" } },
           ].map((stat, i) => (
             <div key={i} className="bg-white rounded-2xl p-4 lg:p-6 text-center shadow-sm border border-gray-50">
-              <div className="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-[#EE4423]/10 flex items-center justify-center mx-auto mb-2">
-                <stat.icon className="w-5 h-5 lg:w-6 lg:h-6 text-[#EE4423]" />
+              <div className="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center mx-auto mb-2">
+                <stat.icon className="w-5 h-5 lg:w-6 lg:h-6 text-[var(--color-brand-primary)]" />
               </div>
               <p className="text-[#414042] font-bold text-xl lg:text-2xl font-montserrat">{stat.value}</p>
               <p className="text-[#A0A0A0] text-xs lg:text-sm font-medium">{tr(l, stat.label)}</p>
@@ -153,8 +154,8 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                   { icon: Phone, title: { en: "Personal Call Back", ru: "Личный звонок", uz: "Shaxsiy qo'ng'iroq", kk: "Жеке қоңырау" }, desc: { en: "A dedicated coordinator will call you to discuss your treatment plan.", ru: "Персональный координатор позвонит вам для обсуждения плана лечения.", uz: "Maxsus koordinator siz bilan davolash rejasini muhokama qilish uchun qo'ng'iroq qiladi.", kk: "Жеке үйлестіруші емдеу жоспарын талқылау үшін сізге қоңырау шалады." } },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3">
-                    <div className="w-10 h-10 rounded-full bg-[#EE4423]/10 flex items-center justify-center shrink-0">
-                      <item.icon className="w-5 h-5 text-[#EE4423]" />
+                    <div className="w-10 h-10 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center shrink-0">
+                      <item.icon className="w-5 h-5 text-[var(--color-brand-primary)]" />
                     </div>
                     <div>
                       <p className="text-[#414042] font-bold text-sm font-montserrat">{tr(l, item.title)}</p>
@@ -165,16 +166,16 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-[#EE4423] to-[#d63a1b] rounded-2xl p-6 lg:p-8 text-white">
+            <div className="bg-gradient-to-br from-[var(--color-brand-primary)] to-[var(--color-brand-primary-dark)] rounded-2xl p-6 lg:p-8 text-white">
               <h3 className="font-bold text-lg font-montserrat mb-2">
                 {tr(l, { en: "Need immediate help?", ru: "Нужна срочная помощь?", uz: "Shoshilinch yordam kerakmi?", kk: "Шұғыл көмек керек пе?" })}
               </h3>
               <p className="text-white/80 text-sm font-medium mb-4">
                 {tr(l, { en: "Call us directly and speak with a medical coordinator right away.", ru: "Позвоните нам напрямую и поговорите с медицинским координатором прямо сейчас.", uz: "Bizga to'g'ridan-to'g'ri qo'ng'iroq qiling va tibbiy koordinator bilan gaplashing.", kk: "Бізге тікелей қоңырау шалып, медициналық үйлестірушімен сөйлесіңіз." })}
               </p>
-              <a href="tel:+998785551171" className="inline-flex items-center gap-2 bg-white text-[#EE4423] font-bold px-5 py-2.5 rounded-full hover:bg-white/90 transition-all text-sm">
+              <a href={SITE_CONFIG.contact.phoneHref} className="inline-flex items-center gap-2 bg-white text-[var(--color-brand-primary-dark)] font-bold px-5 py-2.5 rounded-full hover:bg-white/90 transition-all text-sm">
                 <Phone size={16} />
-                +998 78 555 11 71
+                {SITE_CONFIG.contact.displayPhone}
               </a>
             </div>
           </div>
@@ -183,7 +184,7 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
           <div className="lg:col-span-3">
             <div className="bg-white rounded-2xl lg:rounded-[32px] p-6 lg:p-10 shadow-sm border border-gray-50">
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-1 h-7 bg-[#EE4423] rounded-full" />
+                <div className="w-1 h-7 bg-[var(--color-brand-primary)] rounded-full" />
                 <h2 className="text-[#414042] font-bold text-xl lg:text-2xl font-montserrat">
                   {tr(l, { en: "Tell Us About Your Case", ru: "Расскажите о вашем случае", uz: "Bizga ishingiz haqida gapirib bering", kk: "Бізге жағдайыңыз туралы айтыңыз" })}
                 </h2>
@@ -193,23 +194,23 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
-                      {tr(l, { en: "Full Name", ru: "Полное имя", uz: "To'liq ism", kk: "Толық аты" })} <span className="text-[#EE4423]">*</span>
+                      {tr(l, { en: "Full Name", ru: "Полное имя", uz: "To'liq ism", kk: "Толық аты" })} <span className="text-[var(--color-brand-primary)]">*</span>
                     </label>
                     <div className="relative group">
-                      <User className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[#EE4423] transition-colors" />
+                      <User className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[var(--color-brand-primary)] transition-colors" />
                       <input type="text" name="name" required value={formData.name} onChange={handleChange}
-                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all"
+                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all"
                         placeholder={tr(l, { en: "Your full name", ru: "Ваше полное имя", uz: "To'liq ismingiz", kk: "Толық атыңыз" })} />
                     </div>
                   </div>
                   <div>
                     <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
-                      {tr(l, { en: "Email Address", ru: "Email адрес", uz: "Elektron pochta", kk: "Email мекенжай" })} <span className="text-[#EE4423]">*</span>
+                      {tr(l, { en: "Email Address", ru: "Email адрес", uz: "Elektron pochta", kk: "Email мекенжай" })} <span className="text-[var(--color-brand-primary)]">*</span>
                     </label>
                     <div className="relative group">
-                      <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[#EE4423] transition-colors" />
+                      <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[var(--color-brand-primary)] transition-colors" />
                       <input type="email" name="email" required value={formData.email} onChange={handleChange}
-                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all"
+                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all"
                         placeholder={tr(l, { en: "your@email.com", ru: "ваш@email.com", uz: "sizning@email.com", kk: "сіздің@email.com" })} />
                     </div>
                   </div>
@@ -218,23 +219,23 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
-                      {tr(l, { en: "Phone Number", ru: "Номер телефона", uz: "Telefon raqami", kk: "Телефон нөмірі" })} <span className="text-[#EE4423]">*</span>
+                      {tr(l, { en: "Phone Number", ru: "Номер телефона", uz: "Telefon raqami", kk: "Телефон нөмірі" })} <span className="text-[var(--color-brand-primary)]">*</span>
                     </label>
                     <div className="relative group">
-                      <Phone className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[#EE4423] transition-colors" />
+                      <Phone className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[var(--color-brand-primary)] transition-colors" />
                       <input type="tel" name="phone" required value={formData.phone} onChange={handleChange}
-                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all"
-                        placeholder="+998 00 000 00 00" />
+                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all"
+                        placeholder={SITE_CONFIG.contact.displayPhone} />
                     </div>
                   </div>
                   <div>
                     <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
-                      {tr(l, { en: "Country", ru: "Страна", uz: "Mamlakat", kk: "Ел" })} <span className="text-[#EE4423]">*</span>
+                      {tr(l, { en: "Country", ru: "Страна", uz: "Mamlakat", kk: "Ел" })} <span className="text-[var(--color-brand-primary)]">*</span>
                     </label>
                     <div className="relative group">
-                      <Globe className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[#EE4423] transition-colors z-10" />
+                      <Globe className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[var(--color-brand-primary)] transition-colors z-10" />
                       <input type="text" name="country" required value={formData.country} onChange={handleChange}
-                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all"
+                        className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all"
                         placeholder={tr(l, { en: "Your country", ru: "Ваша страна", uz: "Mamlakatingiz", kk: "Еліңіз" })} />
                     </div>
                   </div>
@@ -243,10 +244,10 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
-                      {tr(l, { en: "Age Range", ru: "Возраст", uz: "Yosh oralig'i", kk: "Жас аралығы" })} <span className="text-[#EE4423]">*</span>
+                      {tr(l, { en: "Age Range", ru: "Возраст", uz: "Yosh oralig'i", kk: "Жас аралығы" })} <span className="text-[var(--color-brand-primary)]">*</span>
                     </label>
                     <select name="age" required value={formData.age} onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all appearance-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all appearance-none"
                       style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23A0A0A0' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E\")", backgroundRepeat: "no-repeat", backgroundPosition: "right 16px center" }}>
                       {ageOptions.map((opt) => (
                         <option key={opt.value} value={opt.value}>{tr(l, opt.label)}</option>
@@ -255,10 +256,10 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                   </div>
                   <div>
                     <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
-                      {tr(l, { en: "Budget Range", ru: "Бюджет", uz: "Byudjet oralig'i", kk: "Бюджет аралығы" })} <span className="text-[#EE4423]">*</span>
+                      {tr(l, { en: "Budget Range", ru: "Бюджет", uz: "Byudjet oralig'i", kk: "Бюджет аралығы" })} <span className="text-[var(--color-brand-primary)]">*</span>
                     </label>
                     <select name="budget" required value={formData.budget} onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all appearance-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all appearance-none"
                       style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23A0A0A0' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E\")", backgroundRepeat: "no-repeat", backgroundPosition: "right 16px center" }}>
                       {budgetOptions.map((opt) => (
                         <option key={opt.value} value={opt.value}>{tr(l, opt.label)}</option>
@@ -269,12 +270,12 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
 
                 <div>
                   <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
-                    {tr(l, { en: "Medical Condition / Diagnosis", ru: "Диагноз / заболевание", uz: "Tibbiy holat / tashxis", kk: "Медициналық жағдай / диагноз" })} <span className="text-[#EE4423]">*</span>
+                    {tr(l, { en: "Medical Condition / Diagnosis", ru: "Диагноз / заболевание", uz: "Tibbiy holat / tashxis", kk: "Медициналық жағдай / диагноз" })} <span className="text-[var(--color-brand-primary)]">*</span>
                   </label>
                   <div className="relative group">
-                    <MessageSquare className="absolute left-4 top-4 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[#EE4423] transition-colors" />
+                    <MessageSquare className="absolute left-4 top-4 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[var(--color-brand-primary)] transition-colors" />
                     <textarea name="condition" required value={formData.condition} onChange={handleChange} rows={3}
-                      className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all resize-none"
+                      className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all resize-none"
                       placeholder={tr(l, {
                         en: "Describe your medical condition or diagnosis...",
                         ru: "Опишите ваш диагноз или заболевание...",
@@ -289,9 +290,9 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                     {tr(l, { en: "Preferred Hospital (optional)", ru: "Предпочитаемая больница (опционально)", uz: "Yoqtiradigan shifoxona (ixtiyoriy)", kk: "Қалаулы аурухана (міндетті емес)" })}
                   </label>
                   <div className="relative group">
-                    <Hospital className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[#EE4423] transition-colors" />
+                    <Hospital className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A0A0A0] group-focus-within:text-[var(--color-brand-primary)] transition-colors" />
                     <input type="text" name="hospital" value={formData.hospital} onChange={handleChange}
-                      className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all"
+                      className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all"
                       placeholder={tr(l, { en: "e.g. Medanta, Fortis, Max", ru: "например: Medanta, Fortis, Max", uz: "masalan: Medanta, Fortis, Max", kk: "мысалы: Medanta, Fortis, Max" })} />
                   </div>
                 </div>
@@ -301,7 +302,7 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                   <label className="block text-[#58595B] font-semibold text-xs mb-1.5">
                     {tr(l, { en: "Upload Prescription (optional)", ru: "Загрузить рецепт (опционально)", uz: "Retseptni yuklash (ixtiyoriy)", kk: "Рецептіні жүктеу (міндетті емес)" })}
                   </label>
-                  <label className={`relative flex items-center gap-3 w-full px-4 py-3.5 rounded-xl border-2 border-dashed cursor-pointer transition-all ${prescriptionUploaded ? "border-green-400 bg-green-50" : "border-gray-200 bg-[#F9FAFB] hover:border-[#EE4423]/40 hover:bg-[#FFF5F2]"}`}>
+                  <label className={`relative flex items-center gap-3 w-full px-4 py-3.5 rounded-xl border-2 border-dashed cursor-pointer transition-all ${prescriptionUploaded ? "border-green-400 bg-green-50" : "border-gray-200 bg-[#F9FAFB] hover:border-[var(--color-brand-primary)]/40 hover:bg-[var(--color-brand-surface)]"}`}>
                     <input type="file" accept="image/*,.pdf" onChange={handlePrescriptionUpload} className="absolute inset-0 opacity-0 cursor-pointer" />
                     {prescriptionUploaded ? (
                       <>
@@ -315,8 +316,8 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                       </>
                     ) : (
                       <>
-                        <div className="w-9 h-9 rounded-full bg-[#EE4423]/10 flex items-center justify-center shrink-0">
-                          <Upload className="w-5 h-5 text-[#EE4423]" />
+                        <div className="w-9 h-9 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center shrink-0">
+                          <Upload className="w-5 h-5 text-[var(--color-brand-primary)]" />
                         </div>
                         <div className="flex-1 min-w-0">
                           <p className="text-[#58595B] font-bold text-sm">{tr(l, { en: "Tap to upload", ru: "Нажмите для загрузки", uz: "Yuklash uchun bosing", kk: "Жүктеу үшін басыңыз" })}</p>
@@ -332,12 +333,12 @@ export default function TreatmentCostForm({ locale }: { locale: string }) {
                     {tr(l, { en: "Additional Notes (optional)", ru: "Дополнительные заметки (опционально)", uz: "Qo'shimcha izohlar (ixtiyoriy)", kk: "Қосымша ескертпелер (міндетті емес)" })}
                   </label>
                   <textarea name="message" value={formData.message} onChange={handleChange} rows={2}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[#EE4423] focus:ring-2 focus:ring-[#EE4423]/10 transition-all resize-none"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-[#F9FAFB] text-[#58595B] font-medium outline-none focus:border-[var(--color-brand-primary)] focus:ring-2 focus:ring-[var(--color-brand-primary)]/10 transition-all resize-none"
                     placeholder={tr(l, { en: "Any additional information...", ru: "Любая дополнительная информация...", uz: "Qo'shimcha ma'lumotlar...", kk: "Кез келген қосымша ақпарат..." })} />
                 </div>
 
                 <button type="submit" disabled={loading}
-                  className="w-full flex items-center justify-center gap-2 px-8 py-3.5 bg-gradient-to-r from-[#EE4423] to-[#d63a1b] text-white font-bold rounded-xl hover:from-[#d63a1b] hover:to-[#c03115] transition-all active:scale-[0.98] disabled:opacity-70 cursor-pointer border-none text-lg shadow-lg shadow-[#EE4423]/20">
+                  className="w-full flex items-center justify-center gap-2 px-8 py-3.5 bg-gradient-to-r from-[var(--color-brand-primary)] to-[var(--color-brand-primary-dark)] text-white font-bold rounded-xl hover:from-[var(--color-brand-primary-dark)] hover:to-[#075985] transition-all active:scale-[0.98] disabled:opacity-70 cursor-pointer border-none text-lg shadow-lg shadow-[var(--color-brand-primary)]/20">
                   {loading ? (
                     <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
                   ) : (

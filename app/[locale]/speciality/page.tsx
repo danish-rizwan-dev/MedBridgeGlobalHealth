@@ -160,7 +160,7 @@ export default async function SpecialityPage({
   ];
 
   return (
-    <main className="bg-gradient-to-tr from-[#FAFAFA] via-[#FCF9F7] to-[#FFF5F2] pt-24 pb-20 relative overflow-hidden">
+    <main className="bg-gradient-to-tr from-[#FAFAFA] via-[var(--color-brand-page)] to-[var(--color-brand-surface)] pt-24 pb-20 relative overflow-hidden">
       
       {/* Subtle Flowing Background Strokes Layer */}
       <div className="absolute inset-x-0 top-80 h-[100px] xl:h-[1000px] z-0 pointer-events-none opacity-[0.80]" aria-hidden="true">
@@ -174,9 +174,9 @@ export default async function SpecialityPage({
       </div>
 
       {/* Ambient Blurred Background blobs */}
-      <div className="absolute top-[10%] left-[-5%] w-[450px] h-[450px] rounded-full bg-rose-200/35 blur-[120px] pointer-events-none z-0" />
-      <div className="absolute bottom-[20%] right-[-10%] w-[550px] h-[550px] rounded-full bg-orange-100/35 blur-[140px] pointer-events-none z-0" />
-      <div className="absolute top-[50%] left-[30%] w-[350px] h-[350px] rounded-full bg-amber-100/25 blur-[100px] pointer-events-none z-0" />
+      <div className="absolute top-[10%] left-[-5%] w-[450px] h-[450px] rounded-full bg-cyan-200/35 blur-[120px] pointer-events-none z-0" />
+      <div className="absolute bottom-[20%] right-[-10%] w-[550px] h-[550px] rounded-full bg-sky-100/35 blur-[140px] pointer-events-none z-0" />
+      <div className="absolute top-[50%] left-[30%] w-[350px] h-[350px] rounded-full bg-cyan-100/25 blur-[100px] pointer-events-none z-0" />
 
       <div className="relative z-10 flex flex-col items-center px-6 py-8">
         
@@ -196,7 +196,7 @@ export default async function SpecialityPage({
               <Link
                 key={index}
                 href={item.implemented ? `/speciality/${item.slug}` : "/under-construction"}
-                className={`group relative flex flex-col items-center overflow-hidden transition-all duration-500 hover:-translate-y-[8px] hover:shadow-2xl hover:![background:linear-gradient(rgba(255,255,255,0.95),rgba(255,255,255,0.95))_padding-box,#EE4423_border-box] cursor-pointer ${index === 16 ? "lg:col-start-2" : ""}`}
+                className={`group relative flex flex-col items-center overflow-hidden transition-all duration-500 hover:-translate-y-[8px] hover:shadow-2xl hover:![background:linear-gradient(rgba(255,255,255,0.95),rgba(255,255,255,0.95))_padding-box,var(--color-brand-primary)_border-box] cursor-pointer ${index === 16 ? "lg:col-start-2" : ""}`}
                 style={{
                   width: "271.04px",
                   height: "253.62px",
@@ -204,7 +204,7 @@ export default async function SpecialityPage({
                   border: "3px solid transparent",
                   background: `
                     linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.72)) padding-box,
-                    linear-gradient(39.31deg, rgba(255, 255, 255, 0.05) 45.41%, rgba(255, 173, 157, 0.6) 93.87%) border-box,
+                    linear-gradient(39.31deg, rgba(255, 255, 255, 0.05) 45.41%, rgba(34, 186, 200, 0.6) 93.87%) border-box,
                     linear-gradient(222.62deg, rgba(255, 255, 255, 0.2) 14.53%, rgba(255, 255, 255, 0.8) 101.14%) border-box
                   `,
                   boxShadow: "10px 24px 50px 0px rgba(67, 41, 57, 0.1)",
@@ -237,7 +237,7 @@ export default async function SpecialityPage({
                   
                   {/* Perfectly centered wrap text */}
                   <h2 
-                    className="relative z-20 text-[#414042] font-montserrat flex items-center justify-center transition-colors duration-300 group-hover:text-[#EE4423]"
+                    className="relative z-20 text-[#414042] font-montserrat flex items-center justify-center transition-colors duration-300 group-hover:text-[var(--color-brand-primary)]"
                     style={{
                       width: "222px",
                       height: "48px",
@@ -260,7 +260,7 @@ export default async function SpecialityPage({
                         lineHeight: "100%",
                         color: "#58595B",
                       }}
-                      className="group-hover:text-[#EE4423] transition-colors duration-300"
+                      className="group-hover:text-[var(--color-brand-primary)] transition-colors duration-300"
                     >
                       {tButton}
                     </span>
@@ -269,7 +269,7 @@ export default async function SpecialityPage({
                       height="14" 
                       viewBox="0 0 8 14" 
                       fill="none" 
-                      className="text-[#58595B] group-hover:text-[#EE4423] transition-colors duration-300"
+                      className="text-[#58595B] group-hover:text-[var(--color-brand-primary)] transition-colors duration-300"
                       stroke="currentColor" 
                       strokeWidth="2.5" 
                       strokeLinecap="round" 

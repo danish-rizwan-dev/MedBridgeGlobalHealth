@@ -79,7 +79,7 @@ export default function WhyChooseUsCustom() {
             <p className="text-[#58595B] text-lg xl:text-[19px] font-medium leading-relaxed mb-10">
               {t('header_desc')}
             </p>
-            <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[#EE4423] text-white font-bold text-lg hover:bg-[#d63a1b] transition-all active:scale-95">
+            <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-lg hover:bg-[var(--color-brand-primary-dark)] transition-all active:scale-95">
               {t('contact_button')} <span className="text-xl" aria-hidden="true">›</span>
             </Link>
           </div>
@@ -90,7 +90,7 @@ export default function WhyChooseUsCustom() {
               {reasons.map((item, index) => (
                 <article key={index} className="flex-[0_0_75%] md:flex-[0_0_45%] min-w-0 px-2">
                   <div
-                    className="relative flex flex-col items-start bg-white/60 backdrop-blur-md p-6 h-[200px] border border-orange-100/50 rounded-[25px]"
+                    className="relative flex flex-col items-start bg-white/60 backdrop-blur-md p-6 h-[200px] border border-sky-100/50 rounded-[25px]"
                   >
                     <div className="w-10 h-10 mb-4">
                       <Image
@@ -143,7 +143,7 @@ export default function WhyChooseUsCustom() {
                   aria-hidden="true"
                   style={{
                     padding: '3px',
-                    background: 'linear-gradient(135deg, rgba(255,173,157,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)',
+                    background: 'linear-gradient(135deg, rgba(34,186,200,0.6) 0%, rgba(255,255,255,0.05) 50%, rgba(227,227,227,0.8) 100%)',
                     WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
                     WebkitMaskComposite: 'xor',
                     maskComposite: 'exclude',
@@ -168,7 +168,7 @@ export default function WhyChooseUsCustom() {
 
         {/* Mobile-only CTA */}
         <div className="lg:hidden w-full flex justify-center mt-8 px-6">
-          <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[#EE4423] text-white font-bold text-lg active:scale-95 transition-all">
+          <Link href="/contact" className="flex items-center gap-3 px-10 py-4 rounded-full bg-[var(--color-brand-primary)] text-white font-bold text-lg active:scale-95 transition-all">
             {t('contact_button')} <span className="text-xl" aria-hidden="true">›</span>
           </Link>
         </div>

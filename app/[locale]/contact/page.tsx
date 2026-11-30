@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import ContactPageContent from "./ContactPageContent";
+import { SITE_CONFIG } from "@/lib/site.config";
 
 export async function generateMetadata({
   params,
@@ -8,12 +9,12 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "ContactPage" });
 
   return {
-    title: "Contact MedBridge Global Health | Medical Tourism Assistance",
-    description:
-      "Contact MedBridge Global Health for affordable medical treatment in India. Get a free consultation, treatment cost estimate, and complete visa & travel support.",
-    alternates: { canonical: `https://medbridgeglobalhealth.com/${locale}/contact` },
+    title: t("metadata_title"),
+    description: t("metadata_description"),
+    alternates: { canonical: `${SITE_CONFIG.url}/${locale}/contact` },
   };
 }
 

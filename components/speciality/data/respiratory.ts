@@ -20,7 +20,7 @@ export const respiratoryData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/114-Dr.-Surendra-Nath-Khanna.jpg"
     },
     {
@@ -29,7 +29,7 @@ export const respiratoryData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/359-Dr.-Mukesh-Goel.jpg"
     },
     {
@@ -38,7 +38,7 @@ export const respiratoryData: SpecialityData = {
       "role": "Senior Consultant Specialist",
       "hospital": "Network Associated Hospital",
       "initials": "DS",
-      "gradient": "from-rose-500 to-red-600",
+      "gradient": "from-sky-600 to-cyan-700",
       "image": "/images/doctors/340-Dr.-Hari-Goyal.jpg"
     }
   ],
