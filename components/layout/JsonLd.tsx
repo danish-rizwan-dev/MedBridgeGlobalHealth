@@ -1,0 +1,167 @@
+
+import {useTranslations, useLocale} from 'next-intl';
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://medbridgeglobalhealth.com";
+
+export default function JsonLd() {
+  const t = useTranslations();
+  const locale = useLocale();
+
+  const title = t('Metadata.title');
+  const description = t('Metadata.description');
+
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      // ── 1. WebSite ──────────────────
+      {
+        "@type": "WebSite",
+        "@id": `https://medbridgeglobalhealth.com/${locale}/#website`,
+        "name": title,
+        "alternateName": ["MedBridge Global", "MedBridge Global Health", "MedBridgeGlobal"],
+        "url": `https://medbridgeglobalhealth.com/${locale}`,
+        "description": description,
+        "inLanguage": locale === 'en' ? 'en-US' : locale === 'ru' ? 'ru-RU' : locale === 'kk' ? 'kk-KZ' : 'uz-UZ',
+      },
+
+      // ── 2. MedicalOrganization ─────────────────
+      {
+        "@type": "MedicalOrganization",
+        "@id": `${SITE_URL}/${locale}/#organization`,
+        "name": title,
+        "alternateName": ["MedBridge Global", "MedBridge Global Health"],
+        "legalName": "MedBridge Global Health",
+        "url": `${SITE_URL}/${locale}`,
+        "logo": {
+          "@type": "ImageObject",
+          "url": `${SITE_URL}/images/medbridgeglobalhealth_logo.png`,
+          "width": 193,
+          "height": 65
+        },
+        "image": `${SITE_URL}/images/sections/hero/doctor.png`,
+        "description": description,
+        "medicalSpecialty": [
+          t('Footer.links.cardiac'), 
+          t('Footer.links.cancer'), 
+          t('Footer.links.neuro'), 
+          t('Footer.links.ortho'),
+          t('Footer.links.renal'),
+          t('Footer.links.liver'),
+          t('Footer.links.lung')
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "New Delhi",
+          "addressCountry": "IN"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "email": "info@medbridgeglobalhealth.com",
+            "areaServed": ["IN", "US", "GB", "AE", "SA", "NG", "KE", "UZ", "RU", "KZ"],
+            "availableLanguage": ["English", "Russian", "Kazakh", "Uzbek"]
+          }
+        ],
+        "sameAs": [
+          "https://facebook.com/medbridgeglobalhealth",
+          "https://twitter.com/medbridgeglobalhealth",
+          "https://instagram.com/medbridgeglobalhealth",
+          "https://linkedin.com/company/medbridgeglobalhealth"
+        ]
+      },
+
+      // ── 3. WebPage ─────────────────────────────────────────────────
+      {
+        "@type": "WebPage",
+        "@id": `https://medbridgeglobalhealth.com/${locale}/#webpage`,
+        "url": `https://medbridgeglobalhealth.com/${locale}`,
+        "name": title,
+        "isPartOf": { "@id": `https://medbridgeglobalhealth.com/${locale}/#website` },
+        "about": { "@id": `https://medbridgeglobalhealth.com/${locale}/#organization` },
+        "description": description,
+        "inLanguage": locale === 'en' ? 'en-US' : locale === 'ru' ? 'ru-RU' : locale === 'kk' ? 'kk-KZ' : 'uz-UZ'
+      },
+
+      // ── 4. BreadcrumbList ──────────────────────────────────────────
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": t('Navbar.home'),
+            "item": `${SITE_URL}/${locale}`
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": t('Navbar.speciality'),
+            "item": `${SITE_URL}/${locale}/speciality`
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": t('Navbar.contact'),
+            "item": `${SITE_URL}/${locale}/contact`
+          }
+        ]
+      },
+
+      // ── 5. FAQPage ─────────────────────────────────────────────────
+      {
+        "@type": "FAQPage",
+        "@id": `https://medbridgeglobalhealth.com/${locale}/#faq`,
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": t('FAQ.q1'),
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": t('FAQ.a1')
+            }
+          },
+          {
+            "@type": "Question",
+            "name": t('FAQ.q2'),
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": t('FAQ.a2')
+            }
+          },
+          {
+            "@type": "Question",
+            "name": t('FAQ.q3'),
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": t('FAQ.a3')
+            }
+          },
+          {
+            "@type": "Question",
+            "name": t('FAQ.q4'),
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": t('FAQ.a4')
+            }
+          },
+          {
+            "@type": "Question",
+            "name": t('FAQ.q5'),
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": t('FAQ.a5')
+            }
+          }
+        ]
+      }
+    ]
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+    />
+  );
+}
