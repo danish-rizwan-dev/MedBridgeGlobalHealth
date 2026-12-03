@@ -8,6 +8,7 @@ const MedBridgeGlobalNetwork = dynamic(() => import("@/components/homepage/MedBr
 const Specialities = dynamic(() => import("@/components/homepage/Specialities"));
 const WhyChooseUs = dynamic(() => import("@/components/homepage/WhyChooseUs"));
 const ModelOfCare = dynamic(() => import("@/components/homepage/ModelOfCare"));
+const PatientStories = dynamic(() => import("@/components/homepage/PatientStories"));
 const BeyondBoundaries = dynamic(() => import("@/components/homepage/BeyondBoundaries"));
 const BlogSection = dynamic(() => import("@/components/homepage/BlogSection"));
 const FAQSection = dynamic(() => import("@/components/homepage/FAQSection"));
@@ -33,6 +34,7 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
       <WhyChooseUs />
 
       <ModelOfCare />
+      <PatientStories />
       <BeyondBoundaries />
       <BlogSection />
       <FAQSection />

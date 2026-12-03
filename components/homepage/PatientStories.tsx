@@ -1,218 +1,233 @@
 "use client";
 
-import { useCallback, useState, useEffect } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, Star, X } from "lucide-react";
-import useEmblaCarousel from "embla-carousel-react";
-import { useTranslations, useLocale } from "next-intl";
+import { ChevronLeft, ChevronRight, Play, X } from "lucide-react";
+import { useTranslations } from "next-intl";
 
-interface StoryItem {
-  id: string;
-  rating?: number;
-  name?: string;
-  location?: string;
-}
+type MediaItem = {
+  type: "image" | "video";
+  src: string;
+  poster?: string;
+  width: number;
+  height: number;
+  duration?: string;
+};
+
+const MEDIA: MediaItem[] = [
+  {
+    type: "video",
+    src: "/images/patient-feedback/feedback-video-01.mp4",
+    poster: "/images/patient-feedback/feedback-video-01.jpg",
+    width: 576,
+    height: 1024,
+    duration: "1:42",
+  },
+  {
+    type: "video",
+    src: "/images/patient-feedback/feedback-video-02.mp4",
+    poster: "/images/patient-feedback/feedback-video-02.jpg",
+    width: 576,
+    height: 1024,
+    duration: "2:00",
+  },
+  {
+    type: "video",
+    src: "/images/patient-feedback/feedback-video-03.mp4",
+    poster: "/images/patient-feedback/feedback-video-03.jpg",
+    width: 480,
+    height: 768,
+    duration: "0:28",
+  },
+  {
+    type: "video",
+    src: "/images/patient-feedback/feedback-video-04.mp4",
+    poster: "/images/patient-feedback/feedback-video-04.jpg",
+    width: 478,
+    height: 850,
+    duration: "0:29",
+  },
+  { type: "image", src: "/images/patient-feedback/feedback-01.jpeg", width: 606, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-02.jpeg", width: 960, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-03.jpeg", width: 960, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-04.jpeg", width: 853, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-05.jpeg", width: 782, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-06.jpeg", width: 1280, height: 960 },
+  { type: "image", src: "/images/patient-feedback/feedback-07.jpeg", width: 960, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-08.jpeg", width: 960, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-09.jpeg", width: 589, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-10.jpeg", width: 960, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-11.jpeg", width: 960, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-12.jpeg", width: 960, height: 1280 },
+  { type: "image", src: "/images/patient-feedback/feedback-13.jpeg", width: 1080, height: 1920 },
+];
 
 export default function PatientStories() {
   const t = useTranslations("PatientStories");
-  const locale = useLocale();
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
-  const patientStories: StoryItem[] = t.raw("stories") || [];
+  const activeItem = activeIndex === null ? null : MEDIA[activeIndex];
 
-  const [emblaRef, emblaApi] = useEmblaCarousel({
-    loop: false,
-    align: "start",
-    containScroll: "trimSnaps",
-  });
+  const close = useCallback(() => setActiveIndex(null), []);
 
-  const [prevBtnDisabled, setPrevBtnDisabled] = useState(true);
-  const [nextBtnDisabled, setNextBtnDisabled] = useState(true);
-  const [activeVideoId, setActiveVideoId] = useState<string | null>(null);
+  const showPrev = useCallback(() => {
+    setActiveIndex((current) =>
+      current === null ? current : (current - 1 + MEDIA.length) % MEDIA.length,
+    );
+  }, []);
 
-  const scrollPrev = useCallback(
-    () => emblaApi && emblaApi.scrollPrev(),
-    [emblaApi],
-  );
-  const scrollNext = useCallback(
-    () => emblaApi && emblaApi.scrollNext(),
-    [emblaApi],
-  );
-
-  const onSelect = useCallback((emblaApi: any) => {
-    setPrevBtnDisabled(!emblaApi.canScrollPrev());
-    setNextBtnDisabled(!emblaApi.canScrollNext());
+  const showNext = useCallback(() => {
+    setActiveIndex((current) =>
+      current === null ? current : (current + 1) % MEDIA.length,
+    );
   }, []);
 
   useEffect(() => {
-    if (!emblaApi) return;
-    const initialSelect = () => {
-      onSelect(emblaApi);
+    if (activeIndex === null) return;
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") close();
+      if (event.key === "ArrowLeft") showPrev();
+      if (event.key === "ArrowRight") showNext();
     };
-    const timeoutId = setTimeout(initialSelect, 0);
-    emblaApi.on("reInit", onSelect);
-    emblaApi.on("select", onSelect);
+
+    document.addEventListener("keydown", onKeyDown);
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
     return () => {
-      clearTimeout(timeoutId);
-      emblaApi.off("reInit", onSelect);
-      emblaApi.off("select", onSelect);
+      document.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = previousOverflow;
     };
-  }, [emblaApi, onSelect]);
+  }, [activeIndex, close, showPrev, showNext]);
 
   return (
     <section
       id="patient-stories"
-      className="relative flex w-full flex-col items-center bg-white py-16 lg:py-24 overflow-hidden font-sans"
+      className="relative w-full overflow-hidden bg-white py-16 font-sans lg:py-24"
     >
-      <header className="flex items-center justify-center border border-slate-300 lg:border-2 rounded-full mb-12 lg:mb-16 px-10 lg:px-14 py-4 lg:py-5 w-fit mx-auto">
-        <h2
-          className={`text-[#334155] font-bold font-montserrat leading-none text-center ${
-            locale === "en"
-              ? "text-2xl md:text-4xl lg:text-[48px]"
-              : "text-[20px] md:text-[28px] lg:text-[38px]"
-          }`}
-        >
-          {t("title")}
-        </h2>
-      </header>
+      <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-6">
+        <header className="flex items-center justify-center">
+          <div className="w-fit rounded-full border border-slate-300 bg-white px-8 py-3 shadow-sm lg:border-2 lg:px-14 lg:py-5">
+            <h2 className="text-center font-montserrat text-2xl font-bold leading-none text-[#334155] md:text-3xl lg:text-[42px]">
+              {t("title")}
+            </h2>
+          </div>
+        </header>
 
-      {/* Main slider outer box bounded to your site container layout max width */}
-      <div
-        className="w-full max-w-[1320px] px-4 lg:px-2 overflow-hidden"
-        ref={emblaRef}
-      >
-        {/* We use a negative margin offset here to cancel outer spacing on the grid edges */}
-        <div className="flex -mx-2">
-          {patientStories.map((patient) => (
-            <article
-              key={patient.id}
-              /* Responsive layout splits:
-                - Mobile viewports: Displays ~1.2 cards (85% width) to hint it scrolls horizontally
-                - Medium tablet viewports: Displays exactly 2 cards (50% width)
-                - Large desktop screens: Displays EXACTLY 4 cards across (25% width)
-              */
-              className="flex-[0_0_85%] md:flex-[0_0_50%] lg:flex-[0_0_25%] min-w-0 px-2 flex flex-col group"
-            >
+        <p className="mx-auto mt-5 max-w-[640px] text-center font-montserrat text-sm font-medium leading-relaxed text-slate-500 md:text-base">
+          {t("subtitle")}
+        </p>
+
+        <div className="mt-10 columns-2 gap-3 sm:gap-4 lg:mt-14 lg:columns-3 xl:columns-4">
+          {MEDIA.map((item, index) => {
+            const thumb = item.type === "video" ? item.poster! : item.src;
+            const alt = item.type === "video" ? t("video_alt") : t("image_alt");
+
+            return (
               <button
-                onClick={() => setActiveVideoId(patient.id)}
-                className="relative overflow-hidden bg-gray-100 shadow-md text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[var(--color-brand-primary)] w-full aspect-[315/517]"
-                style={{
-                  borderRadius: "40px",
-                }}
+                key={item.src}
+                type="button"
+                onClick={() => setActiveIndex(index)}
+                aria-label={item.type === "video" ? t("play_video") : t("view_photo")}
+                className="group relative mb-3 block w-full break-inside-avoid overflow-hidden rounded-[18px] bg-slate-100 text-left shadow-sm ring-1 ring-slate-200/70 transition-shadow hover:shadow-lg sm:mb-4"
               >
                 <Image
-                  src={`https://img.youtube.com/vi/${patient.id}/maxresdefault.jpg`}
-                  alt={patient.name || "Patient Story"}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 85vw, (max-width: 1024px) 50vw, 315px"
-                  unoptimized
+                  src={thumb}
+                  alt={alt}
+                  width={item.width}
+                  height={item.height}
+                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px"
+                  className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
 
-                {/* Glassmorphic Knockout Play Button */}
-                <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                  <div className="w-[80px] h-[80px]">
-                    <svg
-                      width="100%"
-                      height="100%"
-                      viewBox="0 0 92 92"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="drop-shadow-xl"
-                    >
-                      <defs>
-                        <filter
-                          id="glassBlur"
-                          x="-20%"
-                          y="-20%"
-                          width="140%"
-                          height="140%"
-                        >
-                          <feGaussianBlur in="SourceGraphic" stdDeviation="5" />
-                        </filter>
-                      </defs>
-                      <g className="backdrop-blur-[5px]">
-                        <path
-                          d="M46 0C71.4051 0 92 20.5949 92 46C92 71.4051 71.4051 92 46 92C20.5949 92 0 71.4051 0 46C0 20.5949 20.5949 0 46 0ZM40.4805 30.0645C38.0271 28.648 34.96 30.4191 34.96 33.252V58.748C34.9602 61.5807 38.0272 63.3509 40.4805 61.9346L62.5596 49.1865C65.0129 47.7701 65.0129 44.2289 62.5596 42.8125L40.4805 30.0645Z"
-                          fill="#ECECEC"
-                          fillOpacity="0.55"
-                        />
-                      </g>
-                    </svg>
-                  </div>
-                </div>
-              </button>
-
-              <div className="mt-5 px-1 text-left">
-                <div className="flex gap-1 mb-2">
-                  {[...Array(5)].map((_, i) => (
-                    <Star
-                      key={i}
-                      size={14}
-                      fill={i < (patient.rating ?? 5) ? "#FBBF24" : "none"}
-                      className={
-                        i < (patient.rating ?? 5)
-                          ? "text-[#FBBF24]"
-                          : "text-gray-300"
-                      }
+                {item.type === "video" && (
+                  <>
+                    <span
+                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"
+                      aria-hidden="true"
                     />
-                  ))}
-                </div>
-                <h3 className="text-[#0F172A] font-bold text-lg lg:text-xl line-clamp-1">
-                  {patient.name || t("patient_fallback")}
-                </h3>
-                <p className="text-[#334155] text-xs font-bold mt-1 uppercase tracking-widest opacity-60">
-                  {patient.location || t("location_fallback")}
-                </p>
-              </div>
-            </article>
-          ))}
+                    <span className="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-[var(--color-brand-primary)] shadow-lg backdrop-blur-sm transition-transform duration-300 group-hover:scale-110">
+                      <Play size={20} fill="currentColor" aria-hidden="true" />
+                    </span>
+                    {item.duration && (
+                      <span className="pointer-events-none absolute bottom-3 right-3 rounded-full bg-black/65 px-2 py-0.5 text-[11px] font-semibold text-white">
+                        {item.duration}
+                      </span>
+                    )}
+                  </>
+                )}
+              </button>
+            );
+          })}
         </div>
       </div>
 
-      <nav
-        aria-label="Carousel Controls"
-        className="flex items-center justify-center gap-6 mt-12 w-full px-4"
-      >
-        <button
-          onClick={scrollPrev}
-          disabled={prevBtnDisabled}
-          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${prevBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-accent)] hover:bg-gray-50"}`}
-        >
-          <ChevronLeft size={28} strokeWidth={2.5} />
-        </button>
-        <button
-          onClick={scrollNext}
-          disabled={nextBtnDisabled}
-          className={`flex h-12 w-12 lg:h-14 lg:w-14 items-center justify-center rounded-full bg-white shadow-xl border border-gray-100 transition-all active:scale-90 ${nextBtnDisabled ? "opacity-30 cursor-not-allowed" : "text-[var(--color-brand-accent)] hover:bg-gray-50"}`}
-        >
-          <ChevronRight size={28} strokeWidth={2.5} />
-        </button>
-      </nav>
-
-      {/* On-Demand Lazy Loaded Video Overlay Backdrop */}
-      {activeVideoId && (
+      {activeItem && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-md p-4 transition-opacity duration-300"
-          onClick={() => setActiveVideoId(null)}
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 backdrop-blur-sm"
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeItem.type === "video" ? t("video_alt") : t("image_alt")}
+          onClick={close}
         >
-          <div
-            className="relative w-full max-w-[400px] aspect-[9/16] bg-black rounded-[32px] overflow-hidden shadow-2xl border border-white/10"
-            onClick={(e) => e.stopPropagation()}
+          <button
+            type="button"
+            onClick={close}
+            aria-label={t("close")}
+            className="absolute right-4 top-4 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white transition-colors hover:bg-white/25"
           >
-            <button
-              onClick={() => setActiveVideoId(null)}
-              className="absolute top-4 right-4 z-10 p-2 bg-black/60 text-white rounded-full hover:bg-black/90 transition-colors focus:outline-none"
-              aria-label="Close Video"
-            >
-              <X size={22} />
-            </button>
-            <iframe
-              className="w-full h-full"
-              src={`https://www.youtube.com/embed/${activeVideoId}?autoplay=1&modestbranding=1&rel=0`}
-              title="Patient Review Video"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-            />
+            <X size={24} />
+          </button>
+
+          <button
+            type="button"
+            onClick={(event) => {
+              event.stopPropagation();
+              showPrev();
+            }}
+            aria-label={t("previous")}
+            className="absolute left-2 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/15 text-white transition-colors hover:bg-white/25 sm:left-5"
+          >
+            <ChevronLeft size={26} />
+          </button>
+
+          <button
+            type="button"
+            onClick={(event) => {
+              event.stopPropagation();
+              showNext();
+            }}
+            aria-label={t("next")}
+            className="absolute right-2 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/15 text-white transition-colors hover:bg-white/25 sm:right-5"
+          >
+            <ChevronRight size={26} />
+          </button>
+
+          <div
+            className="flex max-h-[88vh] max-w-[95vw] items-center justify-center"
+            onClick={(event) => event.stopPropagation()}
+          >
+            {activeItem.type === "video" ? (
+              <video
+                key={activeItem.src}
+                src={activeItem.src}
+                poster={activeItem.poster}
+                controls
+                autoPlay
+                playsInline
+                className="max-h-[88vh] max-w-[95vw] rounded-xl bg-black"
+              />
+            ) : (
+              <Image
+                src={activeItem.src}
+                alt={t("image_alt")}
+                width={activeItem.width}
+                height={activeItem.height}
+                sizes="95vw"
+                className="h-auto max-h-[88vh] w-auto max-w-[95vw] rounded-xl object-contain"
+              />
+            )}
           </div>
         </div>
       )}

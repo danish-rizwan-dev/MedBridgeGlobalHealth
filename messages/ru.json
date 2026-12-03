@@ -125,34 +125,14 @@
   },
   "PatientStories": {
     "title": "Отзывы пациентов",
-    "patient_fallback": "Проверенный пациент",
-    "location_fallback": "Узбекистан",
-    "stories": [
-      {
-        "id": "lYIaCqUTA_c",
-        "rating": 5
-      },
-      {
-        "id": "Jvjsx4SYpAc",
-        "rating": 5
-      },
-      {
-        "id": "A1w5rJ2X-oU",
-        "rating": 5
-      },
-      {
-        "id": "YG_XPZTdcV4",
-        "rating": 5
-      },
-      {
-        "id": "ZjH2mOC3BTY",
-        "rating": 5
-      },
-      {
-        "id": "AHVdW1SZLuI",
-        "rating": 5
-      }
-    ]
+    "subtitle": "Реальные фото и видео отзывы пациентов, которым мы помогли.",
+    "image_alt": "Фото отзыва пациента",
+    "video_alt": "Видео отзыв пациента",
+    "play_video": "Воспроизвести видео",
+    "view_photo": "Открыть фото",
+    "close": "Закрыть",
+    "previous": "Назад",
+    "next": "Вперёд"
   },
   "ProcessFlow": {
     "title": "Как это работает",

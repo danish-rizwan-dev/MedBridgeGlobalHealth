@@ -620,35 +620,15 @@
     "highlight_3": "Complete Patient Support"
   },
   "PatientStories": {
-    "title": "Patient Stories",
-    "patient_fallback": "Verified Patient",
-    "location_fallback": "Uzbekistan",
-    "stories": [
-      {
-        "id": "lYIaCqUTA_c",
-        "rating": 5
-      },
-      {
-        "id": "Jvjsx4SYpAc",
-        "rating": 5
-      },
-      {
-        "id": "A1w5rJ2X-oU",
-        "rating": 5
-      },
-      {
-        "id": "YG_XPZTdcV4",
-        "rating": 5
-      },
-      {
-        "id": "ZjH2mOC3BTY",
-        "rating": 5
-      },
-      {
-        "id": "AHVdW1SZLuI",
-        "rating": 5
-      }
-    ]
+    "title": "Patient Feedback",
+    "subtitle": "Real photos and video messages from patients we have helped.",
+    "image_alt": "Patient feedback photo",
+    "video_alt": "Patient feedback video",
+    "play_video": "Play video",
+    "view_photo": "View photo",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
   },
   "ProcessFlow": {
     "title": "How it Works",
