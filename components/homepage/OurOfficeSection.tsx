@@ -138,61 +138,6 @@ export default function OurOfficeSection() {
               </div>
             </div>
 
-            {/* Qozog’iston Section */}
-            <div className="flex flex-col gap-3 md:gap-4">
-              {/* Increased font size for tablet view (md:text-3xl) */}
-              <h3 className="text-[var(--color-brand-primary-dark)] font-bold text-2xl md:text-3xl lg:text-[32px] leading-tight text-center lg:text-left">
-                {t('kazakhstan')}
-              </h3>
-              <div className="flex flex-row items-start justify-between lg:justify-start gap-4 md:gap-8">
-                {/* QR Code */}
-                <div
-                  className="relative order-2 lg:order-1 bg-white rounded-[10px] lg:rounded-[20px] p-1 lg:p-2 shadow-sm border border-gray-100 flex-shrink-0 w-[132px] h-[132px] md:w-[140px] md:h-[140px]"
-                >
-                  <Image
-                    src="/images/sections/our-offices/qr-qozogiston.png"
-                    alt="Kazakhstan QR Code"
-                    fill
-                    className="p-1 lg:p-2 object-contain"
-                  />
-                </div>
-
-                {/* Info Div -> md:w-auto lets content fully utilize space on iPad layout */}
-                <div
-                  className="order-1 lg:order-2 flex flex-col items-start lg:pt-4 w-[178px] md:w-auto lg:w-auto lg:flex-1 justify-start gap-3 md:gap-6 lg:gap-12"
-                >
-                  {/* Phones */}
-                  {SITE_CONFIG.contact.verified && (
-                    <div className="flex items-start">
-                      <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#334155] hover:text-[var(--color-brand-primary-dark)] transition-colors">
-                        <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
-                          <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
-                        </div>
-                        <span
-                          className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
-                          style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
-                        >
-                          {SITE_CONFIG.contact.displayPhone}
-                        </span>
-                      </a>
-                    </div>
-                  )}
-                  {/* Address */}
-                  <div className="flex items-start gap-2 lg:gap-4 text-[#334155]">
-                    <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative mt-0.5 lg:mt-0">
-                      <Image src="/images/sections/our-offices/location-icon.svg" alt="location" fill className="object-contain brand-icon" />
-                    </div>
-                    {/* Increased font size for tablet view (md:text-[18px]) and removed narrow max-w text constraints */}
-                    <span
-                      className="text-[15px] md:text-[18px] lg:text-[23px] text-left break-words lg:whitespace-normal max-w-[150px] md:max-w-none lg:max-w-none"
-                      style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "1.3" }}
-                    >
-                      {t('shymkent_addr')}
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* Right: Icon of location (Desktop Only) */}

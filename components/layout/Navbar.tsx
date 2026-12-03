@@ -288,7 +288,7 @@ export default function Navbar() {
             className="relative block w-[156px] min-[400px]:w-[168px] sm:w-[185px] lg:w-[212px] xl:w-[244px] 2xl:w-[264px] h-[44px] min-[400px]:h-[46px] sm:h-[50px] lg:h-[56px] xl:h-[64px] 2xl:h-[70px]"
           >
             <Image
-              src="/images/medbridgeglobalhealth.png"
+              src="/images/medbridgeglobalhealthlogo.png"
               alt="MedBridge Global Health"
               fill
               className="object-contain object-left"

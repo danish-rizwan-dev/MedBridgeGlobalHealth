@@ -711,9 +711,7 @@
   "OurOffices": {
     "title": "Our Offices",
     "uzbekistan": "Uzbekistan:",
-    "kazakhstan": "Kazakhstan:",
-    "tashkent_addr": "Toshkent shahri, Shifokorlar ko'chasi, 6B-uy",
-    "shymkent_addr": "Chimkent shahri, Tauke xon shohko'chasi, 130"
+    "tashkent_addr": "Toshkent shahri, Shifokorlar ko'chasi, 6B-uy"
   },
   "FAQ": {
     "title": "FAQs",

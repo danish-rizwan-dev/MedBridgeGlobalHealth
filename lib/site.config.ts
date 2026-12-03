@@ -9,7 +9,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://medbridgeglobalhea
 export const SITE_CONFIG = {
   name: "MedBridge Global Health",
   url: SITE_URL,
-  logo: "/images/medbridgeglobalhealth.png",
+  logo: "/images/medbridgeglobalhealthlogo.png",
   contact: {
     displayPhone: "+91 8421224985",
     telephone: "+918421224985",

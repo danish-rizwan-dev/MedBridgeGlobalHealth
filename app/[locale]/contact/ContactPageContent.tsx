@@ -36,11 +36,6 @@ export default function ContactPageContent({ locale }: { locale: string }) {
       address: o("tashkent_addr"),
       qr: "/images/sections/our-offices/qr-toshkent.svg",
     },
-    {
-      city: o("kazakhstan"),
-      address: o("shymkent_addr"),
-      qr: "/images/sections/our-offices/qr-qozogiston.png",
-    },
   ];
 
   const contactSchema = {

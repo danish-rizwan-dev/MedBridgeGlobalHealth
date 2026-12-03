@@ -203,7 +203,7 @@ export default function Footer() {
           <div className="flex flex-col gap-8 w-full lg:w-[250px] xl:w-[350px] lg:px-0 py-10 lg:py-0 items-start text-left flex-shrink-0">
             <Link href="/" className="relative block h-[88px] w-full max-w-[270px] xl:max-w-[290px]">
               <Image
-                src="/images/medbridgeglobalhealth.png"
+                src="/images/medbridgeglobalhealthlogo.png"
                 alt="MedBridge Global Health Logo"
                 fill
                 className="object-contain"
@@ -350,7 +350,7 @@ export default function Footer() {
         <div className="flex flex-col items-center text-center gap-6 mb-10">
           <Link href="/" className="relative block h-[72px] w-[230px] max-w-full sm:h-[82px] sm:w-[260px] md:w-[280px]">
             <Image
-              src="/images/medbridgeglobalhealth.png"
+              src="/images/medbridgeglobalhealthlogo.png"
               alt="MedBridge Global Health Logo"
               fill
               className="object-contain"
