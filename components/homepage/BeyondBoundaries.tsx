@@ -41,7 +41,7 @@ export default function BeyondBoundaries() {
 
       {/* --- MOBILE VIEW ONLY --- */}
       <div
-        className="relative z-10 flex h-[572px] w-full max-w-[314px] flex-col items-start overflow-hidden rounded-[34px] px-6 pt-7 pb-9 md:hidden"
+        className="relative z-10 flex min-h-[572px] w-full max-w-[314px] flex-col items-start overflow-hidden rounded-[34px] px-6 pt-7 pb-9 md:hidden"
         style={{ background: 'linear-gradient(180deg, var(--color-brand-primary) 0%, var(--color-brand-primary-dark) 100%)' }}
       >
         <div className="absolute inset-0 z-0 pointer-events-none opacity-100">
@@ -81,7 +81,7 @@ export default function BeyondBoundaries() {
         </div>
 
         {/* Know More and Contact Button Row */}
-        <div className="mt-auto flex w-full items-center gap-2">
+        <div className="mt-auto flex w-full flex-wrap items-center gap-x-2 gap-y-3">
           <Link
             href="/speciality"
             className="group flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-2 py-1 text-white font-bold text-[14px] transition-colors hover:bg-white/10"
