@@ -285,7 +285,7 @@ export default function Navbar() {
           <Link
             href="/"
             aria-label="MedBridge Global Health Home"
-            className="relative block w-[190px] min-[400px]:w-[205px] sm:w-[224px] lg:w-[233px] xl:w-[268px] 2xl:w-[290px] h-[44px] min-[400px]:h-[46px] sm:h-[50px] lg:h-[56px] xl:h-[64px] 2xl:h-[70px]"
+            className="relative block w-[247px] min-[400px]:w-[267px] sm:w-[291px] lg:w-[233px] xl:w-[268px] 2xl:w-[290px] h-[50px] min-[400px]:h-[54px] sm:h-[58px] lg:h-[56px] xl:h-[64px] 2xl:h-[70px]"
           >
             <Image
               src="/images/medbridgeglobalhealthlogo.png"
@@ -487,7 +487,6 @@ export default function Navbar() {
 
         {/* MOBILE & TABLET INTERFACE ACTIONS (below 1024px) */}
         <div className="lg:hidden flex items-center gap-2 sm:gap-3">
-          <LanguageSwitcher />
           <button
             type="button"
             className="flex items-center justify-center text-[var(--color-brand-primary)] p-1"
@@ -620,6 +619,9 @@ export default function Navbar() {
               </li>
             </ul>
             <div className="mt-auto pt-6 space-y-3">
+              <div className="flex justify-center pb-1">
+                <LanguageSwitcher />
+              </div>
               {SITE_CONFIG.contact.verified && (
                 <>
                   <a
