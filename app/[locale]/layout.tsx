@@ -70,8 +70,6 @@ export async function generateMetadata({
       languages: {
         'en': `${SITE_URL}/en`,
         'ru': `${SITE_URL}/ru`,
-        'kk': `${SITE_URL}/kk`,
-        'uz': `${SITE_URL}/uz`,
       },
     },
     authors: [{ name: "MedBridge Global Health" }],
@@ -99,7 +97,7 @@ export async function generateMetadata({
           alt: `${title} - Premium Medical Tourism & Treatment in India`,
         },
       ],
-      locale: locale === 'en' ? 'en_US' : locale === 'ru' ? 'ru_RU' : locale === 'kk' ? 'kk_KZ' : 'uz_UZ',
+      locale: locale === 'en' ? 'en_US' : 'ru_RU',
       type: "website",
     },
     twitter: {

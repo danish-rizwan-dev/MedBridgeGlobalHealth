@@ -22,7 +22,7 @@ export default function JsonLd() {
         "alternateName": ["MedBridge Global", "MedBridge Global Health", "MedBridgeGlobal"],
         "url": `https://medbridgeglobalhealth.com/${locale}`,
         "description": description,
-        "inLanguage": locale === 'en' ? 'en-US' : locale === 'ru' ? 'ru-RU' : locale === 'kk' ? 'kk-KZ' : 'uz-UZ',
+        "inLanguage": locale === 'en' ? 'en-US' : 'ru-RU',
       },
 
       // ── 2. MedicalOrganization ─────────────────
@@ -42,12 +42,12 @@ export default function JsonLd() {
         },
         "image": `${SITE_URL}/images/sections/hero/doctor.png`,
         "description": description,
-        "telephone": SITE_CONFIG.contact.telephone,
+        ...(SITE_CONFIG.contact.verified ? { "telephone": SITE_CONFIG.contact.telephone } : {}),
         "founder": {
           "@type": "Person",
           "name": SITE_CONFIG.founder.name,
-          "jobTitle": t('Leadership.founder_title'),
-          "description": t('Leadership.founder_bio_1'),
+          "jobTitle": t('Leadership.members.abdul-malik-khan.designation'),
+          "description": t('Leadership.members.abdul-malik-khan.biography'),
           "image": `${SITE_URL}${encodeURI(SITE_CONFIG.founder.image)}`
         },
         "medicalSpecialty": [
@@ -64,16 +64,18 @@ export default function JsonLd() {
           "addressLocality": "New Delhi",
           "addressCountry": "IN"
         },
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "contactType": "customer service",
-            "telephone": SITE_CONFIG.contact.telephone,
-            "url": SITE_CONFIG.contact.whatsappHref,
-            "areaServed": ["IN", "US", "GB", "AE", "SA", "NG", "KE", "UZ", "RU", "KZ"],
-            "availableLanguage": ["English", "Russian", "Kazakh", "Uzbek"]
-          }
-        ],
+        "contactPoint": SITE_CONFIG.contact.verified
+          ? [
+              {
+                "@type": "ContactPoint",
+                "contactType": "customer service",
+                "telephone": SITE_CONFIG.contact.telephone,
+                "url": SITE_CONFIG.contact.whatsappHref,
+                "areaServed": ["IN", "US", "GB", "AE", "SA", "NG", "KE", "UZ", "RU"],
+                "availableLanguage": ["English", "Russian"]
+              }
+            ]
+          : [],
         "sameAs": [
           "https://facebook.com/medbridgeglobalhealth",
           "https://twitter.com/medbridgeglobalhealth",
@@ -91,7 +93,7 @@ export default function JsonLd() {
         "isPartOf": { "@id": `https://medbridgeglobalhealth.com/${locale}/#website` },
         "about": { "@id": `https://medbridgeglobalhealth.com/${locale}/#organization` },
         "description": description,
-        "inLanguage": locale === 'en' ? 'en-US' : locale === 'ru' ? 'ru-RU' : locale === 'kk' ? 'kk-KZ' : 'uz-UZ'
+        "inLanguage": locale === 'en' ? 'en-US' : 'ru-RU'
       },
 
       // ── 4. BreadcrumbList ──────────────────────────────────────────

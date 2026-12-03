@@ -11,7 +11,7 @@ const ModelOfCare = dynamic(() => import("@/components/homepage/ModelOfCare"));
 const BeyondBoundaries = dynamic(() => import("@/components/homepage/BeyondBoundaries"));
 const BlogSection = dynamic(() => import("@/components/homepage/BlogSection"));
 const FAQSection = dynamic(() => import("@/components/homepage/FAQSection"));
-const FounderSection = dynamic(() => import("@/components/homepage/FounderSection"));
+const LeadershipSection = dynamic(() => import("@/components/homepage/LeadershipSection"));
 const ProcessFlow = dynamic(() => import("@/components/homepage/ProcessFlow"));
 const EnquirySection = dynamic(() => import("@/components/homepage/EnquirySection"));
 const Footer = dynamic(() => import("@/components/layout/Footer"));
@@ -36,7 +36,7 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
       <BeyondBoundaries />
       <BlogSection />
       <FAQSection />
-      <FounderSection />
+      <LeadershipSection />
       <EnquirySection />
       <Footer />
     </main>

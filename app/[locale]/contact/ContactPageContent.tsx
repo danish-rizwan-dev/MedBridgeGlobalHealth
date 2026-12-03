@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { Mail, Phone, MapPin, Clock, Send, CheckCircle, MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { SITE_CONFIG } from "@/lib/site.config";
+import { SITE_CONFIG, whatsappHrefFor } from "@/lib/site.config";
 
 export default function ContactPageContent({ locale }: { locale: string }) {
   const t = useTranslations("Navbar");
@@ -86,9 +86,10 @@ export default function ContactPageContent({ locale }: { locale: string }) {
 
       {/* Contact Cards */}
       <section className="max-w-[1100px] mx-auto px-6 -mt-12 relative z-20">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className={`grid grid-cols-1 gap-6 ${SITE_CONFIG.contact.verified ? "md:grid-cols-3" : "md:mx-auto md:max-w-[420px]"}`}>
+          {SITE_CONFIG.contact.verified && (
           <a
-            href={SITE_CONFIG.contact.whatsappHref}
+            href={whatsappHrefFor(locale)}
             target="_blank"
             rel="noopener noreferrer"
             className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-[var(--color-brand-border)] hover:shadow-xl transition-shadow"
@@ -101,7 +102,9 @@ export default function ContactPageContent({ locale }: { locale: string }) {
               {p("whatsapp_description")}
             </span>
           </a>
+          )}
 
+          {SITE_CONFIG.contact.verified && (
           <div className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-[var(--color-brand-border)] hover:shadow-xl transition-shadow">
             <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
               <Phone className="w-6 h-6 text-[var(--color-brand-primary)]" />
@@ -111,6 +114,7 @@ export default function ContactPageContent({ locale }: { locale: string }) {
               {SITE_CONFIG.contact.displayPhone}
             </a>
           </div>
+          )}
 
           <div className="flex flex-col items-center text-center bg-white rounded-[24px] p-8 shadow-lg border border-[var(--color-brand-border)] hover:shadow-xl transition-shadow">
             <div className="w-14 h-14 rounded-full bg-[var(--color-brand-surface)] flex items-center justify-center mb-4">
@@ -152,15 +156,17 @@ export default function ContactPageContent({ locale }: { locale: string }) {
                     </div>
 
                     <div className="flex flex-col gap-3 min-w-0">
-                      <div className="flex items-start gap-2">
-                        <Phone className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
-                        <a
-                          href={SITE_CONFIG.contact.phoneHref}
-                          className="text-[#334155] font-medium hover:text-[var(--color-brand-primary-dark)] transition-colors break-words"
-                        >
-                          {SITE_CONFIG.contact.displayPhone}
-                        </a>
-                      </div>
+                      {SITE_CONFIG.contact.verified && (
+                        <div className="flex items-start gap-2">
+                          <Phone className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
+                          <a
+                            href={SITE_CONFIG.contact.phoneHref}
+                            className="text-[#334155] font-medium hover:text-[var(--color-brand-primary-dark)] transition-colors break-words"
+                          >
+                            {SITE_CONFIG.contact.displayPhone}
+                          </a>
+                        </div>
+                      )}
                       <div className="flex items-start gap-2">
                         <MapPin className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
                         <p className="text-[#334155] font-medium">{office.address}</p>
@@ -285,22 +291,26 @@ export default function ContactPageContent({ locale }: { locale: string }) {
           {p("immediate_text")}
         </p>
         <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
-          <a
-            href={SITE_CONFIG.contact.phoneHref}
-            className="inline-flex items-center gap-2 px-8 py-4 bg-white text-[var(--color-brand-accent)] font-bold rounded-full hover:bg-gray-100 transition-all"
-          >
-            <Phone className="w-5 h-5" />
-            {SITE_CONFIG.contact.displayPhone}
-          </a>
-          <a
-            href={SITE_CONFIG.contact.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all"
-          >
-            <MessageCircle className="w-5 h-5" />
-            {c("whatsapp")}
-          </a>
+          {SITE_CONFIG.contact.verified && (
+            <>
+              <a
+                href={SITE_CONFIG.contact.phoneHref}
+                className="inline-flex items-center gap-2 px-8 py-4 bg-white text-[var(--color-brand-accent)] font-bold rounded-full hover:bg-gray-100 transition-all"
+              >
+                <Phone className="w-5 h-5" />
+                {SITE_CONFIG.contact.displayPhone}
+              </a>
+              <a
+                href={whatsappHrefFor(locale)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all"
+              >
+                <MessageCircle className="w-5 h-5" />
+                {c("whatsapp")}
+              </a>
+            </>
+          )}
           <button
             onClick={() => window.dispatchEvent(new CustomEvent("open-consultation-modal"))}
             className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all cursor-pointer"

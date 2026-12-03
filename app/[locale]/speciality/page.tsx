@@ -13,10 +13,6 @@ export async function generateMetadata({
   return {
     title: locale === 'ru' 
       ? 'Медицинские направления в Индии' 
-      : locale === 'uz'
-      ? 'Tibbiy Yo\'nalishlar Hindistonda'
-      : locale === 'kk'
-      ? 'Үндістандағы Медициналық Бағыттар'
       : 'Our Medical Specialities',
     description: "Explore our range of medical specialities in India including Cardiac Care, Neurosciences, Oncology, and Orthopaedics with affordable world-class treatment.",
     keywords: ["Medical Specialities India", "Best Cardiology India", "Cancer Treatment India", "Neuroscience Hospitals India"],
@@ -34,125 +30,117 @@ export default async function SpecialityPage({
 
   const tTitle = locale === 'ru' 
     ? 'Наши медицинские направления' 
-    : locale === 'uz'
-    ? 'Bizning Tibbiy Yo\'nalishlarimiz'
-    : locale === 'kk'
-    ? 'Біздің Медициналық Бағыттарымыз'
     : 'Our Specialities';
 
   const tButton = locale === 'ru'
     ? 'Подробнее'
-    : locale === 'uz'
-    ? 'Batafsil'
-    : locale === 'kk'
-    ? 'Толығырақ'
     : 'Know More';
 
   const specialities = [
     {
-      title: locale === 'ru' ? "Кардиология" : locale === 'uz' ? "Kardiologiya" : locale === 'kk' ? "Кардиология" : "Cardiological Assistance",
+      title: locale === 'ru' ? "Кардиология" : "Cardiological Assistance",
       slug: "cardiological-assistance",
       icon: "/images/sections/specialities/cardiac.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Ортопедия" : locale === 'uz' ? "Ortopediya" : locale === 'kk' ? "Ортопедия" : "Orthopedics",
+      title: locale === 'ru' ? "Ортопедия" : "Orthopedics",
       slug: "orthopedics",
       icon: "/images/sections/specialities/ortho.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Лечение рака" : locale === 'uz' ? "Saratonni Davolash" : locale === 'kk' ? "Ракты Емдеу" : "Cancer Treatment",
+      title: locale === 'ru' ? "Лечение рака" : "Cancer Treatment",
       slug: "cancer-treatment",
       icon: "/images/sections/specialities/cancer.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Неврология" : locale === 'uz' ? "Nevrologiya" : locale === 'kk' ? "Неврология" : "Neuroscience",
+      title: locale === 'ru' ? "Неврология" : "Neuroscience",
       slug: "neuroscience",
       icon: "/images/sections/specialities/neuro.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Гастроэнтерология" : locale === 'uz' ? "Gastroenterologiya" : locale === 'kk' ? "Гастроэнтерология" : "Gastrosciences",
+      title: locale === 'ru' ? "Гастроэнтерология" : "Gastrosciences",
       slug: "gastrosciences",
       icon: "/images/sections/specialities/gastro.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Трансплантация печени" : locale === 'uz' ? "Jigar Ko'chirish" : locale === 'kk' ? "Бауыр Аударып Салу" : "Liver Transplant",
+      title: locale === 'ru' ? "Трансплантация печени" : "Liver Transplant",
       slug: "liver-transplant",
       icon: "/images/sections/specialities/liver.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Трансплантация легких" : locale === 'uz' ? "O'pka Ko'chirish" : locale === 'kk' ? "Өкпе Аударып Салу" : "Lung Transplantation",
+      title: locale === 'ru' ? "Трансплантация легких" : "Lung Transplantation",
       slug: "lung-transplantation",
       icon: "/images/sections/specialities/lungs.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Акушерство и гинекология" : locale === 'uz' ? "Akusherlik va Ginekologiya" : locale === 'kk' ? "Акушерлік және гинекология" : "Obstetrics And Gynecology",
+      title: locale === 'ru' ? "Акушерство и гинекология" : "Obstetrics And Gynecology",
       slug: "obstetrics-and-gynecology",
       icon: "/images/sections/specialities/gyno.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Пластическая хирургия" : locale === 'uz' ? "Plastik Jarrohlik" : locale === 'kk' ? "Пластикалық Хирургия" : "Plastic & Aesthetic Surgery",
+      title: locale === 'ru' ? "Пластическая хирургия" : "Plastic & Aesthetic Surgery",
       slug: "plastic-aesthetic-and-reconstructive-surgery",
       icon: "/images/sections/specialities/plasticSurgery.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Онкогинекология" : locale === 'uz' ? "Ginekologik Onkologiya" : locale === 'kk' ? "Онкогинекология" : "Gynecological Oncology",
+      title: locale === 'ru' ? "Онкогинекология" : "Gynecological Oncology",
       slug: "gynecology-and-gynecological-oncology",
       icon: "/images/sections/specialities/GynecologicalOncology.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Ревматология и иммунология" : locale === 'uz' ? "Revmatologiya va Immunologiya" : locale === 'kk' ? "Ревматология және Иммунология" : "Rheumatology & Immunology",
+      title: locale === 'ru' ? "Ревматология и иммунология" : "Rheumatology & Immunology",
       slug: "rheumatology-and-immunology",
       icon: "/images/sections/specialities/RheumatologyImmunology.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Сосудистая хирургия" : locale === 'uz' ? "Qon Tomir Jarrohligi" : locale === 'kk' ? "Қантамыр Хирургиясы" : "Vascular Surgery",
+      title: locale === 'ru' ? "Сосудистая хирургия" : "Vascular Surgery",
       slug: "peripheral-vascular-and-endovascular-sciences",
       icon: "/images/sections/specialities/PeripheralVascularandEndovascularSciences.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Офтальмология" : locale === 'uz' ? "Oftalmologiya" : locale === 'kk' ? "Офтальмология" : "Ophthalmology",
+      title: locale === 'ru' ? "Офтальмология" : "Ophthalmology",
       slug: "ophthalmology",
       icon: "/images/sections/specialities/Ophthalmology.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Трансплантация костного мозга" : locale === 'uz' ? "Suyak Ko'migi Transplantatsiyasi" : locale === 'kk' ? "Сүйек кемігін трансплантациялау" : "Bone Marrow Transplant",
+      title: locale === 'ru' ? "Трансплантация костного мозга" : "Bone Marrow Transplant",
       slug: "bone-marrow-transplant",
       icon: "/images/sections/specialities/Bonemarrowtransplant.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Эндокринология и диабетология" : locale === 'uz' ? "Endokrinologiya va Diabetologiya" : locale === 'kk' ? "Эндокринология және Диабетология" : "Endocrinology & Diabetology",
+      title: locale === 'ru' ? "Эндокринология и диабетология" : "Endocrinology & Diabetology",
       slug: "endocrinology-and-diabetology",
       icon: "/images/sections/specialities/EndocrinologyDiabetology.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Трансплантация почки" : locale === 'uz' ? "Buyrak Ko'chirish" : locale === 'kk' ? "Бүйрек Аударып Салу" : "Kidney Transplant",
+      title: locale === 'ru' ? "Трансплантация почки" : "Kidney Transplant",
       slug: "kidney-transplant",
       icon: "/images/sections/specialities/KidneyTransplant.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "Пульмонология" : locale === 'uz' ? "Pulmonologiya" : locale === 'kk' ? "Пульмонология" : "Respiratory Medicine",
+      title: locale === 'ru' ? "Пульмонология" : "Respiratory Medicine",
       slug: "respiratory-medicine-and-sleep-medicine",
       icon: "/images/sections/specialities/RespiratoryMedicine.svg",
       implemented: true
     },
     {
-      title: locale === 'ru' ? "ЛОР и хирургия головы/шеи" : locale === 'uz' ? "LOR va Bosh-Bo'yin Jarrohligi" : locale === 'kk' ? "ЛОР және Бас-Мойын Хирургиясы" : "ENT & Head-Neck Surgery",
+      title: locale === 'ru' ? "ЛОР и хирургия головы/шеи" : "ENT & Head-Neck Surgery",
       slug: "ent-head-and-neck-surgery",
       icon: "/images/sections/specialities/ENTHeadNeckSurgery.svg",
       implemented: true

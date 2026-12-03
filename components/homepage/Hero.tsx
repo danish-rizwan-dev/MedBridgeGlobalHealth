@@ -19,13 +19,9 @@ export default function Hero() {
   const t = useTranslations("Hero");
   const locale = useLocale();
   const headingSizeClass =
-    locale === "kk"
-      ? "text-[30px] min-[400px]:text-[32px] md:text-[46px] lg:text-[58px]"
-      : locale === "uz"
-        ? "text-[30px] min-[400px]:text-[32px] md:text-[48px] lg:text-[60px]"
-        : locale === "ru"
-          ? "text-[30px] min-[400px]:text-[32px] md:text-[48px] lg:text-[60px]"
-          : "text-[30px] min-[400px]:text-[34px] md:text-[52px] lg:text-[66px]";
+    locale === "ru"
+      ? "text-[30px] min-[400px]:text-[32px] md:text-[48px] lg:text-[60px]"
+      : "text-[30px] min-[400px]:text-[34px] md:text-[52px] lg:text-[66px]";
 
   return (
     <section

@@ -107,7 +107,11 @@ export default function ConsultationModal() {
   const [ageRange, setAgeRange] = useState("");
   const [message, setMessage] = useState("");
 
-  const defaultCountry = countryPhoneCodes.find(c => c.localeCode.toLowerCase() === locale.toLowerCase()) || countryPhoneCodes[0];
+  // Locale-aware default: English visitors default to India (+91),
+  // Russian visitors default to Russia (+7). Never Afghanistan.
+  const defaultCountry =
+    countryPhoneCodes.find((c) => c.flag === (locale === "ru" ? "RU" : "IN")) ||
+    countryPhoneCodes.find((c) => c.flag === "IN")!;
   const [selectedCountry, setSelectedCountry] = useState<CountryPhoneCode>(defaultCountry);
   const [isCountryDropdownOpen, setIsCountryDropdownOpen] = useState(false);
   const [countrySearch, setCountrySearch] = useState("");

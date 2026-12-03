@@ -17,8 +17,6 @@ export default function LanguageSwitcher() {
   const languages = [
     { code: "en", name: "English", symbol: "EN", flag: "🇺🇸" },
     { code: "ru", name: "Русский", symbol: "RU", flag: "🇷🇺" },
-    { code: "kk", name: "Қазақ", symbol: "KK", flag: "🇰🇿" },
-    { code: "uz", name: "O'zbek", symbol: "UZ", flag: "🇺🇿" },
   ];
 
   const currentLanguage = languages.find((lang) => lang.code === locale) || languages[0];

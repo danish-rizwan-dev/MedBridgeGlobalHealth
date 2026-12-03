@@ -167,7 +167,7 @@ const StepArrow = ({ rotate = 0, isVertical = false }: { rotate?: number, isVert
 function ProcessCard({ step }: { step: any }) {
   const isWider = step.id === 8;
   const locale = useLocale();
-  const isLongLocale = locale === 'kk' || locale === 'uz' || locale === 'ru';
+  const isLongLocale = locale === 'ru';
   
   return (
     <article className="relative group shrink-0">

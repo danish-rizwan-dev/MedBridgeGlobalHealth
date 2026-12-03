@@ -4,8 +4,8 @@ import { useState } from "react";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import { Facebook, Twitter, Instagram, Youtube, ChevronDown, Phone, MessageCircle } from "lucide-react";
-import { useTranslations } from 'next-intl';
-import { SITE_CONFIG } from "@/lib/site.config";
+import { useTranslations, useLocale } from 'next-intl';
+import { SITE_CONFIG, whatsappHrefFor } from "@/lib/site.config";
 
 const FacebookIcon = () => (
   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -132,6 +132,7 @@ const PhonePeLogo = () => (
 
 export default function Footer() {
   const t = useTranslations('Footer');
+  const locale = useLocale();
   const c = useTranslations('Contact');
   const currentYear = new Date().getFullYear();
   const [openSections, setOpenSections] = useState<Record<number, boolean>>({});
@@ -215,14 +216,18 @@ export default function Footer() {
             </p>
 
             <div className="flex flex-col gap-3 text-[14px] font-semibold">
-              <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 text-[var(--color-brand-primary-dark)] hover:text-[var(--color-brand-primary)] transition-colors">
-                <Phone size={17} aria-hidden="true" />
-                <span>{c('call_now')}: {SITE_CONFIG.contact.displayPhone}</span>
-              </a>
-              <a href={SITE_CONFIG.contact.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[var(--color-brand-accent)] hover:text-[var(--color-brand-primary)] transition-colors">
-                <MessageCircle size={18} aria-hidden="true" />
-                {c('whatsapp')}
-              </a>
+              {SITE_CONFIG.contact.verified && (
+                <>
+                  <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 text-[var(--color-brand-primary-dark)] hover:text-[var(--color-brand-primary)] transition-colors">
+                    <Phone size={17} aria-hidden="true" />
+                    <span>{c('call_now')}: {SITE_CONFIG.contact.displayPhone}</span>
+                  </a>
+                  <a href={whatsappHrefFor(locale)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[var(--color-brand-accent)] hover:text-[var(--color-brand-primary)] transition-colors">
+                    <MessageCircle size={18} aria-hidden="true" />
+                    {c('whatsapp')}
+                  </a>
+                </>
+              )}
             </div>
 
             <nav className="flex gap-6 text-[#334155]" aria-label="Social Media Links">
@@ -355,14 +360,18 @@ export default function Footer() {
             {t('desc')}
           </p>
           <div className="flex flex-col items-center gap-3 text-[14px] font-semibold">
-            <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 text-[var(--color-brand-primary-dark)]">
-              <Phone size={17} aria-hidden="true" />
-              <span>{c('call_now')}: {SITE_CONFIG.contact.displayPhone}</span>
-            </a>
-            <a href={SITE_CONFIG.contact.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[var(--color-brand-accent)]">
-              <MessageCircle size={18} aria-hidden="true" />
-              {c('whatsapp')}
-            </a>
+            {SITE_CONFIG.contact.verified && (
+              <>
+                <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 text-[var(--color-brand-primary-dark)]">
+                  <Phone size={17} aria-hidden="true" />
+                  <span>{c('call_now')}: {SITE_CONFIG.contact.displayPhone}</span>
+                </a>
+                <a href={whatsappHrefFor(locale)} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[var(--color-brand-accent)]">
+                  <MessageCircle size={18} aria-hidden="true" />
+                  {c('whatsapp')}
+                </a>
+              </>
+            )}
           </div>
         </div>
 

@@ -5,7 +5,7 @@ import { ArrowRight, Globe, Stethoscope ,Sparkles , Hospital , Users} from "luci
 import { Link } from "@/i18n/routing";
 import { SITE_CONFIG } from "@/lib/site.config";
 
-type Locale = "en" | "ru" | "uz" | "kk";
+type Locale = "en" | "ru";
 const tr = (locale: Locale, labels: Record<string, string>) => labels[locale] || labels.en;
 
 export default function MedicalServicesPageContent({ locale }: { locale: string }) {
@@ -13,32 +13,26 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
 
   const services = [
     {
-      title: { en: "Comprehensive Medical Services", ru: "Полный спектр медицинских услуг", uz: "To'liq tibbiy xizmatlar", kk: "Кең ауқымды медициналық қызметтер" },
+      title: { en: "Comprehensive Medical Services", ru: "Полный спектр медицинских услуг" },
       description: {
         en: "MedBridge Global Health connects international patients with top-quality care across cardiology, orthopedics, oncology, neurology, and more.",
         ru: "MedBridge Global Health обеспечивает международных пациентов качественной помощью в кардиологии, ортопедии, онкологии, неврологии и других направлениях.",
-        uz: "MedBridge Global Health xalqaro bemorlarni kardiologiya, ortopediya, onkologiya, nevrologiya va boshqa sohalarda yuqori sifatli yordam bilan bog'laydi.",
-        kk: "MedBridge Global Health халықаралық науқастарды кардиология, ортопедия, онкология, неврология және басқа салаларда сапалы көмекпен қамтамасыз етеді.",
       },
       icon: Sparkles,
     },
     {
-      title: { en: "Trusted Partner Hospitals", ru: "Надёжные партнёры", uz: "Ishonchli shifoxonalar", kk: "Сенімді серіктес ауруханалар" },
+      title: { en: "Trusted Partner Hospitals", ru: "Надёжные партнёры" },
       description: {
         en: "Partner hospitals are accredited by JCI and NABH to ensure patient safety and international standards.",
         ru: "Партнёрские больницы аккредитованы JCI и NABH для обеспечения безопасности пациентов и международных стандартов.",
-        uz: "Hamkor shifoxonalar XCI va NABH tomonidan akkreditatsiyalangan bo'lib, bemor xavfsizligi va xalqaro standartlarni ta'minlaydi.",
-        kk: "Серіктес ауруханалар JCI және NABH аккредитациясынан өтіп, науқас қауіпсіздігі мен халықаралық стандарттарды қамтамасыз етеді.",
       },
       icon: Hospital,
     },
     {
-      title: { en: "Personalised Care Pathways", ru: "Персонализированные планы", uz: "Shaxsiylashtirilgan parvarish yo'llari", kk: "Жеке күтім жоспарлары" },
+      title: { en: "Personalised Care Pathways", ru: "Персонализированные планы" },
       description: {
         en: "Our coordinators tailor treatment plans, hospital selection, and travel support to your medical needs.",
         ru: "Наши координаторы подбирают планы лечения, выбор больницы и поддержку поездки под ваши потребности.",
-        uz: "Uzoq boshqaruvchilarimiz davolash rejalari, shifoxona tanlovi va sayohat yordamini sizning tibbiy ehtiyojlaringizga moslashtiradi.",
-        kk: "Координаторларымыз емдеу жоспарын, аурухана таңдауын және сапар қолдауын сіздің медициналық қажеттіліктеріңізге бейімдейді.",
       },
       icon: Users,
     },
@@ -46,33 +40,33 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
 
   const highlightCards = [
     {
-      label: { en: "Cardiology", ru: "Кардиология", uz: "Kardiologiya", kk: "Кардиология" },
-      description: { en: "Advanced heart care, bypass surgery, and minimally invasive interventions.", ru: "Передовая кардиологическая помощь, шунтирование и малоинвазивные вмешательства.", uz: "Yurak bo'yicha ilg'or yordam, bypass jarrohligi va kam invaziv aralashuvlar.", kk: "Көрсетілген кардиологиялық көмек, шунттеу және аз инвазивті әдістер." },
+      label: { en: "Cardiology", ru: "Кардиология" },
+      description: { en: "Advanced heart care, bypass surgery, and minimally invasive interventions.", ru: "Передовая кардиологическая помощь, шунтирование и малоинвазивные вмешательства." },
     },
     {
-      label: { en: "Orthopedics", ru: "Ортопедия", uz: "Ortopediya", kk: "Ортопедия" },
-      description: { en: "Joint replacements, spinal surgery, and sports injury recovery.", ru: "Замена суставов, позвоночная хирургия и восстановление после травм.", uz: "Bo'g'im almashtirish, umurtqa jarrohligi va sport jarohatlarini tiklash.", kk: "Тірек-қимыл аппараты, арқа хирургиясы және спорттық жарақаттан қалпына келтіру." },
+      label: { en: "Orthopedics", ru: "Ортопедия" },
+      description: { en: "Joint replacements, spinal surgery, and sports injury recovery.", ru: "Замена суставов, позвоночная хирургия и восстановление после травм." },
     },
     {
-      label: { en: "Oncology", ru: "Онкология", uz: "Onkologiya", kk: "Онкология" },
-      description: { en: "Comprehensive cancer treatment with precision surgery and chemotherapy support.", ru: "Комплексная онкологическая помощь с точной хирургией и химиотерапией.", uz: "Aniq jarrohlik va kimyoterapiya yordami bilan to'liq onkologik davolash.", kk: "Дәл хирургия және химия терапиясы көмегімен толық онкологиялық көмек." },
+      label: { en: "Oncology", ru: "Онкология" },
+      description: { en: "Comprehensive cancer treatment with precision surgery and chemotherapy support.", ru: "Комплексная онкологическая помощь с точной хирургией и химиотерапией." },
     },
   ];
 
   const contactCards = [
     {
-      title: { en: "Free Consultation", ru: "Бесплатная консультация", uz: "Bepul maslahat", kk: "Тегін кеңес" },
-      description: { en: "Speak with a coordinator about your condition and treatment options.", ru: "Поговорите с координатором о вашей болезни и вариантах лечения.", uz: "Holatingiz va davolash variantlari haqida koordinator bilan gaplashing.", kk: "Жағдайыңыз және емдеу нұсқалары туралы үйлестірушімен сөйлесіңіз." },
+      title: { en: "Free Consultation", ru: "Бесплатная консультация" },
+      description: { en: "Speak with a coordinator about your condition and treatment options.", ru: "Поговорите с координатором о вашей болезни и вариантах лечения." },
       href: "/contact",
     },
     {
-      title: { en: "Treatment Estimate", ru: "Оценка стоимости", uz: "Davolash narxini baholash", kk: "Емдеу құнын бағалау" },
-      description: { en: "Receive a clear cost estimate for your planned procedure.", ru: "Получите понятную оценку стоимости вашей запланированной процедуры.", uz: "Rejalashtirilgan jarrohingiz uchun aniq narx bahosini oling.", kk: "Жоспарланған процедураңыз үшін нақты баға алыңыз." },
+      title: { en: "Treatment Estimate", ru: "Оценка стоимости" },
+      description: { en: "Receive a clear cost estimate for your planned procedure.", ru: "Получите понятную оценку стоимости вашей запланированной процедуры." },
       href: "/treatment-cost-estimate",
     },
     {
-      title: { en: "Visa Assistance", ru: "Помощь с визой", uz: "Viza yordami", kk: "Виза көмегі" },
-      description: { en: "Prepare all travel and medical visa documents without stress.", ru: "Подготовьте все документы для поездки и визы без стресса.", uz: "Sayohat va tibbiy viza hujjatlarini stresslarsiz tayyorlang.", kk: "Сапар және медициналық виза құжаттарын стресссіз дайындаңыз." },
+      title: { en: "Visa Assistance", ru: "Помощь с визой" },
+      description: { en: "Prepare all travel and medical visa documents without stress.", ru: "Подготовьте все документы для поездки и визы без стресса." },
       href: "/medical-visa-assistance",
     },
   ];
@@ -85,21 +79,21 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-2 bg-white/15 text-white text-sm font-bold px-4 py-1.5 rounded-full mb-5 backdrop-blur-sm">
               <Stethoscope className="w-4 h-4" />
-              {tr(l, { en: "Medical Services in India", ru: "Медицинские услуги в Индии", uz: "Hindistondagi tibbiy xizmatlar", kk: "Үндістандағы медициналық қызметтер" })}
+              {tr(l, { en: "Medical Services in India", ru: "Медицинские услуги в Индии" })}
             </span>
             <h1 className="font-montserrat font-bold text-4xl lg:text-[56px] leading-tight mb-6">
-              {tr(l, { en: "World-Class Treatment Across India’s Top Hospitals", ru: "Мировой уровень лечения в лучших больницах Индии", uz: "Hindistonning eng yaxshi shifoxonalarida jahon darajasidagi davolanish", kk: "Үндістанның жетекші ауруханаларында әлемдік деңгейдегі ем" })}
+              {tr(l, { en: "World-Class Treatment Across India’s Top Hospitals", ru: "Мировой уровень лечения в лучших больницах Индии" })}
             </h1>
             <p className="max-w-2xl text-base lg:text-xl text-white/90 leading-relaxed">
-              {tr(l, { en: "From complex surgery to rehabilitation, MedBridge Global Health helps international patients navigate medical services, hospital appointments, and complete travel support.", ru: "От сложных операций до реабилитации — MedBridge Global Health помогает международным пациентам ориентироваться в медицинских услугах, записях в больницу и поддержке путешествий.", uz: "Murakkab jarrohlikdan tiklanishga qadar — MedBridge Global Health xalqaro bemorlarga tibbiy xizmatlar, shifoxona tayinlash va sayohat yordamida yo‘l-yo‘riq ko‘rsatadi.", kk: "Күрделі хирургиядан реабилитацияға дейін — MedBridge Global Health халықаралық науқастарға медициналық қызметтерді, аурухана қабылдауларын және толық сапар қолдауын ұйымдастыруға көмектеседі." })}
+              {tr(l, { en: "From complex surgery to rehabilitation, MedBridge Global Health helps international patients navigate medical services, hospital appointments, and complete travel support.", ru: "От сложных операций до реабилитации — MedBridge Global Health помогает международным пациентам ориентироваться в медицинских услугах, записях в больницу и поддержке путешествий." })}
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4">
               <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-[var(--color-brand-accent)] font-bold shadow-lg shadow-[#00000020] hover:opacity-95 transition">
-                {tr(l, { en: "Get Started", ru: "Начать", uz: "Boshlash", kk: "Бастау" })}
+                {tr(l, { en: "Get Started", ru: "Начать" })}
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link href="/treatment-cost-estimate" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/60 bg-white/10 px-6 py-3 text-white font-semibold hover:bg-white/20 transition">
-                {tr(l, { en: "Estimate Treatment Cost", ru: "Оценить стоимость", uz: "Davolash narxini baholash", kk: "Емдеу құнын бағалау" })}
+                {tr(l, { en: "Estimate Treatment Cost", ru: "Оценить стоимость" })}
               </Link>
             </div>
           </div>
@@ -124,10 +118,10 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
         <div className="max-w-[1200px] mx-auto px-6">
           <div className="text-center mb-12">
             <span className="inline-flex items-center justify-center rounded-full bg-[var(--color-brand-surface-strong)] px-4 py-1 text-sm font-semibold text-[var(--color-brand-primary-dark)] mb-4">
-              {tr(l, { en: "Featured Services", ru: "Популярные услуги", uz: "Mavjud xizmatlar", kk: "Таңдамалы қызметтер" })}
+              {tr(l, { en: "Featured Services", ru: "Популярные услуги" })}
             </span>
             <h2 className="font-montserrat font-bold text-3xl lg:text-4xl leading-tight">
-              {tr(l, { en: "Specialist Services for Every Treatment Need", ru: "Специализированные услуги для любого лечения", uz: "Har qanday davolash ehtiyoji uchun mutaxassislik xizmatlari", kk: "Әрбір емдеу қажеттілігіне арналған мамандандырылған қызметтер" })}
+              {tr(l, { en: "Specialist Services for Every Treatment Need", ru: "Специализированные услуги для любого лечения" })}
             </h2>
           </div>
 
@@ -161,13 +155,13 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
           <div className="grid gap-10 lg:grid-cols-2 items-center">
             <div>
               <p className="text-sm uppercase tracking-[0.24em] text-[var(--color-brand-surface-strong)] font-bold mb-4">
-                {tr(l, { en: "Need help now?", ru: "Нужна помощь сейчас?", uz: "Endi yordam kerakmi?", kk: "Қазір көмек керек пе?" })}
+                {tr(l, { en: "Need help now?", ru: "Нужна помощь сейчас?" })}
               </p>
               <h2 className="font-montserrat font-bold text-3xl lg:text-4xl leading-tight mb-4">
-                {tr(l, { en: "Speak to a medical coordinator today", ru: "Поговорите с медицинским координатором сегодня", uz: "Bugun tibbiy kordinator bilan gaplashing", kk: "Бүгін медициналық үйлестірушімен сөйлесіңіз" })}
+                {tr(l, { en: "Speak to a medical coordinator today", ru: "Поговорите с медицинским координатором сегодня" })}
               </h2>
               <p className="text-[var(--color-brand-surface)] text-sm lg:text-base leading-relaxed max-w-2xl">
-                {tr(l, { en: "We arrange hospital appointments, treatment plans, and travel support so you can focus on recovery.", ru: "Мы организуем записи в больницы, планы лечения и поддержку поездки, чтобы вы могли сосредоточиться на восстановлении.", uz: "Biz shifoxona uchrashuvlari, davolash rejasi va sayohat yordamini tashkil qilamiz, siz tiklanishga e'tibor qaratasiz.", kk: "Біз аурухана қабылдауларын, емдеу жоспарларын және сапар қолдауын ұйымдастырамыз, сіз қалпына келуге көңіл бөле аласыз." })}
+                {tr(l, { en: "We arrange hospital appointments, treatment plans, and travel support so you can focus on recovery.", ru: "Мы организуем записи в больницы, планы лечения и поддержку поездки, чтобы вы могли сосредоточиться на восстановлении." })}
               </p>
             </div>
             <div className="rounded-[32px] bg-white p-10 text-[#0F172A] shadow-xl">
@@ -176,18 +170,22 @@ export default function MedicalServicesPageContent({ locale }: { locale: string 
                   <Globe className="w-6 h-6" />
                 </div>
                 <div>
-                  <p className="text-sm uppercase tracking-[0.24em] text-[var(--color-brand-primary)] font-bold mb-1">{tr(l, { en: "Call us", ru: "Позвоните нам", uz: "Qo'ng'iroq qiling", kk: "Бізге қоңырау шалыңыз" })}</p>
-                  <a href={SITE_CONFIG.contact.phoneHref} className="font-semibold text-xl hover:text-[var(--color-brand-primary-dark)] transition-colors">
-                    {SITE_CONFIG.contact.displayPhone}
-                  </a>
+                  {SITE_CONFIG.contact.verified && (
+                    <>
+                      <p className="text-sm uppercase tracking-[0.24em] text-[var(--color-brand-primary)] font-bold mb-1">{tr(l, { en: "Call us", ru: "Позвоните нам" })}</p>
+                      <a href={SITE_CONFIG.contact.phoneHref} className="font-semibold text-xl hover:text-[var(--color-brand-primary-dark)] transition-colors">
+                        {SITE_CONFIG.contact.displayPhone}
+                      </a>
+                    </>
+                  )}
                 </div>
               </div>
               <p className="text-[#334155] text-sm leading-relaxed mb-8">
-                {tr(l, { en: "International patients can contact us for a free medical services consultation.", ru: "Международные пациенты могут связаться с нами для бесплатной консультации по медицинским услугам.", uz: "Xalqaro bemorlar bepul tibbiy xizmatlar bo'yicha maslahat olishlari mumkin.", kk: "Халықаралық науқастар бізбен медициналық қызметтер бойынша тегін кеңес алу үшін байланыса алады." })}
+                {tr(l, { en: "International patients can contact us for a free medical services consultation.", ru: "Международные пациенты могут связаться с нами для бесплатной консультации по медицинским услугам." })}
               </p>
               <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-[var(--color-brand-accent)] px-6 py-3 text-white font-bold hover:bg-teal-700 transition">
                 <ArrowRight className="w-4 h-4" />
-                {tr(l, { en: "Contact Us", ru: "Свяжитесь с нами", uz: "Biz bilan bog'laning", kk: "Бізбен хабарласыңыз" })}
+                {tr(l, { en: "Contact Us", ru: "Свяжитесь с нами" })}
               </Link>
             </div>
           </div>

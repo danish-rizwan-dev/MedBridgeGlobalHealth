@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { SEO_CONFIG } from "@/lib/seo.config";
 import { doctors } from "@/components/doctors/data";
+import { leaders } from "@/lib/leadership";
 
 // Map of URL slugs
 const slugs = [
@@ -24,7 +25,7 @@ const slugs = [
   "ent-head-and-neck-surgery",
 ];
 
-const locales = ["en", "ru", "kk", "uz"];
+const locales = ["en", "ru"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
@@ -71,6 +72,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: currentDate,
         changeFrequency: "weekly" as const,
         priority: 0.75,
+      });
+    }
+  }
+
+  // 4. Leadership profile pages across all locales
+  for (const locale of locales) {
+    for (const leader of leaders) {
+      entries.push({
+        url: `${SEO_CONFIG.url}/${locale}/team/${leader.slug}`,
+        lastModified: currentDate,
+        changeFrequency: "monthly" as const,
+        priority: 0.7,
       });
     }
   }

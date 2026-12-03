@@ -15,15 +15,17 @@ export default function OurOfficeSection() {
     "name": SITE_CONFIG.name,
     "url": SITE_CONFIG.url,
     "logo": `${SITE_CONFIG.url}${SITE_CONFIG.logo}`,
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "telephone": SITE_CONFIG.contact.telephone,
-        "contactType": "customer service",
-        "areaServed": ["IN", "UZ", "KZ", "RU"],
-        "availableLanguage": ["English", "Russian", "Kazakh", "Uzbek"]
-      }
-    ],
+    "contactPoint": SITE_CONFIG.contact.verified
+      ? [
+          {
+            "@type": "ContactPoint",
+            "telephone": SITE_CONFIG.contact.telephone,
+            "contactType": "customer service",
+            "areaServed": ["IN", "UZ", "RU"],
+            "availableLanguage": ["English", "Russian"]
+          }
+        ]
+      : [],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Shifokorlar ko'chasi, 6B-uy",
@@ -104,19 +106,21 @@ export default function OurOfficeSection() {
                   className="order-1 lg:order-2 flex flex-col items-start lg:pt-4 w-[178px] md:w-auto lg:w-auto lg:flex-1 justify-start gap-3 md:gap-6 lg:gap-12"
                 >
                   {/* Phones */}
-                  <div className="flex items-start">
-                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#334155] hover:text-[var(--color-brand-primary-dark)] transition-colors">
-                      <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
-                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
-                      </div>
-                      <span
-                        className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
-                        style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
-                      >
-                        {SITE_CONFIG.contact.displayPhone}
-                      </span>
-                    </a>
-                  </div>
+                  {SITE_CONFIG.contact.verified && (
+                    <div className="flex items-start">
+                      <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#334155] hover:text-[var(--color-brand-primary-dark)] transition-colors">
+                        <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
+                          <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
+                        </div>
+                        <span
+                          className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
+                          style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
+                        >
+                          {SITE_CONFIG.contact.displayPhone}
+                        </span>
+                      </a>
+                    </div>
+                  )}
                   {/* Address */}
                   <div className="flex items-start gap-2 lg:gap-4 text-[#334155]">
                     <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative mt-0.5 lg:mt-0">
@@ -158,19 +162,21 @@ export default function OurOfficeSection() {
                   className="order-1 lg:order-2 flex flex-col items-start lg:pt-4 w-[178px] md:w-auto lg:w-auto lg:flex-1 justify-start gap-3 md:gap-6 lg:gap-12"
                 >
                   {/* Phones */}
-                  <div className="flex items-start">
-                    <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#334155] hover:text-[var(--color-brand-primary-dark)] transition-colors">
-                      <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
-                        <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
-                      </div>
-                      <span
-                        className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
-                        style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
-                      >
-                        {SITE_CONFIG.contact.displayPhone}
-                      </span>
-                    </a>
-                  </div>
+                  {SITE_CONFIG.contact.verified && (
+                    <div className="flex items-start">
+                      <a href={SITE_CONFIG.contact.phoneHref} className="flex items-center gap-2 lg:gap-4 text-[#334155] hover:text-[var(--color-brand-primary-dark)] transition-colors">
+                        <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative">
+                          <Image src="/images/sections/our-offices/phone-icon.svg" alt="" fill className="object-contain brand-icon" />
+                        </div>
+                        <span
+                          className="text-[15px] md:text-[19px] lg:text-[23px] whitespace-nowrap"
+                          style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 500, lineHeight: "100%" }}
+                        >
+                          {SITE_CONFIG.contact.displayPhone}
+                        </span>
+                      </a>
+                    </div>
+                  )}
                   {/* Address */}
                   <div className="flex items-start gap-2 lg:gap-4 text-[#334155]">
                     <div className="flex-shrink-0 w-5 h-5 lg:w-6 lg:h-6 relative mt-0.5 lg:mt-0">

@@ -12,7 +12,10 @@
     "services": "Services",
     "contact": "Contact Us",
     "request_call": "Request Call Back",
-    "search_placeholder": "Search..."
+    "search_placeholder": "Search...",
+    "close_menu": "Close menu",
+    "open_menu": "Open menu",
+    "get_consultation": "Get a Consultation"
   },
   "Contact": {
     "call_now": "Call Now",
@@ -37,7 +40,7 @@
     "full_name_placeholder": "Your full name",
     "email_address": "Email Address",
     "email_placeholder": "your@email.com",
-    "phone_placeholder": "+91 00000 00000",
+    "phone_placeholder": "Phone Number",
     "message": "Message",
     "message_placeholder": "Tell us about your medical needs...",
     "send_message": "Send Message",
@@ -563,7 +566,7 @@
       "patna": "Patna"
     },
     "hospitals": {
-      "medanta": "Medanta Gurgaon",
+      "medanta": "Medanta - The Medicity",
       "medanta_desc": "World-class multi-super specialty hospital known for advanced cardiac and robotic surgeries.",
       "fortis": "Fortis Memorial",
       "fortis_desc": "Premium quaternary care hospital with state-of-the-art medical technology and international standards.",
@@ -575,8 +578,8 @@
       "paras_desc": "Leader in neurosciences and joint replacement, providing specialized care at accessible price points.",
       "marengo": "Marengo Asia",
       "marengo_desc": "Modern multi-specialty facility offering high-end clinical care and a patient-centric approach.",
-      "medbridge_lucknow": "MedBridge Global Super Speciality",
-      "medbridge_lucknow_desc": "Spread across an area of 12.58 acres, Medanta Lucknow is one of the largest multi-super-specialty hospitals.",
+      "medbridge_lucknow": "Medanta Hospital, Lucknow",
+      "medbridge_lucknow_desc": "Spread across an area of 12.58 acres, Medanta Lucknow is one of the largest multi-super-specialty hospitals in the region.",
       "jay_prabha": "Jay Prabha Medanta",
       "jay_prabha_desc": "Established in 2020, this super-specialty hospital began operations with an Out-Patient Department (OPD)."
     }
@@ -594,40 +597,57 @@
     }
   },
   "ModelOfCare": {
-    "title": "MedBridge Global Model of Care",
+    "title": "Our Care Coordination Model",
     "know_more": "Know More",
     "step_1_title": "Exceptional Clinical Talent",
-    "step_1_desc": "MedBridge Global delivers high-quality, integrated care through expert clinicians, a doctor-led approach, and strong multispecialty collaboration.",
+    "step_1_desc": "We connect you with India's expert clinicians — doctor-led teams and strong multispecialty collaboration at leading hospitals.",
     "step_2_title": "World-class Infrastructure",
-    "step_2_desc": "MedBridge Global provides advanced infrastructure, high OT & ICU capacity, and strict infection control to support complex care and faster patient recovery.",
+    "step_2_desc": "India's leading hospitals provide advanced infrastructure, high OT & ICU capacity and strict infection control — we help you choose and access the right one.",
     "step_3_title": "Latest High-end Technology",
-    "step_3_desc": "MedBridge Global delivers advanced tertiary and quaternary care using cutting-edge technology, enabling doctors to perform complex diagnostics and treatments with precision.",
+    "step_3_desc": "Partner hospitals use cutting-edge technology for complex diagnostics and treatment — we coordinate the right centre for your case.",
     "step_4_title": "Caring Systems And Processes",
-    "step_4_desc": "MedBridge Global uses advanced digital solutions to improve access and quality of care, supported by uniform clinical standards that ensure safe, effective treatment.",
+    "step_4_desc": "Our digital-first process makes access simple: we coordinate medical opinions, cost estimates and schedules, while hospitals maintain uniform clinical standards.",
     "step_5_title": "Trust-based Compassionate Care",
-    "step_5_desc": "MedBridge Global delivers advanced healthcare through integrated centres of excellence, combining care, research, and learning with a patient-first philosophy."
+    "step_5_desc": "India's centres of excellence combine care, research and learning — we stay with you from your first enquiry to follow-up after returning home."
   },
   "BeyondBoundaries": {
     "title": "Beyond Boundaries",
-    "heading": "Fostering health with cutting-edge medical services across 130+ countries",
+    "heading": "Fostering health with advanced medical services beyond borders",
     "know_more": "Know More",
     "contact_now": "Contact Now",
-    "stat_patients": "Average International Patients Per Year",
-    "stat_countries": "Countries",
-    "stat_hospitals": "Hospitals in India"
+    "highlight_1": "India's Leading Hospitals",
+    "highlight_2": "Comprehensive Specialities",
+    "highlight_3": "Complete Patient Support"
   },
-
   "PatientStories": {
     "title": "Patient Stories",
     "patient_fallback": "Verified Patient",
     "location_fallback": "Uzbekistan",
     "stories": [
-      { "id": "lYIaCqUTA_c", "rating": 5 },
-      { "id": "Jvjsx4SYpAc", "rating": 5 },
-      { "id": "A1w5rJ2X-oU", "rating": 5 },
-      { "id": "YG_XPZTdcV4", "rating": 5 },
-      { "id": "ZjH2mOC3BTY", "rating": 5 },
-      { "id": "AHVdW1SZLuI", "rating": 5 }
+      {
+        "id": "lYIaCqUTA_c",
+        "rating": 5
+      },
+      {
+        "id": "Jvjsx4SYpAc",
+        "rating": 5
+      },
+      {
+        "id": "A1w5rJ2X-oU",
+        "rating": 5
+      },
+      {
+        "id": "YG_XPZTdcV4",
+        "rating": 5
+      },
+      {
+        "id": "ZjH2mOC3BTY",
+        "rating": 5
+      },
+      {
+        "id": "AHVdW1SZLuI",
+        "rating": 5
+      }
     ]
   },
   "ProcessFlow": {
@@ -642,36 +662,51 @@
     "step_8": "Full support even after the patient returns home"
   },
   "Leadership": {
+    "brand_label": "MedBridge Global Health",
     "title": "Leadership",
-    "founder_name": "Mr. Abdul Malik Khan",
-    "founder_title": "Founder & Managing Director – MedBridge Global Health",
-    "founder_experience": "Experience: {years} years",
-    "founder_photo_alt": "Mr. Abdul Malik Khan, Founder and Managing Director of MedBridge Global Health",
-    "founder_bio_1": "Mr. Abdul Malik Khan is the Founder and Managing Director of MedBridge Global Health, a medical facilitation company dedicated to helping international patients access quality healthcare services in India.",
-    "founder_bio_2": "With 8 years of experience in healthcare coordination and medical facilitation, he brings valuable industry knowledge and experience in supporting patients throughout their medical journeys.",
-    "founder_bio_3": "He is committed to making healthcare accessible and convenient for international patients through hospital coordination, doctor consultations, treatment planning and patient support.",
-    "founder_bio_4": "His vision is to build trusted connections between patients, healthcare professionals and leading hospitals in India.",
-    "expertise_title": "Core Expertise",
-    "expertise_list": [
-      "International Patient Coordination",
-      "Hospital & Doctor Network Management",
-      "Medical Treatment Planning & Assistance",
-      "End-to-End Patient Support Services"
-    ],
-    "achievements_title": "Professional Focus",
-    "achievements_list": [
-      "8 years in healthcare coordination and medical facilitation",
-      "Accessible and convenient international patient journeys",
-      "Trusted connections between patients, hospitals and healthcare professionals"
-    ],
-    "services_title": "Services Offered",
-    "services_list": [
-      "Medical visa assistance",
-      "Flight & accommodation arrangements",
-      "Appointment scheduling with top doctors",
-      "Treatment coordination and monitoring",
-      "Post-treatment follow-up and care"
-    ]
+    "founder_badge": "Founder",
+    "view_profile": "View Profile",
+    "experience_label": "{years} Years of Experience",
+    "experience_full_label": "{years} Years of Professional Experience",
+    "biography_title": "Biography",
+    "expertise_title": "Areas of Expertise",
+    "responsibilities_title": "Responsibilities",
+    "back_to_leadership": "Back to Leadership",
+    "other_members_title": "Other Leadership Members",
+    "members": {
+      "abdul-malik-khan": {
+        "name": "Abdul Malik Khan",
+        "designation": "Founder & Managing Director",
+        "photo_alt": "Abdul Malik Khan, Founder and Managing Director of MedBridge Global Health",
+        "biography": "Abdul Malik Khan is the Founder and Managing Director of MedBridge Global Health, a medical tourism and patient coordination company that helps international patients access trusted hospitals and doctors in India.\nHe has 7 years of professional experience and leads the company's strategy, hospital network and international patient services.",
+        "expertise": "Medical tourism coordination\nInternational patient services\nHospital network coordination\nCross-border treatment planning",
+        "responsibilities": "Leads the overall direction of MedBridge Global Health\nOversees relationships with hospitals and doctors in India\nGuides the international patient services team"
+      },
+      "zaid-amir-khan": {
+        "name": "Zaid Amir Khan",
+        "designation": "Partner",
+        "photo_alt": "Zaid Amir Khan, Partner at MedBridge Global Health",
+        "biography": "Zaid Amir Khan is a Partner at MedBridge Global Health with 5 years of professional experience, supporting the company's patient coordination services and its network of hospitals in India.",
+        "expertise": "Patient coordination\nHospital communications\nTreatment enquiry support",
+        "responsibilities": "Supports patient coordination services\nCoordinates with hospitals on behalf of patients\nAssists international patients during their treatment journey"
+      },
+      "abdul-rauf": {
+        "name": "Abdul Rauf",
+        "designation": "Partner",
+        "photo_alt": "Abdul Rauf, Partner at MedBridge Global Health",
+        "biography": "Abdul Rauf is a Partner at MedBridge Global Health with 6 years of professional experience, supporting patient coordination and hospital communication services.",
+        "expertise": "Patient coordination\nMedical opinion follow-up\nTravel and stay coordination",
+        "responsibilities": "Coordinates treatment enquiries with hospitals\nSupports patients throughout their treatment journey\nAssists with follow-up of medical opinions and reports"
+      },
+      "shahabaz-ashfaque": {
+        "name": "Shahabaz Ashfaque",
+        "designation": "Partner",
+        "photo_alt": "Shahabaz Ashfaque, Partner at MedBridge Global Health",
+        "biography": "Shahabaz Ashfaque is a Partner at MedBridge Global Health with 6 years of professional experience, supporting international patient services and travel coordination.",
+        "expertise": "International patient support\nTravel coordination\nPost-treatment follow-up",
+        "responsibilities": "Supports international patient services\nCoordinates travel and stay arrangements\nAssists with post-treatment follow-up"
+      }
+    }
   },
   "OurOffices": {
     "title": "Our Offices",
@@ -689,7 +724,7 @@
     "q1": "How does MedBridge Global help with medical treatments?",
     "a1": "MedBridge Global connects you with top-tier healthcare providers, helps compare treatment options, and provides support throughout your medical journey.",
     "q2": "What specialties does MedBridge Global cover?",
-    "a2": "We cover a wide range of specialties including Cardiology, Oncology, Orthopedics, and more.",
+    "a2": "We help you access treatment across a wide range of specialties — including Cardiology, Oncology and Orthopedics — at India's leading hospitals.",
     "q3": "How can I get a treatment quote?",
     "a3": "You can upload your medical reports through our portal, and our experts will provide a detailed cost estimate within 24-48 hours.",
     "q4": "Does MedBridge Global offer international patient services?",
@@ -875,7 +910,7 @@
       "contact": {
         "title": "Contact Us",
         "content": "If you have any questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us:",
-        "footer": "MedBridge Global Health\nPhone: +91 00000 00000\nWebsite: https://medbridgeglobalhealth.com\n\nWe are committed to protecting your privacy and maintaining the confidentiality of your information."
+        "footer": "MedBridge Global Health\nWebsite: https://medbridgeglobalhealth.com\n\nWe are committed to protecting your privacy and maintaining the confidentiality of your information."
       }
     }
   },
@@ -938,7 +973,7 @@
       "contact": {
         "title": "Contact Information",
         "content": "If you have any questions about these Terms & Conditions, please contact us at:",
-        "footer": "MedBridge Global Health\nPhone: +91 00000 00000\nWebsite: https://medbridgeglobalhealth.com"
+        "footer": "MedBridge Global Health\nWebsite: https://medbridgeglobalhealth.com"
       }
     }
   },

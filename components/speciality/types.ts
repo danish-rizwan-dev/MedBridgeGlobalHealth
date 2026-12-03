@@ -36,7 +36,7 @@ export interface SpecialityTechnique {
 
 export interface SpecialityPatientStory {
   name: string;
-  locKey?: "uk" | "kz" | "uz" | "ru" | "ca" | "au" | "us"; // dynamic location translation
+  locKey?: "uk" | "kz" | "ru" | "ca" | "au" | "us" | "uz"; // dynamic location translation
   location?: string;
   image: string;
   rating: number;

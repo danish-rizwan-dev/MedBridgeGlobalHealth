@@ -12,62 +12,81 @@ export default function MedBridgeGlobalNetwork() {
   const t = useTranslations('MedBridgeGlobalNetwork');
   const locale = useLocale();
 
-  const hospitalData = [
+  type NetworkHospital = {
+    location: string;
+    name: string;
+    description: string;
+    // Real photograph where available; null renders a neutral monogram card
+    // (never a wrong building photo).
+    image: string | null;
+    slug: string | null;
+    initials: string;
+  };
+
+  const hospitalData: NetworkHospital[] = [
     {
       location: t('locations.gurugram'),
       name: t('hospitals.medanta'),
       description: t('hospitals.medanta_desc'),
-      image: "/images/sections/network/patna-hosp.jpg",
-      alt: "Medanta Hospital building in Gurgaon"
+      image: "/images/hospitals/medanta-gurugram.jpg",
+      slug: "medanta-gurugram",
+      initials: "MM",
     },
     {
       location: t('locations.gurugram'),
       name: t('hospitals.fortis'),
       description: t('hospitals.fortis_desc'),
-      image: "/images/sections/network/patna-hosp.jpg",
-      alt: "Fortis Memorial Research Institute Gurgaon"
+      image: "/images/hospitals/fortis-memorial.jpg",
+      slug: "fortis-memorial",
+      initials: "FM",
     },
     {
       location: t('locations.gurugram'),
       name: t('hospitals.artemis'),
       description: t('hospitals.artemis_desc'),
-      image: "/images/sections/network/patna-hosp.jpg",
-      alt: "Artemis Hospital exterior view"
+      image: null,
+      slug: null,
+      initials: "AH",
     },
     {
       location: t('locations.gurugram'),
       name: t('hospitals.max'),
       description: t('hospitals.max_desc'),
-      image: "/images/sections/network/patna-hosp.jpg",
-      alt: "Max Super Speciality Hospital Gurgaon"
+      image: null,
+      slug: null,
+      initials: "MH",
     },
     {
       location: t('locations.gurugram'),
       name: t('hospitals.paras'),
       description: t('hospitals.paras_desc'),
-      image: "/images/sections/network/lucknow-hosp.png",
-      alt: "Paras Health Hospital Gurgaon"
+      image: null,
+      slug: null,
+      initials: "PH",
     },
     {
       location: t('locations.gurugram'),
       name: t('hospitals.marengo'),
       description: t('hospitals.marengo_desc'),
-      image: "/images/sections/network/patna-hosp.jpg",
-      alt: "Marengo Asia Hospital facility"
+      image: null,
+      slug: null,
+      initials: "MA",
     },
     {
       location: t('locations.lucknow'),
       name: t('hospitals.medbridge_lucknow'),
       description: t('hospitals.medbridge_lucknow_desc'),
       image: "/images/sections/network/lucknow-hosp.png",
-      alt: "MedBridge Global Super Speciality Hospital Lucknow"
+      slug: null,
+      initials: "ML",
     },
     {
       location: t('locations.patna'),
       name: t('hospitals.jay_prabha'),
       description: t('hospitals.jay_prabha_desc'),
       image: "/images/sections/network/patna-hosp.jpg",
-      alt: "Jay Prabha Medanta Super Speciality Hospital Patna"
+      slug: null,
+      initials: "JP",
     },
   ];
 
@@ -211,14 +230,26 @@ export default function MedBridgeGlobalNetwork() {
                         maskImage: "linear-gradient(to left, black 70%, transparent 100%)",
                       }}
                     >
-                      <Image
-                        src={hospital.image}
-                        alt={hospital.name}
-                        fill
-                        sizes="(max-width: 640px) 90vw, (max-width: 1024px) 50vw, 42vw"
-                        priority={index < 2}
-                        className="object-cover transition-transform duration-700 hover:scale-105"
-                      />
+                      {hospital.image ? (
+                        <Image
+                          src={hospital.image}
+                          alt={hospital.name}
+                          fill
+                          sizes="(max-width: 640px) 90vw, (max-width: 1024px) 50vw, 42vw"
+                          priority={index < 2}
+                          className="object-cover transition-transform duration-700 hover:scale-105"
+                        />
+                      ) : (
+                        <div
+                          className="flex h-full w-full items-center justify-center"
+                          style={{ background: "linear-gradient(135deg, rgba(255,255,255,0.22), rgba(255,255,255,0.06))" }}
+                          aria-hidden="true"
+                        >
+                          <span className="text-[64px] lg:text-[80px] font-bold text-white/85 leading-none tracking-tight">
+                            {hospital.initials}
+                          </span>
+                        </div>
+                      )}
                     </div>
 
                     <div
@@ -239,7 +270,7 @@ export default function MedBridgeGlobalNetwork() {
 
                       <div className="flex flex-col items-end gap-3 lg:gap-4 shrink-0 pt-1">
                         <Link
-                          href={`/hospitals/${hospital.name.toLowerCase().replace(/\s+/g, '-')}`}
+                          href={hospital.slug ? `/hospitals/${hospital.slug}` : "/hospitals"}
                           className="flex items-center gap-3 text-white font-bold text-[14px] lg:text-[18px] hover:underline group"
                         >
                           <span className={`leading-tight text-right ${locale === 'en' ? 'text-[14px] lg:text-[18px]' : 'text-[11px] lg:text-[15px]'}`}>

@@ -31,8 +31,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       languages: {
         en: `${SITE_URL}/en/hospitals/${hospital.slug}`,
         ru: `${SITE_URL}/ru/hospitals/${hospital.slug}`,
-        kk: `${SITE_URL}/kk/hospitals/${hospital.slug}`,
-        uz: `${SITE_URL}/uz/hospitals/${hospital.slug}`,
       },
     },
     openGraph: {

@@ -49,7 +49,7 @@ const metaTitleMap: Record<string, string> = {
 };
 
 export async function generateStaticParams() {
-  const locales = ["en", "ru", "uz", "kk"];
+  const locales = ["en", "ru"];
   const slugs = Object.keys(slugToKeyMap);
   const params: Array<{ locale: string; slug: string }> = [];
 
@@ -74,10 +74,6 @@ export async function generateMetadata({
   
   const title = locale === "ru"
     ? `${englishTitle} в Индии`
-    : locale === "uz"
-    ? `${englishTitle} Hindistonda`
-    : locale === "kk"
-    ? `${englishTitle} Үндістанда`
     : `${englishTitle} in India`;
 
   return {

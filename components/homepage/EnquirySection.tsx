@@ -132,10 +132,12 @@ export default function EnquirySection() {
   const [ageRange, setAgeRange] = useState("");
   const [message, setMessage] = useState("");
 
+  // Locale-aware default: English visitors default to India (+91),
+  // Russian visitors default to Russia (+7). Never Afghanistan.
   const defaultCountry =
     countryPhoneCodes.find(
-      (c) => c.localeCode.toLowerCase() === locale.toLowerCase(),
-    ) || countryPhoneCodes[0];
+      (c) => c.flag === (locale === "ru" ? "RU" : "IN"),
+    ) || countryPhoneCodes.find((c) => c.flag === "IN")!;
   const [selectedCountry, setSelectedCountry] =
     useState<CountryPhoneCode>(defaultCountry);
   const [isCountryDropdownOpen, setIsCountryDropdownOpen] = useState(false);
@@ -187,11 +189,7 @@ export default function EnquirySection() {
             <span className="font-montserrat font-bold text-[14px] lg:text-[16px] text-[var(--color-brand-primary)] tracking-[2px] uppercase mb-4">
               {locale === "en"
                 ? "Instant Consultation"
-                : locale === "kk"
-                  ? "Шұғыл кеңес"
-                  : locale === "uz"
-                    ? "Tezkor maslahat"
-                    : "Быстрая консультация"}
+                : "Быстрая консультация"}
             </span>
             <h2 className="font-montserrat font-bold text-[32px] lg:text-[46px] text-[#444444] leading-[1.1] mb-6">
               {t.sectionTitle}
@@ -236,11 +234,7 @@ export default function EnquirySection() {
                   >
                     {locale === "en"
                       ? "Submit Another Enquiry"
-                      : locale === "kk"
-                        ? "Басқа сұраныс жіберу"
-                        : locale === "uz"
-                          ? "Yana so'rov yuborish"
-                          : "Отправить еще один запрос"}
+                      : "Отправить еще один запрос"}
                   </button>
                 </div>
               ) : (
