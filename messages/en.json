@@ -620,12 +620,16 @@
     "highlight_3": "Complete Patient Support"
   },
   "PatientStories": {
-    "title": "Patient Feedback",
-    "subtitle": "Real photos and video messages from patients we have helped.",
+    "eyebrow": "Patient Feedback",
+    "title": "Real Stories, Real Results",
+    "subtitle": "Photos and video messages shared by patients we have helped through their treatment journey.",
     "image_alt": "Patient feedback photo",
     "video_alt": "Patient feedback video",
     "play_video": "Play video",
     "view_photo": "View photo",
+    "video_story": "Video story",
+    "photo_story": "Photo story",
+    "share_story": "Share your experience",
     "close": "Close",
     "previous": "Previous",
     "next": "Next"

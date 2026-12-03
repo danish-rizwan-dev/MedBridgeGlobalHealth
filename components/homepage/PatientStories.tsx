@@ -3,7 +3,9 @@
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, Play, X } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
 
 type MediaItem = {
   type: "image" | "video";
@@ -65,6 +67,13 @@ const MEDIA: MediaItem[] = [
 export default function PatientStories() {
   const t = useTranslations("PatientStories");
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [emblaRef, emblaApi] = useEmblaCarousel({
+    loop: false,
+    align: "start",
+    containScroll: "trimSnaps",
+  });
+  const [prevDisabled, setPrevDisabled] = useState(true);
+  const [nextDisabled, setNextDisabled] = useState(false);
 
   const activeItem = activeIndex === null ? null : MEDIA[activeIndex];
 
@@ -81,6 +90,23 @@ export default function PatientStories() {
       current === null ? current : (current + 1) % MEDIA.length,
     );
   }, []);
+
+  const onSelect = useCallback(() => {
+    if (!emblaApi) return;
+    setPrevDisabled(!emblaApi.canScrollPrev());
+    setNextDisabled(!emblaApi.canScrollNext());
+  }, [emblaApi]);
+
+  useEffect(() => {
+    if (!emblaApi) return;
+    onSelect();
+    emblaApi.on("select", onSelect);
+    emblaApi.on("reInit", onSelect);
+    return () => {
+      emblaApi.off("select", onSelect);
+      emblaApi.off("reInit", onSelect);
+    };
+  }, [emblaApi, onSelect]);
 
   useEffect(() => {
     if (activeIndex === null) return;
@@ -104,68 +130,122 @@ export default function PatientStories() {
   return (
     <section
       id="patient-stories"
-      className="relative w-full overflow-hidden bg-white py-16 font-sans lg:py-24"
+      className="relative overflow-hidden bg-slate-950 py-16 font-sans text-white lg:py-24"
     >
-      <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-6">
-        <header className="flex items-center justify-center">
-          <div className="w-fit rounded-full border border-slate-300 bg-white px-8 py-3 shadow-sm lg:border-2 lg:px-14 lg:py-5">
-            <h2 className="text-center font-montserrat text-2xl font-bold leading-none text-[#334155] md:text-3xl lg:text-[42px]">
+      {/* Decorative glows */}
+      <div
+        className="pointer-events-none absolute -left-32 top-0 h-[420px] w-[420px] rounded-full bg-teal-500/20 blur-[100px]"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -right-24 bottom-0 h-[420px] w-[420px] rounded-full bg-sky-500/20 blur-[100px]"
+        aria-hidden="true"
+      />
+
+      <div className="relative mx-auto w-full max-w-[1320px] px-5 sm:px-6">
+        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-[720px]">
+            <div className="mb-4 flex items-center gap-3">
+              <span className="h-[2px] w-9 bg-[var(--color-brand-accent)]" aria-hidden="true" />
+              <span className="font-montserrat text-xs font-bold uppercase tracking-[0.22em] text-teal-300 sm:text-sm">
+                {t("eyebrow")}
+              </span>
+            </div>
+            <h2 className="font-montserrat text-3xl font-bold leading-[1.1] tracking-[-0.02em] text-white md:text-4xl lg:text-[52px]">
               {t("title")}
             </h2>
+            <p className="mt-5 max-w-[620px] font-montserrat text-base font-medium leading-7 text-slate-300">
+              {t("subtitle")}
+            </p>
           </div>
-        </header>
 
-        <p className="mx-auto mt-5 max-w-[640px] text-center font-montserrat text-sm font-medium leading-relaxed text-slate-500 md:text-base">
-          {t("subtitle")}
-        </p>
+          <div className="flex items-center gap-3">
+            <button
+              type="button"
+              onClick={() => emblaApi?.scrollPrev()}
+              disabled={prevDisabled}
+              aria-label={t("previous")}
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-white/5 text-white transition-all hover:bg-white/15 active:scale-95 disabled:cursor-not-allowed disabled:opacity-30 sm:h-12 sm:w-12"
+            >
+              <ChevronLeft size={22} />
+            </button>
+            <button
+              type="button"
+              onClick={() => emblaApi?.scrollNext()}
+              disabled={nextDisabled}
+              aria-label={t("next")}
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-white/5 text-white transition-all hover:bg-white/15 active:scale-95 disabled:cursor-not-allowed disabled:opacity-30 sm:h-12 sm:w-12"
+            >
+              <ChevronRight size={22} />
+            </button>
+          </div>
+        </div>
 
-        <div className="mt-10 columns-2 gap-3 sm:gap-4 lg:mt-14 lg:columns-3 xl:columns-4">
-          {MEDIA.map((item, index) => {
-            const thumb = item.type === "video" ? item.poster! : item.src;
-            const alt = item.type === "video" ? t("video_alt") : t("image_alt");
+        <div className="mt-10 overflow-hidden lg:mt-14" ref={emblaRef}>
+          <div className="flex -ml-3">
+            {MEDIA.map((item, index) => {
+              const thumb = item.type === "video" ? item.poster! : item.src;
+              const alt = item.type === "video" ? t("video_alt") : t("image_alt");
 
-            return (
-              <button
-                key={item.src}
-                type="button"
-                onClick={() => setActiveIndex(index)}
-                aria-label={item.type === "video" ? t("play_video") : t("view_photo")}
-                className="group relative mb-3 block w-full break-inside-avoid overflow-hidden rounded-[18px] bg-slate-100 text-left shadow-sm ring-1 ring-slate-200/70 transition-shadow hover:shadow-lg sm:mb-4"
-              >
-                <Image
-                  src={thumb}
-                  alt={alt}
-                  width={item.width}
-                  height={item.height}
-                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px"
-                  className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                />
-
-                {item.type === "video" && (
-                  <>
+              return (
+                <div
+                  key={item.src}
+                  className="min-w-0 flex-[0_0_78%] pl-3 sm:flex-[0_0_46%] lg:flex-[0_0_32%] xl:flex-[0_0_24%]"
+                >
+                  <button
+                    type="button"
+                    onClick={() => setActiveIndex(index)}
+                    aria-label={item.type === "video" ? t("play_video") : t("view_photo")}
+                    className="group relative block aspect-[3/4] w-full overflow-hidden rounded-[24px] bg-slate-900 text-left ring-1 ring-white/10 transition-shadow duration-300 hover:shadow-[0_25px_60px_-15px_rgba(13,148,136,0.5)] focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-300"
+                  >
+                    <Image
+                      src={thumb}
+                      alt={alt}
+                      fill
+                      sizes="(max-width: 640px) 78vw, (max-width: 1024px) 46vw, 320px"
+                      className="object-cover transition-transform duration-700 group-hover:scale-[1.06]"
+                    />
                     <span
-                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"
+                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/20"
                       aria-hidden="true"
                     />
-                    <span className="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-[var(--color-brand-primary)] shadow-lg backdrop-blur-sm transition-transform duration-300 group-hover:scale-110">
-                      <Play size={20} fill="currentColor" aria-hidden="true" />
+
+                    <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-white ring-1 ring-white/20 backdrop-blur-sm">
+                      {item.type === "video" ? t("video_story") : t("photo_story")}
                     </span>
-                    {item.duration && (
-                      <span className="pointer-events-none absolute bottom-3 right-3 rounded-full bg-black/65 px-2 py-0.5 text-[11px] font-semibold text-white">
-                        {item.duration}
-                      </span>
+
+                    {item.type === "video" && (
+                      <>
+                        <span className="pointer-events-none absolute left-1/2 top-1/2 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-[var(--color-brand-primary)] shadow-xl backdrop-blur-sm transition-transform duration-300 group-hover:scale-110">
+                          <Play size={22} fill="currentColor" aria-hidden="true" />
+                        </span>
+                        {item.duration && (
+                          <span className="pointer-events-none absolute bottom-4 right-4 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white">
+                            {item.duration}
+                          </span>
+                        )}
+                      </>
                     )}
-                  </>
-                )}
-              </button>
-            );
-          })}
+                  </button>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        <div className="mt-10 flex justify-center lg:mt-12 lg:justify-start">
+          <Link
+            href="/contact"
+            className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/5 px-7 py-3.5 font-montserrat text-sm font-bold text-white transition-colors hover:border-teal-300 hover:bg-white/10"
+          >
+            {t("share_story")}
+          </Link>
         </div>
       </div>
 
       {activeItem && (
         <div
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 p-4 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
           aria-label={activeItem.type === "video" ? t("video_alt") : t("image_alt")}
