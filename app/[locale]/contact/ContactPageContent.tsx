@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
-import { Mail, Phone, MapPin, Clock, Send, CheckCircle, MessageCircle } from "lucide-react";
+import { Phone, MapPin, Clock, Send, CheckCircle, MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { SITE_CONFIG, whatsappHrefFor } from "@/lib/site.config";
 
@@ -10,7 +9,6 @@ export default function ContactPageContent({ locale }: { locale: string }) {
   const t = useTranslations("Navbar");
   const c = useTranslations("Contact");
   const p = useTranslations("ContactPage");
-  const o = useTranslations("OurOffices");
 
   const [formData, setFormData] = useState({
     name: "",
@@ -29,14 +27,6 @@ export default function ContactPageContent({ locale }: { locale: string }) {
       setSubmitted(true);
     }, 1200);
   };
-
-  const offices = [
-    {
-      city: o("uzbekistan"),
-      address: o("tashkent_addr"),
-      qr: "/images/sections/our-offices/qr-toshkent.svg",
-    },
-  ];
 
   const contactSchema = {
     "@context": "https://schema.org",
@@ -124,55 +114,9 @@ export default function ContactPageContent({ locale }: { locale: string }) {
       {/* Offices & Form */}
       <section className="max-w-[1100px] mx-auto px-6 py-16 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-          {/* Left - Office Locations */}
+          {/* Left - Working Hours */}
           <div>
-            <h2 className="text-[#334155] font-bold text-2xl lg:text-3xl font-montserrat mb-8">
-              {o("title")}
-            </h2>
-
-            <div className="space-y-8">
-              {offices.map((office) => (
-                <div
-                  key={office.city}
-                  className="bg-[var(--color-brand-page)] rounded-[24px] p-6 lg:p-8 border border-[var(--color-brand-border)]"
-                >
-                  <h3 className="text-[var(--color-brand-primary-dark)] font-bold text-xl lg:text-2xl mb-4">
-                    {office.city}
-                  </h3>
-
-                  <div className="flex gap-4">
-                    <div className="relative w-[100px] h-[100px] shrink-0 bg-white rounded-[10px] p-2 shadow-sm border border-gray-100">
-                      <Image
-                        src={office.qr}
-                        alt={p("qr_alt", { city: office.city })}
-                        fill
-                        className="object-contain p-1"
-                      />
-                    </div>
-
-                    <div className="flex flex-col gap-3 min-w-0">
-                      {SITE_CONFIG.contact.verified && (
-                        <div className="flex items-start gap-2">
-                          <Phone className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
-                          <a
-                            href={SITE_CONFIG.contact.phoneHref}
-                            className="text-[#334155] font-medium hover:text-[var(--color-brand-primary-dark)] transition-colors break-words"
-                          >
-                            {SITE_CONFIG.contact.displayPhone}
-                          </a>
-                        </div>
-                      )}
-                      <div className="flex items-start gap-2">
-                        <MapPin className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />
-                        <p className="text-[#334155] font-medium">{office.address}</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-8 bg-[var(--color-brand-page)] rounded-[24px] p-6 lg:p-8 border border-[var(--color-brand-border)]">
+            <div className="bg-[var(--color-brand-page)] rounded-[24px] p-6 lg:p-8 border border-[var(--color-brand-border)]">
               <h3 className="text-[#0F172A] font-bold text-lg mb-3">{p("working_hours")}</h3>
               <div className="flex items-start gap-2">
                 <Clock className="w-4 h-4 text-[var(--color-brand-primary)] mt-1 shrink-0" />

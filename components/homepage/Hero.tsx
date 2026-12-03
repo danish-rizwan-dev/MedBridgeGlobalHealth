@@ -25,43 +25,38 @@ export default function Hero() {
 
   return (
     <section
-      className="relative flex min-h-[590px] items-start overflow-hidden bg-white pb-24 pt-8 md:min-h-[660px] md:items-center md:pb-32 md:pt-20 lg:min-h-[700px]"
+      className="relative flex min-h-[590px] items-start overflow-hidden bg-slate-900 pb-24 pt-8 md:min-h-[660px] md:items-center md:pb-32 md:pt-20 lg:min-h-[700px]"
       aria-label="Affordable Medical Treatment in India"
     >
       {/* Background video */}
       <video
-        className="absolute inset-0 z-0 h-full w-full object-cover"
+        className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover"
         autoPlay
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="auto"
         aria-hidden="true"
         tabIndex={-1}
       >
         <source src="/images/hero bg.mp4" type="video/mp4" />
       </video>
-      {/* Readability overlay */}
-      <div
-        className="absolute inset-0 z-0 bg-white/85 lg:bg-gradient-to-r lg:from-white lg:via-white/85 lg:to-white/35"
-        aria-hidden="true"
-      />
 
       <div className="relative z-10 mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-8 px-6 sm:px-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(300px,0.9fr)] lg:gap-4 lg:px-16">
         <div className="max-w-[760px]">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-[2px] w-9 bg-[var(--color-brand-accent)]" aria-hidden="true" />
-            <span className="font-montserrat text-base font-bold tracking-[0.01em] text-[var(--color-brand-accent)] md:text-lg">
+            <span className="font-montserrat text-base font-bold tracking-[0.01em] text-[var(--color-brand-accent)] [text-shadow:0_1px_10px_rgba(0,0,0,0.7)] md:text-lg">
               {t("brand")}
             </span>
           </div>
 
-          <h1 className={`font-montserrat font-bold leading-[1.08] tracking-[-0.035em] text-[var(--color-brand-neutral)] ${headingSizeClass}`}>
+          <h1 className={`font-montserrat font-bold leading-[1.08] tracking-[-0.035em] text-white [text-shadow:0_2px_18px_rgba(0,0,0,0.6)] ${headingSizeClass}`}>
             {t("heading_main")}{" "}
             <span className="text-[var(--color-brand-primary)]">{t("heading_highlight")}</span>
           </h1>
 
-          <p className="mt-6 max-w-[700px] font-montserrat text-[16px] font-medium leading-7 text-slate-600 md:mt-7 md:text-[18px] md:leading-8">
+          <p className="mt-6 max-w-[700px] font-montserrat text-[16px] font-medium leading-7 text-white/90 [text-shadow:0_1px_12px_rgba(0,0,0,0.75)] md:mt-7 md:text-[18px] md:leading-8">
             {t("description")}
           </p>
 
