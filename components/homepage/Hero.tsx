@@ -28,7 +28,26 @@ export default function Hero() {
       className="relative flex min-h-[590px] items-start overflow-hidden bg-white pb-24 pt-8 md:min-h-[660px] md:items-center md:pb-32 md:pt-20 lg:min-h-[700px]"
       aria-label="Affordable Medical Treatment in India"
     >
-      <div className="mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-8 px-6 sm:px-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(300px,0.9fr)] lg:gap-4 lg:px-16">
+      {/* Background video */}
+      <video
+        className="absolute inset-0 z-0 h-full w-full object-cover"
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-hidden="true"
+        tabIndex={-1}
+      >
+        <source src="/images/hero bg.mp4" type="video/mp4" />
+      </video>
+      {/* Readability overlay */}
+      <div
+        className="absolute inset-0 z-0 bg-white/85 lg:bg-gradient-to-r lg:from-white lg:via-white/85 lg:to-white/35"
+        aria-hidden="true"
+      />
+
+      <div className="relative z-10 mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-8 px-6 sm:px-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(300px,0.9fr)] lg:gap-4 lg:px-16">
         <div className="max-w-[760px]">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-[2px] w-9 bg-[var(--color-brand-accent)]" aria-hidden="true" />
