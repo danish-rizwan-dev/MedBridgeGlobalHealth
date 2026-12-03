@@ -348,7 +348,7 @@ export default function Footer() {
 
         {/* Logo & Description */}
         <div className="flex flex-col items-center text-center gap-6 mb-10">
-          <Link href="/" className="relative block h-[78px] w-[250px] max-w-full sm:h-[88px] sm:w-[285px] md:w-[300px]">
+          <Link href="/" className="relative block h-[82px] w-[275px] max-w-full sm:h-[92px] sm:w-[300px] md:w-[320px]">
             <Image
               src="/images/medbridgeglobalhealthlogo.png"
               alt="MedBridge Global Health Logo"

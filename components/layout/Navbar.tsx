@@ -285,7 +285,7 @@ export default function Navbar() {
           <Link
             href="/"
             aria-label="MedBridge Global Health Home"
-            className="relative block w-[172px] min-[400px]:w-[185px] sm:w-[204px] lg:w-[233px] xl:w-[268px] 2xl:w-[290px] h-[44px] min-[400px]:h-[46px] sm:h-[50px] lg:h-[56px] xl:h-[64px] 2xl:h-[70px]"
+            className="relative block w-[190px] min-[400px]:w-[205px] sm:w-[224px] lg:w-[233px] xl:w-[268px] 2xl:w-[290px] h-[44px] min-[400px]:h-[46px] sm:h-[50px] lg:h-[56px] xl:h-[64px] 2xl:h-[70px]"
           >
             <Image
               src="/images/medbridgeglobalhealthlogo.png"
