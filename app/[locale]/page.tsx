@@ -34,11 +34,11 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
       <WhyChooseUs />
 
       <ModelOfCare />
-      <PatientStories />
       <BeyondBoundaries />
       <BlogSection />
       <FAQSection />
       <LeadershipSection />
+      <PatientStories />
       <EnquirySection />
       <Footer />
     </main>
